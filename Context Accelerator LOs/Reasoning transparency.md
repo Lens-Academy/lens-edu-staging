@@ -85,8 +85,8 @@ The card below adds evidence on how readers react when a writer admits to being 
 id:: a762ffbe-27d1-4acc-a07c-5996b5100d71
 level:: basic
 content:: People in AI safety sometimes praise a report for its "reasoning transparency". What does this mean, and how is it different from an AI system being transparent?
-example-answer:: It means that the report shows readers how the writer reached the conclusion: what it rests on, and how sure the writer is of each part. Readers can then check it and decide how far to rely on it. An AI system is transparent if people can see how it works or why it did something, so that's about the system and not about a piece of writing.
-assessment-instructions:: Target mental model: Reasoning transparency is a quality of someone's writing or argument. The reader can see what the conclusion rests on and how confident the writer is, and so can check it and judge how far to rely on it. It doesn't mean that the conclusion is right. Transparency of an AI system is about whether people can see how the system works, or why it produced an output. Accept also the sense in which a company is open about how it built or tested a system.
+example-answer:: It means that the report shows readers how the writer reached the conclusion: what it rests on, and how sure the writer is of each part. Readers can then check it and decide how {--{"author":"Steven's AI","timestamp":1798501624494}@@far--}{++{"author":"Steven's AI","timestamp":1798501624494}@@much++} to rely on it. An AI system is transparent if people can see how it works or why it did something, so that's about the system and not about a piece of writing.
+assessment-instructions:: Target mental model: Reasoning transparency is a quality of someone's writing or argument. The reader can see what the conclusion rests on and how confident the writer is, and so can check it and judge how {--{"author":"Steven's AI","timestamp":1798501625206}@@far--}{++{"author":"Steven's AI","timestamp":1798501625206}@@much++} to rely on it. It doesn't mean that the conclusion is right. Transparency of an AI system is about whether people can see how the system works, or why it produced an output. Accept also the sense in which a company is open about how it built or tested a system.
 
 #### Question: Choice
 id:: 7fe88084-c271-46e3-844a-c1c64f0d6fa1
@@ -100,7 +100,7 @@ shuffle:: true
 
 #### Question: Choice
 id:: 03f08b86-b7ac-4c59-bad4-e9e1733d0404
-content:: A team writes that a new AI model produces safer code than the old one. Which added sentence would tell readers most about how far to rely on this?
+content:: A team writes that a new AI model produces safer code than the old one. Which added sentence would tell readers most about how {--{"author":"Steven's AI","timestamp":1798501625921}@@far--}{++{"author":"Steven's AI","timestamp":1798501625921}@@much++} to rely on this?
 options::
 - [x] "We compared the models only on short programs in one language."
 - "This is just our own view, and it's possible that we're wrong."
@@ -110,7 +110,7 @@ shuffle:: true
 
 #### Question: Choice
 id:: cc2a7252-79c7-457b-8b55-2c93d896ceb7
-content:: A historian has read a court's own record, which gives 3 May as the date of a ruling. Nothing she has seen suggests another date. Which sentence tells her readers most accurately how far they can rely on the date?
+content:: A historian has read a court's own record, which gives 3 May as the date of a ruling. Nothing she has seen suggests another date. Which sentence tells her readers most accurately how {--{"author":"Steven's AI","timestamp":1798501626544}@@far--}{++{"author":"Steven's AI","timestamp":1798501626544}@@much++} they can rely on the date?
 options::
 - [x] "The court ruled on 3 May, according to its own record."
 - "The court seems to have ruled on or around 3 May."
