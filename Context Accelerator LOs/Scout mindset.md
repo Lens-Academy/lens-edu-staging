@@ -62,7 +62,7 @@ How can people look at the same evidence and be sure of opposite things? In this
 
 - [[../Lenses/Galef - Why you think you're right (video only)|Why you think you're right, even if you're wrong (Julia Galef, TED)]]
 
-Galef later wrote a book on the subject. Rob Bensinger, who recommends the book, wrote these notes on it. The lens shows his notes on parts of three chapters. They list things that scouts do, and five thought experiments for noticing bias. Compare the thought experiments: what does each one change, and what does it keep the same?
+Galef later wrote a book on the subject. Rob Bensinger, who recommends the book, wrote these notes on it. The lens shows his notes on parts of three chapters. They list things that scouts do, and five thought experiments for noticing bias. {--{"author":"Steven's AI","timestamp":1798499657501}@@Compare--}{++{"author":"Steven's AI","timestamp":1798499657501}@@Each thought experiment changes one thing about++} the {--{"author":"Steven's AI","timestamp":1798499657501}@@thought experiments: what does each one change, and--}{++{"author":"Steven's AI","timestamp":1798499657501}@@situation and keeps the rest the same; pay attention to++} what {--{"author":"Steven's AI","timestamp":1798499657501}@@does it keep the same?--}{++{"author":"Steven's AI","timestamp":1798499657501}@@is changed in each.++}
 
 - [[../Lenses/Bensinger - Signs of a scout and noticing bias|Notes on The Scout Mindset: signs of a scout and noticing bias (LessWrong)]]
 
