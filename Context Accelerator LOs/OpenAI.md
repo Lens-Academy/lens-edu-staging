@@ -60,11 +60,11 @@ How well do you know OpenAI: what it is, who controls it, what its safety policy
 - [[AGI and superintelligence]]
 
 ## Lenses
-Start with this report from TIME, published in August 2026, a month after the Hugging Face hack became public. It draws on interviews with OpenAI's leaders. The lens shows less than half of it. {--{"author":"Steven's AI","timestamp":1798485300068}@@Look for--}{++{"author":"Steven's AI","timestamp":1798485300068}@@Pay attention to++} what had changed at the company, and {--{"author":"Steven's AI","timestamp":1798485300068}@@what reasons--}{++{"author":"Steven's AI","timestamp":1798485300068}@@to++} the {--{"author":"Steven's AI","timestamp":1798485300068}@@author gives--}{++{"author":"Steven's AI","timestamp":1798485300068}@@author's reasons++} for doubt.{--{"author":"Steven's AI","timestamp":1798485300068}@@ TIME has a business agreement with OpenAI, and its owner runs Salesforce, which has invested in Anthropic.--}
+Start with this report from TIME, published in August 2026, a month after the Hugging Face hack became public. It draws on interviews with OpenAI's leaders. The lens shows less than half of it. Pay attention to what had changed at the company, and to the author's reasons for doubt.
 
 - [[../Lenses/Heath - Inside OpenAI's reboot (setbacks, slowdown and safety rules)|Inside OpenAI's Reboot (TIME)]]
 
-The next article, from October 2025, explains OpenAI's new structure as a public benefit corporation (PBC), a for-profit company that also has a public mission. It's from Transformer, a nonprofit {--{"author":"Steven's AI","timestamp":1798485300986}@@publication mostly funded by Coefficient Giving, which also funds much AI safety work. Look for --}{++{"author":"Steven's AI","timestamp":1798485300986}@@publication. Pay attention to ++}what the nonprofit and its safety committee control, though the nonprofit owns only about a quarter of the company, and {++{"author":"Steven's AI","timestamp":1798485300986}@@to ++}what the author finds doubtful. The ownership shares and board members are from that time.
+The next article, from October 2025, explains OpenAI's new structure as a public benefit corporation (PBC), a for-profit company that also has a public mission. It's from Transformer, a nonprofit publication. Pay attention to what the nonprofit and its safety committee control, though the nonprofit owns only about a quarter of the company, and to what the author finds doubtful. The ownership shares and board members are from that time.
 
 - [[../Lenses/Ford - OpenAI's restructure (control, committee and returns)|What you need to know about the OpenAI restructure (Transformer)]]
 
