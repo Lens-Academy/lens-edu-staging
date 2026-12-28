@@ -55,31 +55,31 @@ How well do you know how people get started in AI safety work, and what to do wh
 - [[Expected value]]
 
 ## Lenses
-Start with some common advice, by Matt Beard, an adviser at 80,000 Hours, a career-advice group that encourages people to work on AI risk. The lens shows what he says about applying, meeting people and making your work public. Look for the reasons he gives, as well as the advice. By "context" he means knowing the field's problems and ideas.
+Start with some common advice, by Matt Beard, an adviser at 80,000 Hours, a career-advice group that encourages people to work on AI risk. The lens shows what he says about applying, meeting people and making your work public. {--{"author":"Steven's AI","timestamp":1798500119720}@@Look for--}{++{"author":"Steven's AI","timestamp":1798500119720}@@Pay attention to++} the reasons he gives, as well as the advice. By "context" he means knowing the field's problems and ideas.
 
 - [[../Lenses/Beard - Applying widely, meeting people and working in public|How to speedrun your AI safety job search and upskilling: three of the steps (EA Forum)]]
 
-What was it like for people who got in? For a project at the German AI safety group SAIGE, a writer called Melanie interviewed 14 people who had lived in Germany and now work on AI safety. Her post is from September 2026. Look for what many of them did before anyone hired them, and what kinds of people would find this route hard to follow. "EA" is effective altruism, and Studienstiftung is a German scholarship foundation.
+What was it like for people who got in? For a project at the German AI safety group SAIGE, a writer called Melanie interviewed 14 people who had lived in Germany and now work on AI safety. Her post is from September 2026. {--{"author":"Steven's AI","timestamp":1798500120471}@@Look for--}{++{"author":"Steven's AI","timestamp":1798500120471}@@Pay attention to++} what many of them did before anyone hired them, and {++{"author":"Steven's AI","timestamp":1798500120471}@@to ++}what kinds of people would find this route hard to follow. "EA" is effective altruism, and Studienstiftung is a German scholarship foundation.
 
 - [[../Lenses/Melanie - How 14 people got into AI safety from Germany|Germany's Got Talent: how 14 people got in, and what nearly stopped them (LessWrong)]]
 
-How can you find out whether a kind of work suits you without risking much? This list is by Probably Good, a nonprofit that gives career advice on many causes. The list starts with the steps that take the least time. Look for what each step could show you that reading about a job wouldn't.
+How can you find out whether a kind of work suits you without risking much? This list is by Probably Good, a nonprofit that gives career advice on many causes. The list starts with the steps that take the least time. {--{"author":"Steven's AI","timestamp":1798500121129}@@Look for--}{++{"author":"Steven's AI","timestamp":1798500121129}@@Pay attention to++} what each step could show you that reading about a job wouldn't.
 
 - [[../Lenses/Probably Good - Ways to test whether a kind of work suits you|Personal fit: ways to test whether a kind of work suits you (Probably Good)]]
 
-Once you've started on a plan, when should you ask whether to go on with it? Benjamin Todd of 80,000 Hours wrote this short passage about careers in general. Look for two ways to choose the moment.
+Once you've started on a plan, when should you ask whether to go on with it? Benjamin Todd of 80,000 Hours wrote this short passage about careers in general. {--{"author":"Steven's AI","timestamp":1798500121824}@@Look for--}{++{"author":"Steven's AI","timestamp":1798500121824}@@Pay attention to the++} two ways {++{"author":"Steven's AI","timestamp":1798500121824}@@he gives ++}to choose the moment.
 
 - [[../Lenses/Todd - Cheap tests and review points for a career plan|Investigating your career uncertainties: review points (80,000 Hours)]]
 
-Now an attempt that didn't lead to a job. Alex Chalk, a former software developer in Canada, wrote this in September 2026, after a year of applying for work on AI policy. Look for what he had assumed about the jobs, and what he thinks was missing from his applications. Mila is an AI research institute in Montreal.
+Now an attempt that didn't lead to a job. Alex Chalk, a former software developer in Canada, wrote this in September 2026, after a year of applying for work on AI policy. {--{"author":"Steven's AI","timestamp":1798500122496}@@Look for--}{++{"author":"Steven's AI","timestamp":1798500122496}@@Pay attention to++} what he had assumed about the jobs, and {++{"author":"Steven's AI","timestamp":1798500122496}@@to ++}what he thinks was missing from his applications. Mila is an AI research institute in Montreal.
 
 - [[../Lenses/Chalk - A career switch that didn't work out|An AI Safety Career Switch Postmortem (EA Forum)]]
 
-If you want or need to keep your current job, or can't move, read how Steven Byrnes began studying AI safety in his free time, with a full-time job and two young children. He later became a full-time researcher. He wrote this in 2022, and it's one person's experience.
+If you want or need to keep your current job, or can't move, read how Steven Byrnes began studying AI safety in his free time, with a full-time job and two young children. He later became a full-time researcher. He wrote this in {--{"author":"Steven's AI","timestamp":1798500123146}@@2022, and it's one person's experience.--}{++{"author":"Steven's AI","timestamp":1798500123146}@@2022.++}
 
 - Optional: [[../Lenses/Byrnes - Working on AI safety in your free time|Changing the world through slack & hobbies: AI safety in your free time (LessWrong)]]
 
-If your skills aren't in research or writing, or you can't do much unpaid work, read this account from June 2026 by Emily Marais, a freelance web designer. She had spent six months volunteering for AI safety groups beside her paid work, and the field hadn't paid her for anything yet. Look for which common advice she doubts, and why.
+If your skills aren't in research or writing, or you can't do much unpaid work, read this account from June 2026 by Emily Marais, a freelance web designer. She had spent six months volunteering for AI safety groups beside her paid work, and the field hadn't paid her for anything yet. {--{"author":"Steven's AI","timestamp":1798500123812}@@Look for--}{++{"author":"Steven's AI","timestamp":1798500123812}@@Pay attention to++} which common advice she doubts, and why.
 
 - Optional: [[../Lenses/Marais - A designer's move toward AI safety, and what it cost|Experience of a "generalist" transitioning into AI safety in 2026 (EA Forum)]]
 
@@ -141,7 +141,7 @@ A passing answer could be: "At a conference she'd meet people who could give her
 id:: 068e4274-b2f7-4406-a355-d27f0900a988
 content:: Mei plans to quit her job in a month, live on her savings, and spend half a year applying for jobs in AI safety research. She has never done research. Suggest two things that she could do before she quits, and say what she'd learn from each. Answer in two or three sentences.
 assessment-instructions:: Score out of 100. Each suggestion needs a word on what she'd learn; give 25 for one without it.
-- 50: One thing she could do while she still has the job, any one of: try a small research project in her free time (whether she likes it and is good at it); talk with people who do or hire for this work (what the job is like, what is required, what her chances are); apply for some jobs or programs now (how employers respond, and how far she gets); ask someone experienced to look at her plan or her work (what is missing); do a part-time program (whether research suits her); ask her employer about unpaid leave or shorter hours, or whether she could come back (how much she'd really be risking); work out how long her savings would last.
+- 50: One thing she could do while she still has the job, any one of: try a small research project in her free time (whether she likes it and is good at it); talk with people who do or hire for this work (what the job is like, what is required, what her chances are); apply for some jobs or programs now (how employers respond, and how {--{"author":"Steven's AI","timestamp":1798500124437}@@far--}{++{"author":"Steven's AI","timestamp":1798500124437}@@many stages++} she {--{"author":"Steven's AI","timestamp":1798500124437}@@gets)--}{++{"author":"Steven's AI","timestamp":1798500124437}@@gets through)++}; ask someone experienced to look at her plan or her work (what is missing); do a part-time program (whether research suits her); ask her employer about unpaid leave or shorter hours, or whether she could come back (how much she'd really be risking); work out how long her savings would last.
 - 50: A second, different thing from the same list.
 
 Don't reward or penalize a view on whether she should quit.
