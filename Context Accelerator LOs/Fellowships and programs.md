@@ -70,7 +70,7 @@ Whom do these programs leave out? Chris Clay applied to one fellowship after ano
 
 - [[../Lenses/Clay - Whom the AI safety programs leave out|AI Safety's Talent Pipeline is Over-optimised for Researchers (EA Forum)]]
 
-What happens after a fellowship? This short page is from The Safety Apprentice, a website for people entering the field. Its {--{"author":"Steven's AI","timestamp":1798500056152}@@founder,--}{++{"author":"Steven's AI","timestamp":1798500056152}@@founder is++} David{--{"author":"Steven's AI","timestamp":1798500056152}@@ Williams-King, also works at ERA, which runs a research fellowship. Look for --}{++{"author":"Steven's AI","timestamp":1798500056152}@@ Williams-King. Pay attention to ++}what he says employers want, and {++{"author":"Steven's AI","timestamp":1798500056152}@@to ++}how he thinks a fellowship can help. "Research taste" is the ability to tell which research questions are worth pursuing.
+What happens after a fellowship? This short page is from The Safety Apprentice, a website for people entering the field. Its founder is David Williams-King. Pay attention to what he says employers want, and to how he thinks a fellowship can help. "Research taste" is the ability to tell which research questions are worth pursuing.
 
 - [[../Lenses/Williams-King - Why it's hard to get hired in AI safety|Why it's hard to get hired right now (The Safety Apprentice)]]
 
