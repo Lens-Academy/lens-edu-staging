@@ -62,7 +62,7 @@ Field-builders work on AI risk by helping other people to work on it. These two 
 
 - [[../Lenses/Gertler - What field-builders do and how it can backfire|AI safety fieldbuilding (80,000 Hours)]]
 
-Last, read two parts of another 80,000 Hours career guide, this one by Matt Beard on advocacy. Look for how the four kinds of job that he describes differ, and for how advocacy can harm its own cause.
+Last, read two parts of another 80,000 Hours career guide, this one by Matt Beard on advocacy. {--{"author":"Steven's AI","timestamp":1798485088705}@@Look for--}{++{"author":"Steven's AI","timestamp":1798485088705}@@Pay attention to++} how the four kinds of job that he describes differ, and {--{"author":"Steven's AI","timestamp":1798485088705}@@for how--}{++{"author":"Steven's AI","timestamp":1798485088705}@@to the ways he says++} advocacy can harm its own cause.
 
 - [[../Lenses/Beard - What advocates do and how advocacy can backfire|AI safety advocacy (80,000 Hours)]]
 
