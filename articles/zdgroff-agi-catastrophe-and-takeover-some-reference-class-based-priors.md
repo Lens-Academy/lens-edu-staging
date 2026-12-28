@@ -103,7 +103,7 @@ Reasons not to believe it:
 - Biological causes of extinction may differ from AGI-related causes.
 - Intelligent species, including humans may be qualitatively different from superhuman AGI.
 
-**🟩 (green) Known Human Extinction Risks**
+**🟩 Known Human Extinction Risks**
 
 _What is the chance humanity goes extinct from a plausibly alleged extinction threat?_
 
