@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know what people in AI safety usually mean by an "inside view": a view that you've reached by thinking through the reasons yourself. (Forecasters use the same words for something else: a prediction based on the details of a case.) Know the difference between your own impression and your all-things-considered view, which also takes into account what other people believe. Know when it makes sense to defer (to rely on someone else's judgment) and when to work a question out yourself, and know how to begin.
+Know what people in AI safety usually mean by an "inside view": {--{"author":"Steven's AI","timestamp":1798501348929}@@a view that you've--}{++{"author":"Steven's AI","timestamp":1798501348929}@@your own impression of a question,++} reached by thinking through the reasons yourself. (Forecasters use the same words for something else: a prediction based on the details of a case.) Know the difference between your own impression and your all-things-considered view, which also takes into account what other people believe. Know when it makes sense to defer (to rely on someone else's judgment) and when to work a question out yourself, and know how to begin.
 
 Nobody has time to check everything they believe about AI, and the experts disagree. If you keep track of what you've worked out yourself and what you've taken from others, you can tell people what your view rests on, and choose which questions are worth your own time.
 
