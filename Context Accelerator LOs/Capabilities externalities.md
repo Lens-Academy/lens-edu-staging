@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Understand how work meant to make AI safer can also help more powerful AI arrive sooner. People in AI safety call this side effect "capabilities externalities": "capabilities" means what AI can do, and an "externality" is a side effect on others. Know the main ways it can happen, what to ask about a particular project, and {--{"author":"Steven's AI","timestamp":1798500599076}@@why some people think that the worry is serious while others think that it's overblown.--}{++{"author":"Steven's AI","timestamp":1798500599076}@@the main points on which people disagree about how much the worry matters.++}
+Understand how work meant to make AI safer can also help more powerful AI arrive sooner. People in AI safety call this side effect "capabilities externalities": "capabilities" means what AI can do, and an "externality" is a side effect on others. Know the main ways it can happen, what to ask about a particular project, and the main points on which people disagree about how much the worry matters.
 
 The issue comes up when researchers, funders and founders who worry about AI risk choose projects and decide what to publish. If you know what the disagreement is about, you can ask useful questions about a project, and follow arguments over whether past work in AI safety did more good or more harm.
 
