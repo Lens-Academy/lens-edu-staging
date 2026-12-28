@@ -62,7 +62,7 @@ Next, the companies that develop the models. In January 2026, researchers at Epo
 
 - [[../Lenses/Sevilla - Can AI companies become profitable (summary and outlook)|Can AI companies become profitable? (Epoch AI)]]
 
-How fast is revenue growing? In August 2026, Josh You and Lynette Bye, also of Epoch AI, looked at figures for OpenAI and Anthropic, some of them from news reports. Look for why they think that AI could become a very large industry even if models stopped improving. A "run rate" is recent revenue turned into a yearly figure.
+How fast is revenue growing? In August 2026, Josh You and Lynette Bye, also of Epoch AI, looked at figures for OpenAI and Anthropic, some of them from news reports. {--{"author":"Steven's AI","timestamp":1798498549503}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498549503}@@Pay attention to++} why they think that AI could become a very large industry even if models stopped improving. A "run rate" is recent revenue turned into a yearly figure.
 
 - [[../Lenses/You and Bye - How fast AI companies' revenue is growing|An update on AI's most important number (Epoch AI)]]
 
@@ -70,11 +70,11 @@ Who uses all this? Four economists asked US workers whether they use AI in their
 
 - [[../Lenses/Bick - Who uses AI at work and for what|What Work Does Generative AI Do? (Federal Reserve Bank of St. Louis)]]
 
-Is it a bubble? In these parts of a November 2026 explainer, Mary Kate Godfrey of the Council on Foreign Relations, a US think tank, gives reasons to think so and reasons to doubt it. Look for what "circular financing" is, and for how the companies that spend the most today differ from those in the internet boom of the late 1990s.
+Is it a bubble? In these parts of a November 2026 explainer, Mary Kate Godfrey of the Council on Foreign Relations, a US think tank, gives reasons to think so and reasons to doubt it. {--{"author":"Steven's AI","timestamp":1798498550250}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498550250}@@Pay attention to++} what "circular financing" is, and {--{"author":"Steven's AI","timestamp":1798498550250}@@for--}{++{"author":"Steven's AI","timestamp":1798498550250}@@to++} how the companies that spend the most today differ from those in the internet boom of the late 1990s.
 
 - [[../Lenses/Godfrey - Is the AI industry a bubble|Boom or Bubble? Understanding AI and the U.S. Economy (Council on Foreign Relations)]]
 
-Last, what would a crash mean for people who worry about AI risk? Benjamin Todd, a co-founder of the career-advice group 80,000 Hours, wrote about this in 2024, when he owned shares in AI companies. Look for three things that a crash could change. "Timelines" are estimates of when very capable AI will arrive, and Good Ventures is a foundation that funds AI safety work.
+Last, what would a crash mean for people who worry about AI risk? Benjamin Todd, a co-founder of the career-advice group 80,000 Hours, wrote about this in {--{"author":"Steven's AI","timestamp":1798498551015}@@2024, when he owned shares in AI companies. Look for --}{++{"author":"Steven's AI","timestamp":1798498551015}@@2024. Pay attention to the ++}three things that {++{"author":"Steven's AI","timestamp":1798498551015}@@he says ++}a crash could change. "Timelines" are estimates of when very capable AI will arrive, and Good Ventures is a foundation that funds AI safety work.
 
 - [[../Lenses/Todd - What an AI crash could mean for AI safety|AI stocks could crash: why does this matter? (Benjamin Todd)]]
 
