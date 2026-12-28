@@ -61,7 +61,7 @@ How well do you know Anthropic: what it is, who controls it, what it has done on
 - [[Pause debate]]
 
 ## Lenses
-Start with this news report, published when Anthropic went public in November 2026. It covers what the company is and why people argue about it. Look for what its leaders say about building AI when they think that it could be dangerous, and what others say.
+Start with this news report, published when Anthropic went public in November 2026. It covers what the company is and why people argue about it. {--{"author":"Steven's AI","timestamp":1798485350630}@@Look for--}{++{"author":"Steven's AI","timestamp":1798485350630}@@Pay attention to++} what its leaders say about building AI when they think that it could be dangerous, and {++{"author":"Steven's AI","timestamp":1798485350630}@@to ++}what others say.
 
 - [[../Lenses/ITV News - Anthropic's IPO caps an explosive growth period|Anthropic's IPO caps an explosive growth period for the AI startup, filled with contradictions (ITV News)]]
 
