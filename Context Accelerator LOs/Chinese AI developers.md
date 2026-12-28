@@ -61,15 +61,15 @@ How well do you know the companies that build China's leading AI models: who the
 - [[Export controls]]
 
 ## Lenses
-Start with short profiles of ten companies, from an article of September 2026 in the Moroccan magazine TelQuel. {--{"author":"Steven's AI","timestamp":1798485495023}@@Look for--}{++{"author":"Steven's AI","timestamp":1798485495023}@@Pay attention to++} how the companies differ in what they sell and in how openly they release their models. The nicknames and verdicts are the writer's, and you don't need to remember the model names or rankings.
+Start with short profiles of ten companies, from an article of September 2026 in the Moroccan magazine TelQuel. Pay attention to how the companies differ in what they sell and in how openly they release their models. The nicknames and verdicts are the writer's, and you don't need to remember the model names or rankings.
 
 - [[../Lenses/Choukrallah - Top 10 Chinese AI players (company by company)|DeepSeek, Qwen, Kimi… How good are the top 10 Chinese AI players? (TelQuel)]]
 
-Next, a December 2026 report by Rhodium Group, a US research firm. The lens shows parts on openness and on the gap with US models. {--{"author":"Steven's AI","timestamp":1798485495836}@@Look for--}{++{"author":"Steven's AI","timestamp":1798485495836}@@Pay attention to++} why so many of these companies began to publish their best models, and {++{"author":"Steven's AI","timestamp":1798485495836}@@to ++}what is now changing. It treats distillation as established; a later reading covers how that is disputed.
+Next, a December 2026 report by Rhodium Group, a US research firm. The lens shows parts on openness and on the gap with US models. Pay attention to why so many of these companies began to publish their best models, and to what is now changing. It treats distillation as established; a later reading covers how that is disputed.
 
 - [[../Lenses/Qi and Tian - Winter is coming (openness and the performance gap)|Winter Is Coming: The Diminishing Edge of Chinese AI Models (Rhodium Group)]]
 
-{--{"author":"Steven's AI","timestamp":1798485496573}@@The next two readings give different estimates--}{++{"author":"Steven's AI","timestamp":1798485496573}@@Estimates++} of the {--{"author":"Steven's AI","timestamp":1798485496573}@@gap. The first is a--}{++{"author":"Steven's AI","timestamp":1798485496573}@@gap differ. This++} US government institute's report of May 2026 on one of DeepSeek's {--{"author":"Steven's AI","timestamp":1798485496573}@@models. Look for why its result differs from DeepSeek's own.--}{++{"author":"Steven's AI","timestamp":1798485496573}@@models gives a larger gap than DeepSeek's own results. Pay attention to the reasons it gives for the difference.++} You don't need to know the names of the tests.
+Estimates of the gap differ. This US government institute's report of May 2026 on one of DeepSeek's models gives a larger gap than DeepSeek's own results. Pay attention to the reasons it gives for the difference. You don't need to know the names of the tests.
 
 - [[../Lenses/CAISI - Evaluation of DeepSeek V4 Pro (key findings and comparison)|CAISI Evaluation of DeepSeek V4 Pro (US Center for AI Standards and Innovation)]]{--{"author":"Steven's AI","timestamp":1798485496573}@@
 
