@@ -60,7 +60,7 @@ If someone says they're 90% sure, how often are they right? These two short extr
 
 - {++{"author":"Steven's AI","timestamp":1798499604350}@@Optional: ++}[[../Lenses/Grace - Calibration of a thousand predictions|Calibration of a thousand predictions (LessWrong)]]
 
-Next, a case that involves AI. In 2022, the Forecasting Research Institute asked specialists and "superforecasters", people with very good forecasting records, about risks to humanity. In this post from 2025, the institute checks the answers that can already be checked. Look for what it says about using short-run results to judge long-run estimates.
+Next, a case that involves AI. In 2022, the Forecasting Research Institute asked specialists and "superforecasters", people with very good forecasting records, about risks to humanity. In this post from 2025, the institute checks the answers that can already be checked. {--{"author":"Steven's AI","timestamp":1798499612242}@@Look for--}{++{"author":"Steven's AI","timestamp":1798499612242}@@Pay attention to++} what it says about using short-run results to judge long-run estimates.
 
 - [[../Lenses/Forecasting Research Institute - Short-run accuracy and long-run risk|What did forecasters get right and wrong? (Forecasting Research Institute)]]
 
