@@ -52,11 +52,11 @@ How well do you know how earlier dangerous technologies, such as nuclear weapons
 - [[International AI treaty]]
 
 ## Lenses
-Start with nuclear weapons. Carl Robichaud leads work on nuclear weapons policy at the grantmaker Longview Philanthropy. {--{"author":"Steven's AI","timestamp":1798495625732}@@Look for--}{++{"author":"Steven's AI","timestamp":1798495625732}@@Pay attention to++} his reasons why few countries have nuclear weapons, although many could have built them, and {--{"author":"Steven's AI","timestamp":1798495625732}@@for--}{++{"author":"Steven's AI","timestamp":1798495625732}@@to++} his view, at the end, of what this means for AI. He wrote this in 2023. In February 2026, New START, the last treaty limiting US and Russian nuclear arsenals, expired.
+Start with nuclear weapons. Carl Robichaud leads work on nuclear weapons policy at the grantmaker Longview Philanthropy. Pay attention to his reasons why few countries have nuclear weapons, although many could have built them, and to his view, at the end, of what this means for AI. He wrote this in 2023. In February 2026, New START, the last treaty limiting US and Russian nuclear arsenals, expired.
 
 - [[../Lenses/Robichaud - Why so few countries have nuclear weapons|The Puzzle of Non-Proliferation (Asterisk)]]
 
-The next lens is a short part of an article by the journalist Matt Field about the treaty that bans biological weapons. {--{"author":"Steven's AI","timestamp":1798495635666}@@Look for--}{++{"author":"Steven's AI","timestamp":1798495635666}@@Pay attention to++} how this treaty differs from the nuclear and chemical ones, and {++{"author":"Steven's AI","timestamp":1798495635666}@@to ++}how it was broken.
+The next lens is a short part of an article by the journalist Matt Field about the treaty that bans biological weapons. Pay attention to how this treaty differs from the nuclear and chemical ones, and to how it was broken.
 
 - [[../Lenses/Field - The biological weapons treaty and the Soviet program|Can a 1975 bioweapons ban handle today's biothreats? (Bulletin of the Atomic Scientists)]]
 
@@ -68,7 +68,7 @@ If you don't know how countries agreed to phase out the chemicals that damage th
 
 - Optional: [[../Lenses/Jehn - How the ozone treaty came about|The success and failure of the Montreal Protocol (EA Forum)]]
 
-Last, a 2024 article compares AI with nuclear weapons. Its authors, Kevin Klyman and Raphael Piliero, think that the differences matter more than the similarities. {--{"author":"Steven's AI","timestamp":1798495645520}@@Compare their points with Robichaud's, and notice--}{++{"author":"Steven's AI","timestamp":1798495645520}@@Pay attention to++} which of the differences {++{"author":"Steven's AI","timestamp":1798495645520}@@they name ++}also apply to the other cases.
+Last, a 2024 article compares AI with nuclear weapons. Its authors, Kevin Klyman and Raphael Piliero, think that the differences matter more than the similarities. Pay attention to which of the differences they name also apply to the other cases.
 
 - [[../Lenses/Klyman and Piliero - How AI is like and unlike nuclear weapons|AI and the A-bomb: what the analogy captures and misses (Bulletin of the Atomic Scientists)]]
 
