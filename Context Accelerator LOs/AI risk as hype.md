@@ -57,11 +57,11 @@ How well do you know the claim that talk of AI risk is hype that serves AI compa
 - [[Present harms vs. x-risk]]
 
 ## Lenses
-Start with the claim, as people who make it put it. This September 2026 article is from the Bulletin of the Atomic Scientists, a magazine about threats to humanity. Boyan Milanov, one of the people quoted, is a researcher at the AI Now Institute, which studies the power of tech companies. {--{"author":"Steven's AI","timestamp":1798496526006}@@Look for--}{++{"author":"Steven's AI","timestamp":1798496526006}@@Pay attention to++} how warnings could help a company with investors and with rules, and {--{"author":"Steven's AI","timestamp":1798496526006}@@for--}{++{"author":"Steven's AI","timestamp":1798496526006}@@to++} why these critics doubt the warnings themselves.
+Start with the claim, as people who make it put it. This September 2026 article is from the Bulletin of the Atomic Scientists, a magazine about threats to humanity. Boyan Milanov, one of the people quoted, is a researcher at the AI Now Institute, which studies the power of tech companies. Pay attention to how warnings could help a company with investors and with rules, and to why these critics doubt the warnings themselves.
 
 - [[../Lenses/Goudarzi - Why critics say AI companies gain from doom talk|How the bad science of AI doomerism is good for big business (Bulletin of the Atomic Scientists)]]
 
-Next, two replies from people who work on AI risk. In the first, from April 2026, the researcher Katja Grace lists her own experiences year by year, starting before today's AI companies existed. MIRI, where she once worked, is an institute that studies the risks of advanced AI. {--{"author":"Steven's AI","timestamp":1798496534106}@@Notice which--}{++{"author":"Steven's AI","timestamp":1798496534106}@@Her story answers one++} form of the {--{"author":"Steven's AI","timestamp":1798496534106}@@claim her story answers.--}{++{"author":"Steven's AI","timestamp":1798496534106}@@claim: that the heads of AI companies invented AI risk.++}
+Next, two replies from people who work on AI risk. In the first, from April 2026, the researcher Katja Grace lists her own experiences year by year, starting before today's AI companies existed. MIRI, where she once worked, is an institute that studies the risks of advanced AI. Her story answers one form of the claim: that the heads of AI companies invented AI risk.
 
 - [[../Lenses/Grace - AI risk before the AI companies|AI risk was not invented by AI CEOs to hype their companies (Katja Grace)]]
 
