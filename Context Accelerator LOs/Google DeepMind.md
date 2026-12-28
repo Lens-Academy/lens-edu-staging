@@ -67,19 +67,19 @@ Start with this two-minute explainer from July 2026, which says what the lab is 
 
 - [What is Google DeepMind? (Quartz)](https://qz.com/what-is-google-deepmind)
 
-The next report, from August 2026, covers the change at the top of the lab. {--{"author":"Steven's AI","timestamp":1798485398079}@@Look for--}{++{"author":"Steven's AI","timestamp":1798485398079}@@Pay attention to++} who now reports to whom, and {++{"author":"Steven's AI","timestamp":1798485398079}@@to ++}what the staff and Google{--{"author":"Steven's AI","timestamp":1798485398079}@@ each--} say about it. The staff are quoted anonymously. Micah Hill-Smith, quoted near the end, runs a company that compares AI models.
+The next report, from August 2026, covers the change at the top of the lab. Pay attention to who now reports to whom, and to what the staff and Google say about it. The staff are quoted anonymously. Micah Hill-Smith, quoted near the end, runs a company that compares AI models.
 
 - [[../Lenses/Nolan - Behind the exit of DeepMind's CEO (control and defense work)|Behind the exit of DeepMind's CEO (Fortune)]]
 
-In this short part of a podcast interview, Rohin Shah, who leads one of the lab's safety teams, says what happens if his team thinks that a model isn't safe to release. It was recorded in December 2025, before the change at the top. {--{"author":"Steven's AI","timestamp":1798485407584}@@Look for--}{++{"author":"Steven's AI","timestamp":1798485407584}@@Pay attention to++} who makes the decision.
+In this short part of a podcast interview, Rohin Shah, who leads one of the lab's safety teams, says what happens if his team thinks that a model isn't safe to release. It was recorded in December 2025, before the change at the top. Pay attention to who makes the decision.
 
 - [[../Lenses/Shah - Does the safety team have veto power at Google DeepMind|Rohin Shah on what it's really like to run AGI safety at Google DeepMind (80,000 Hours)]]
 
-Sophie Williams is a researcher at GovAI, a research institute that studies AI governance. Here she assesses the current version of the Frontier Safety Framework. A "CCL" is one of its danger levels, and a "TCL" is a new, lower level. {--{"author":"Steven's AI","timestamp":1798485418661}@@Look for--}{++{"author":"Steven's AI","timestamp":1798485418661}@@Pay attention to++} what she thinks the policy does well, and {++{"author":"Steven's AI","timestamp":1798485418661}@@to ++}what she finds missing.
+Sophie Williams is a researcher at GovAI, a research institute that studies AI governance. Here she assesses the current version of the Frontier Safety Framework. A "CCL" is one of its danger levels, and a "TCL" is a new, lower level. Pay attention to what she thinks the policy does well, and to what she finds missing.
 
 - [[../Lenses/Williams - Google DeepMind's Frontier Safety Framework v3.1 (summary and assessment)|Google DeepMind's Frontier Safety Framework v3.1 (Frontier Risk)]]
 
-The last reading is from an essay that Demis Hassabis published in July 2026, when he still led the lab. He proposes a body that would test the most capable models. His example is FINRA, an industry-funded body that oversees stockbrokers in the US. {--{"author":"Steven's AI","timestamp":1798485419589}@@Look for--}{++{"author":"Steven's AI","timestamp":1798485419589}@@Pay attention to++} who would pay for the AI version, and {++{"author":"Steven's AI","timestamp":1798485419589}@@to ++}when testing would become a requirement.
+The last reading is from an essay that Demis Hassabis published in July 2026, when he still led the lab. He proposes a body that would test the most capable models. His example is FINRA, an industry-funded body that oversees stockbrokers in the US. Pay attention to who would pay for the AI version, and to when testing would become a requirement.
 
 - [[../Lenses/Hassabis - A framework for a frontier AI standards body (the proposal)|A Framework for Frontier AI and the Dawning of a New Age (Demis Hassabis)]]
 
