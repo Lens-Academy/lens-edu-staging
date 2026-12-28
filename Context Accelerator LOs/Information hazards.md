@@ -125,7 +125,7 @@ A passing answer could be: "Once people know that it's possible, someone who wan
 id:: 8a08f1b1-1f24-4d10-ac6d-59c84009819d
 content:: Four researchers have each written about a different weakness in the safeguards of AI models. Whose finding could be published in full with the least risk of adding to harm?
 options::
-- [x] Amir's: {--{"author":"Steven's AI","timestamp":1798500642746}@@many papers have described the weakness,--}{++{"author":"Steven's AI","timestamp":1798500642746}@@the weakness was fixed long ago,++} and {--{"author":"Steven's AI","timestamp":1798500642746}@@developers have fixed--}{++{"author":"Steven's AI","timestamp":1798500642746}@@many papers already describe++} it
+- [x] Amir's: the weakness was fixed long ago, and many papers already describe it
 - Bea's: the weakness is in models used today, and developers haven't heard of it
 - Carl's: developers know about the weakness, but nobody has found a way to fix it
 - Dana's: the weakness is easy to use, and she is the first person to notice it
