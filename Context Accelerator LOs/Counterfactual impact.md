@@ -55,7 +55,7 @@ If someone told you that a job or a grant would make a big difference, how well 
 - [[Expected value]]
 
 ## Lenses
-How much of what a job or a grant achieves is really down to the person who took the job, or the funder who paid? This introduction comes from Probably Good, a nonprofit that gives career advice. Its examples are a soup kitchen and a medical career. {--{"author":"Steven's AI","timestamp":1798499090411}@@Look for--}{++{"author":"Steven's AI","timestamp":1798499090411}@@Pay attention to++} the two questions it asks about the person who would have taken your place.
+How much of what a job or a grant achieves is really down to the person who took the job, or the funder who paid? This introduction comes from Probably Good, a nonprofit that gives career advice. Its examples are a soup kitchen and a medical career. Pay attention to the two questions it asks about the person who would have taken your place.
 
 - [[../Lenses/probablygood-counterfactual-impact-why-considering-alternatives-can-boost-your-impact|Counterfactual impact (Probably Good)]]
 
@@ -63,21 +63,21 @@ When would nobody have taken your place? Kirsten, who writes from a career in po
 
 - [[../Lenses/Kirsten - Jobs that no one else would do|Jobs that no one else would do (EA Forum)]]
 
-But what if hundreds of people apply for the same job? Robert Wiblin of 80,000 Hours, a career-advice group focused mainly on AI risk, explored this question with a simple model in 2019. The lens shows his short answer. {--{"author":"Steven's AI","timestamp":1798499098923}@@Look for--}{++{"author":"Steven's AI","timestamp":1798499098923}@@Pay attention to++} what the answer depends on, and {--{"author":"Steven's AI","timestamp":1798499098923}@@for--}{++{"author":"Steven's AI","timestamp":1798499098923}@@to++} how sure he is of it. "Variance" here means how much applicants differ in how well they'd do the job.
+But what if hundreds of people apply for the same job? Robert Wiblin of 80,000 Hours, a career-advice group focused mainly on AI risk, explored this question with a simple model in 2019. The lens shows his short answer. Pay attention to what the answer depends on, and to how sure he is of it. "Variance" here means how much applicants differ in how well they'd do the job.
 
 - [[../Lenses/Wiblin - When top candidates are replaceable|How replaceable are the top candidates in large hiring rounds? (80,000 Hours)]]
 
-Brenton Mayer, who works at 80,000 Hours, wrote the next post in October 2026 to persuade people to work at large AI safety organizations like his. {--{"author":"Steven's AI","timestamp":1798499109908}@@Follow--}{++{"author":"Steven's AI","timestamp":1798499109908}@@Pay attention to++} what happens to each person in his payroll example. The footnotes say what he is assuming.
+Brenton Mayer, who works at 80,000 Hours, wrote the next post in October 2026 to persuade people to work at large AI safety organizations like his. Pay attention to what happens to each person in his payroll example. The footnotes say what he is assuming.
 
 - [[../Lenses/Mayer - Replaceability at large AI safety organizations|Your work at a large AI safety organization is not replaceable (EA Forum)]]
 
-If an organization is doing well, how much would one more person or one more dollar add? This page by Probably Good is more cautious than Mayer about joining large organizations. {--{"author":"Steven's AI","timestamp":1798499110450}@@Look for--}{++{"author":"Steven's AI","timestamp":1798499110450}@@Pay attention to++} why Wikipedia's success says little about what the next donation will do, and {--{"author":"Steven's AI","timestamp":1798499110450}@@for--}{++{"author":"Steven's AI","timestamp":1798499110450}@@to++} when the next dollar can add more than the average one.
+If an organization is doing well, how much would one more person or one more dollar add? This page by Probably Good is more cautious than Mayer about joining large organizations. Pay attention to why Wikipedia's success says little about what the next donation will do, and to when the next dollar can add more than the average one.
 
 - [Marginal impact (Probably Good)](https://probablygood.org/core-concepts/marginal-impact/)
 
 The cards below apply the idea to grants, warn about how it gets misused, and say more about leverage.
 
-- Going further: [[../Lenses/Gertler - Would grants happen without the grantmaker|Grantmaking for AI safety: what about marginal impact? (80,000 Hours)]]: Aaron Gertler of 80,000 Hours argues that many good projects wouldn't get funded, or not in time, without more grantmakers. It's part of a guide that encourages people to become grantmakers.{--{"author":"Steven's AI","timestamp":1798499111154}@@ The two people he quotes work at Coefficient Giving, his former employer and the largest donor to 80,000 Hours.--}
+- Going further: [[../Lenses/Gertler - Would grants happen without the grantmaker|Grantmaking for AI safety: what about marginal impact? (80,000 Hours)]]: Aaron Gertler of 80,000 Hours argues that many good projects wouldn't get funded, or not in time, without more grantmakers. It's part of a guide that encourages people to become grantmakers.
 - Going further: [[../Lenses/Todd - Two misuses of the replaceability argument|"Replaceability" isn't as important as you might think (80,000 Hours)]]: in 2015, Benjamin Todd of 80,000 Hours described two ways in which people misuse an argument that his own organization had made popular. One is about jobs that do harm. The lens shows the first half.
 - Going further: [[../Lenses/probablygood-leverage-why-its-often-best-to-aim-big|Leverage (Probably Good)]]: which kinds of job give you influence over other people's time and money, and why such jobs can also do more harm.
 
