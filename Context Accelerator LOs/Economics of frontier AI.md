@@ -54,15 +54,15 @@ How well do you know where the money for frontier AI comes from, what it's spent
 - [[AI capabilities skepticism]]
 
 ## Lenses
-Start with the size of the spending. In these parts of a September 2026 article, David Rotman of MIT Technology Review compares it with what AI earns. {--{"author":"Steven's AI","timestamp":1798498530530}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498530530}@@Pay attention to++} what he says about borrowing, and about how fast chips go out of date. Rotman thinks that AI is in a bubble. "Hyperscalers" are companies that run very large data centers, such as Microsoft, Amazon and Google.
+Start with the size of the spending. In these parts of a September 2026 article, David Rotman of MIT Technology Review compares it with what AI earns. Pay attention to what he says about borrowing, and about how fast chips go out of date. Rotman thinks that AI is in a bubble. "Hyperscalers" are companies that run very large data centers, such as Microsoft, Amazon and Google.
 
 - [[../Lenses/Rotman - How much is spent on AI data centers and who pays|What's at stake in AI's trillion-dollar gamble (MIT Technology Review)]]
 
-Next, the companies that develop the models. In January 2026, researchers at Epoch AI estimated what OpenAI earned and spent on GPT-5, its main model in late 2025. {--{"author":"Steven's AI","timestamp":1798498538475}@@Look for --}{++{"author":"Steven's AI","timestamp":1798498538475}@@Pay attention to ++}the difference between the cost of running a model and the cost of developing one, and {--{"author":"Steven's AI","timestamp":1798498538475}@@for--}{++{"author":"Steven's AI","timestamp":1798498538475}@@to++} why they think that AI companies could well become profitable.{--{"author":"Steven's AI","timestamp":1798498538475}@@ Epoch AI has commercial relationships with several AI companies, including OpenAI and Anthropic.--}
+Next, the companies that develop the models. In January 2026, researchers at Epoch AI estimated what OpenAI earned and spent on GPT-5, its main model in late 2025. Pay attention to the difference between the cost of running a model and the cost of developing one, and to why they think that AI companies could well become profitable.
 
 - [[../Lenses/Sevilla - Can AI companies become profitable (summary and outlook)|Can AI companies become profitable? (Epoch AI)]]
 
-How fast is revenue growing? In August 2026, Josh You and Lynette Bye, also of Epoch AI, looked at figures for OpenAI and Anthropic, some of them from news reports. {--{"author":"Steven's AI","timestamp":1798498549503}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498549503}@@Pay attention to++} why they think that AI could become a very large industry even if models stopped improving. A "run rate" is recent revenue turned into a yearly figure.
+How fast is revenue growing? In August 2026, Josh You and Lynette Bye, also of Epoch AI, looked at figures for OpenAI and Anthropic, some of them from news reports. Pay attention to why they think that AI could become a very large industry even if models stopped improving. A "run rate" is recent revenue turned into a yearly figure.
 
 - [[../Lenses/You and Bye - How fast AI companies' revenue is growing|An update on AI's most important number (Epoch AI)]]
 
@@ -70,11 +70,11 @@ Who uses all this? Four economists asked US workers whether they use AI in their
 
 - [[../Lenses/Bick - Who uses AI at work and for what|What Work Does Generative AI Do? (Federal Reserve Bank of St. Louis)]]
 
-Is it a bubble? In these parts of a November 2026 explainer, Mary Kate Godfrey of the Council on Foreign Relations, a US think tank, gives reasons to think so and reasons to doubt it. {--{"author":"Steven's AI","timestamp":1798498550250}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498550250}@@Pay attention to++} what "circular financing" is, and {--{"author":"Steven's AI","timestamp":1798498550250}@@for--}{++{"author":"Steven's AI","timestamp":1798498550250}@@to++} how the companies that spend the most today differ from those in the internet boom of the late 1990s.
+Is it a bubble? In these parts of a November 2026 explainer, Mary Kate Godfrey of the Council on Foreign Relations, a US think tank, gives reasons to think so and reasons to doubt it. Pay attention to what "circular financing" is, and to how the companies that spend the most today differ from those in the internet boom of the late 1990s.
 
 - [[../Lenses/Godfrey - Is the AI industry a bubble|Boom or Bubble? Understanding AI and the U.S. Economy (Council on Foreign Relations)]]
 
-Last, what would a crash mean for people who worry about AI risk? Benjamin Todd, a co-founder of the career-advice group 80,000 Hours, wrote about this in {--{"author":"Steven's AI","timestamp":1798498551015}@@2024, when he owned shares in AI companies. Look for --}{++{"author":"Steven's AI","timestamp":1798498551015}@@2024. Pay attention to the ++}three things that {++{"author":"Steven's AI","timestamp":1798498551015}@@he says ++}a crash could change. "Timelines" are estimates of when very capable AI will arrive, and Good Ventures is a foundation that funds AI safety work.
+Last, what would a crash mean for people who worry about AI risk? Benjamin Todd, a co-founder of the career-advice group 80,000 Hours, wrote about this in 2024. Pay attention to the three things that he says a crash could change. "Timelines" are estimates of when very capable AI will arrive, and Good Ventures is a foundation that funds AI safety work.
 
 - [[../Lenses/Todd - What an AI crash could mean for AI safety|AI stocks could crash: why does this matter? (Benjamin Todd)]]
 
