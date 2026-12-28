@@ -56,7 +56,7 @@ Where does research on AI safety appear, and who checks it? This short part of a
 
 - [[../Lenses/Ahmed - Where AI safety research is published and discussed|Field-building and the epistemic culture of AI safety: where research is published and discussed]]
 
-Next, some practical advice on what to read and what to skip. Nathan Lambert, an AI researcher who writes the newsletter Interconnects, wrote this in 2024 about AI news in general. The lens shows four of his ten tips. Look for how he limits what he follows, and what he wants to know about the people he reads. Skip any examples from machine learning research that you don't recognize.
+Next, some practical advice on what to read and what to skip. Nathan Lambert, an AI researcher who writes the newsletter Interconnects, wrote this in 2024 about AI news in general. The lens shows four of his ten tips. {--{"author":"Steven's AI","timestamp":1798485212834}@@Look for--}{++{"author":"Steven's AI","timestamp":1798485212834}@@Pay attention to++} how he limits what he follows, and {++{"author":"Steven's AI","timestamp":1798485212834}@@to ++}what he wants to know about the people he reads. Skip any examples from machine learning research that you don't recognize.
 
 - [[../Lenses/Lambert - How to cultivate a high-signal AI feed (focus, incentives and kinds of source)|How to cultivate a high-signal AI feed (Nathan Lambert)]]
 
