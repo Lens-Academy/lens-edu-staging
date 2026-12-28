@@ -72,7 +72,7 @@ If you wonder whether extra work always adds less as more people join in, read t
 
 The card below shows a funder using the framework.
 
-- Going further: [[../Lenses/Karnofsky - AI risk as a philanthropic opportunity (opening)|Potential risks from advanced AI: the philanthropic opportunity (Open Philanthropy)]]: in 2016, Holden Karnofsky used the three factors to explain why the foundation he led, now called Coefficient Giving, would make AI risk a priority. {--{"author":"Steven's AI","timestamp":1798499178184}@@He now works at Anthropic, an AI company. --}The lens shows the opening, which sums up his reasons.
+- Going further: [[../Lenses/Karnofsky - AI risk as a philanthropic opportunity (opening)|Potential risks from advanced AI: the philanthropic opportunity (Open Philanthropy)]]: in 2016, Holden Karnofsky used the three factors to explain why the foundation he led, now called Coefficient Giving, would make AI risk a priority. The lens shows the opening, which sums up his reasons.
 
 ## Tests
 #### Question: Open
