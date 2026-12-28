@@ -61,7 +61,7 @@ Eliezer Yudkowsky, an AI researcher who thinks that advanced AI is very dangerou
 
 - [[../Lenses/Yudkowsky - Ordinary paranoia and removing assumptions|Security Mindset and Ordinary Paranoia (LessWrong)]]
 
-How can you do this with a plan of your own? The psychologist Gary Klein, who developed the premortem, explains how to run one with a team. Look for how a premortem changes what people are willing to say. The study that he mentions is by his own group.
+How can you do this with a plan of your own? The psychologist Gary Klein, who developed the premortem, explains how to run one with a team. {--{"author":"Steven's AI","timestamp":1798501397921}@@Look for--}{++{"author":"Steven's AI","timestamp":1798501397921}@@Pay attention to++} how {++{"author":"Steven's AI","timestamp":1798501397921}@@he says ++}a premortem changes what people are willing to say.{--{"author":"Steven's AI","timestamp":1798501397921}@@ The study that he mentions is by his own group.--}
 
 - [[../Lenses/Klein - The Pre-Mortem Method|The Pre-Mortem Method (Gary Klein, Psychology Today)]]
 
