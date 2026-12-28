@@ -66,7 +66,7 @@ The next two writers disagree about steelmanning. Hana Lee Goldin, who trained a
 
 - [[../Lenses/Goldin - What steelmanning is and what it's for|Steel-manning can be more useful than fact-checking (Card Catalog)]]
 
-Rob Bensinger, writing in 2022, would use steelmanning much less. The lens shows his summary, a quote from the grantmaker Holden Karnofsky and an earlier comment by Bensinger. Goldin expects people to recognize a good steelman as their own view. {--{"author":"Steven's AI","timestamp":1798501694196}@@Compare--}{++{"author":"Steven's AI","timestamp":1798501694196}@@Notice that Karnofsky says the steelmen of his arguments++} that {--{"author":"Steven's AI","timestamp":1798501694196}@@with what these two say.--}{++{"author":"Steven's AI","timestamp":1798501694196}@@he has seen rarely resemble his actual views.++} "Object-level" means about the subject itself, and a "crux" is a point that would change someone's mind.
+Rob Bensinger, writing in 2022, would use steelmanning much less. The lens shows his summary, a quote from the grantmaker Holden Karnofsky and an earlier comment by Bensinger. Goldin expects people to recognize a good steelman as their own view. Notice that Karnofsky says the steelmen of his arguments that he has seen rarely resemble his actual views. "Object-level" means about the subject itself, and a "crux" is a point that would change someone's mind.
 
 - [[../Lenses/Bensinger - The ideological Turing test and steelmanning|ITT-passing and civility are good; "charity" is bad; steelmanning is niche (LessWrong)]]
 
