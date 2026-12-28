@@ -39,8 +39,6 @@ We want you to start noticing these asymmetries. There are many of them, and the
 
 What problems can we predict even before we build the systems we expect to encounter them in?
 
-This is the longest of the three sections (1 hour 25 minutes). It contains five readings and one video. Most readings take between 6 and 13 minutes, with a longer, 30-minute reading on Goodhart's law. You might want to allow some extra time to think through the arguments.
-
 We open this section with a short excerpt from Jeremy Gillen and Peter Barnett's work (6 minutes). Why do some researchers believe that making advanced AI safe requires fundamental breakthroughs? What makes them think that what we currently know might not be enough, even in principle?
 
 If you explored Levels 2 and 3 of the previous units, you are already familiar with the orthogonality thesis and instrumental convergence. Here, we go into more detail.
