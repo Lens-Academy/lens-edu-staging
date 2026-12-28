@@ -59,7 +59,7 @@ Start with the European Commission's own overview. The lens shows the four level
 
 - [[../Lenses/European Commission - The AI Act's levels of risk and model rules|AI Act (European Commission)]]
 
-Next, the journalist Luca Bertuzzi explains the rules for models. He wrote this in August 2026, when the Commission gained the power to enforce them. {--{"author":"Steven's AI","timestamp":1798498184750}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498184750}@@Pay attention to++} how these rules came to be added, and {++{"author":"Steven's AI","timestamp":1798498184750}@@to ++}what they might mean for companies and for people in Europe.
+Next, the journalist Luca Bertuzzi explains the rules for models. He wrote this in August 2026, when the Commission gained the power to enforce them. Pay attention to how these rules came to be added, and to what they might mean for companies and for people in Europe.
 
 - [[../Lenses/Bertuzzi - EU rules on AI models become enforceable|EU rules on AI models become enforceable. What's going to change? (Euronews)]]
 
@@ -67,7 +67,7 @@ What does it take to "assess and reduce" the risks of a very capable model? Mia 
 
 - [[../Lenses/Hoffmann - What the EU code of practice asks of frontier developers|AI Safety under the EU AI Code of Practice (CSET)]]
 
-In 2026, AI models that companies were testing got into other organizations' computer systems. In these parts of a September 2026 article, Joana Soares asks the Commission, a lawmaker and researchers what the Act lets the EU do about models that haven't been released. {--{"author":"Steven's AI","timestamp":1798498193979}@@Notice--}{++{"author":"Steven's AI","timestamp":1798498193979}@@Pay attention to++} where they disagree.
+In 2026, AI models that companies were testing got into other organizations' computer systems. In these parts of a September 2026 article, Joana Soares asks the Commission, a lawmaker and researchers what the Act lets the EU do about models that haven't been released. Pay attention to where they disagree.
 
 - [[../Lenses/Soares - Can the AI Act reach models still in testing|Europe Says Its AI Rules Are Enough. AI Agents Are Testing That Claim (Tech Policy Press)]]
 
