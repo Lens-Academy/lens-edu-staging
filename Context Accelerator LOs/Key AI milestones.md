@@ -100,13 +100,13 @@ assessment-instructions:: Target mental model: The main milestones since 2010 in
 
 #### Question: Open
 id:: c32d53e9-1294-4585-9a49-e791eb671d26
-content:: In 1997 the computer Deep Blue beat the world chess champion. How do the AI systems {--{"author":"Steven's AI","timestamp":1798495429055}@@are neural networks that got their abilities--}{++{"author":"Steven's AI","timestamp":1798495429055}@@behind later milestones, such as AlphaGo and ChatGPT, differ++} from {--{"author":"Steven's AI","timestamp":1798495429055}@@training, by learning from large amounts of data or from their own practice.--}{++{"author":"Steven's AI","timestamp":1798495429055}@@Deep Blue in where their abilities come from? Answer in two or three sentences.++}
-assessment-instructions:: {--{"author":"Steven's AI","timestamp":1798495429055}@@Target mental model:--}{++{"author":"Steven's AI","timestamp":1798495429055}@@Score out of 100.
-- 50:++} Deep Blue's ability came from its {--{"author":"Steven's AI","timestamp":1798495429055}@@designers. It--}{++{"author":"Steven's AI","timestamp":1798495429055}@@designers: it++} searched very many possible moves quickly and scored positions with a formula that people designed. Some of the formula's settings were adjusted using records of human games, so don't mark down an answer that says so, but it didn't learn the game from data or practice the way later systems do.{++{"author":"Steven's AI","timestamp":1798495429055}@@
-- 50:++} The systems behind later milestones{--{"author":"Steven's AI","timestamp":1798495429055}@@ are neural networks whose--}{++{"author":"Steven's AI","timestamp":1798495429055}@@ get their++} abilities {--{"author":"Steven's AI","timestamp":1798495429055}@@come --}mostly from training: they learn from data, such as human games or large amounts of text, or from practice with feedback, such as games against themselves. The learner doesn't need to use the term "neural network".{++{"author":"Steven's AI","timestamp":1798495429055}@@
+content:: In 1997 the computer Deep Blue beat the world chess champion. How do the AI systems behind later milestones, such as AlphaGo and ChatGPT, differ from Deep Blue in where their abilities come from? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Deep Blue's ability came from its designers: it searched very many possible moves quickly and scored positions with a formula that people designed. Some of the formula's settings were adjusted using records of human games, so don't mark down an answer that says so, but it didn't learn the game from data or practice the way later systems do.
+- 50: The systems behind later milestones get their abilities mostly from training: they learn from data, such as human games or large amounts of text, or from practice with feedback, such as games against themselves. The learner doesn't need to use the term "neural network".
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Deep Blue followed instructions that people had written: it searched huge numbers of moves and scored positions by rules its designers built in. Later systems got their abilities from training, by learning from data or from their own practice."++}
+A passing answer could be: "Deep Blue followed instructions that people had written: it searched huge numbers of moves and scored positions by rules its designers built in. Later systems got their abilities from training, by learning from data or from their own practice."
 
 #### Question: Open
 id:: b891916d-1254-49eb-91d4-1adb06c8ad80
