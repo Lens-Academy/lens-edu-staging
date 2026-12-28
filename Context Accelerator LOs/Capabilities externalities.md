@@ -56,19 +56,19 @@ If someone objected that an AI safety project would only speed up AI, how well c
 - [[Differential technological development]]
 
 ## Lenses
-Did people who worried about AI risk help to bring powerful AI closer? Start with this part of a July 2026 post by Henry Stanley, a tech founder and longtime member of the effective altruism movement (its members are "EAs"). {--{"author":"Steven's AI","timestamp":1798500609882}@@Look for--}{++{"author":"Steven's AI","timestamp":1798500609882}@@Pay attention to++} the ways in which he thinks that they did, and {--{"author":"Steven's AI","timestamp":1798500609882}@@for--}{++{"author":"Steven's AI","timestamp":1798500609882}@@to++} what he says nobody knows. RLHF, reinforcement learning from human feedback, trains a model to give answers that people rate highly.
+Did people who worried about AI risk help to bring powerful AI closer? Start with this part of a July 2026 post by Henry Stanley, a tech founder and longtime member of the effective altruism movement (its members are "EAs"). Pay attention to the ways in which he thinks that they did, and to what he says nobody knows. RLHF, reinforcement learning from human feedback, trains a model to give answers that people rate highly.
 
 - [[../Lenses/Stanley - How people worried about AI helped to build it|Maybe it was worse to be right about AI (Henry Stanley)]]
 
-Paul Christiano worked on RLHF at OpenAI, partly to prepare for harder safety problems. In this post from January 2023, he defends that work against the charge that it sped up AI. {--{"author":"Steven's AI","timestamp":1798500610528}@@Look for --}{++{"author":"Steven's AI","timestamp":1798500610528}@@Pay attention to ++}how large he thinks the speed-up was.{--{"author":"Steven's AI","timestamp":1798500610528}@@ Since September 2026 he has been on the board of the foundation that controls OpenAI.--} "Overdetermined" means that something would have happened anyway, for several other reasons.
+Paul Christiano worked on RLHF at OpenAI, partly to prepare for harder safety problems. In this post from January 2023, he defends that work against the charge that it sped up AI. Pay attention to how large he thinks the speed-up was. "Overdetermined" means that something would have happened anyway, for several other reasons.
 
 - [[../Lenses/Christiano - Did RLHF research speed up AI|Thoughts on the impact of RLHF research (LessWrong)]]
 
-Andrea {--{"author":"Steven's AI","timestamp":1798500611144}@@Miotti--}{++{"author":"Steven's AI","timestamp":1798500611144}@@Miotti, who now runs the campaign group ControlAI,++} and a co-author replied to him a few weeks later. {--{"author":"Steven's AI","timestamp":1798500611144}@@Miotti now runs ControlAI, which campaigns for a ban on superintelligence. Look for --}{++{"author":"Steven's AI","timestamp":1798500611144}@@Pay attention to ++}why they think that small speed-ups matter, and {--{"author":"Steven's AI","timestamp":1798500611144}@@for--}{++{"author":"Steven's AI","timestamp":1798500611144}@@to++} why they want stronger arguments than usual for work that speeds up AI.
+Andrea Miotti, who now runs the campaign group ControlAI, and a co-author replied to him a few weeks later. Pay attention to why they think that small speed-ups matter, and to why they want stronger arguments than usual for work that speeds up AI.
 
 - [[../Lenses/Miotti - Don't accelerate problems you're trying to solve|Don't accelerate problems you're trying to solve (LessWrong)]]
 
-Is it a bad sign if safety work makes AI more capable? In this part of a 2025 interview, Neel Nanda explains why he expects good safety work to do so. He led a safety research team at Google DeepMind at the {--{"author":"Steven's AI","timestamp":1798500611769}@@time, and left in December 2026. Look for--}{++{"author":"Steven's AI","timestamp":1798500611769}@@time. Pay attention to++} what he'd ask about a project instead.
+Is it a bad sign if safety work makes AI more capable? In this part of a 2025 interview, Neel Nanda explains why he expects good safety work to do so. He led a safety research team at Google DeepMind at the time. Pay attention to what he'd ask about a project instead.
 
 - [[../Lenses/Nanda - Should safety work make AI more capable|Should safety work make AI more capable? (80,000 Hours)]]
 
