@@ -169,7 +169,7 @@ id:: 92339069-ae65-4f78-8f03-28da7e23a0db
 content:: In May 2023 a one-sentence statement said that reducing the risk of extinction from AI should be a global priority. What set it apart from most earlier warnings about AI?
 options::
 - [x] The heads of leading AI companies were among the people who signed it
-- It was {--{"author":"Steven's AI","timestamp":1798495504462}@@the first public warning that AI could lead to human extinction--}{++{"author":"Steven's AI","timestamp":1798495504462}@@written by a panel of experts set up by governments++}
+- It was written by a panel of experts set up by governments
 - It committed the companies that signed it to pause their largest projects
 - It was based on new experiments in which AI systems had harmed people
 shuffle:: true
