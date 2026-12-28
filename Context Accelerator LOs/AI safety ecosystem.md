@@ -69,6 +69,7 @@ Start with {++{"author":"Steven's AI","timestamp":1798496710454}@@what different
 - [[../Lenses/Barnes - Nonprofits, governments++} and {--{"author":"Steven's AI","timestamp":1798496710454}@@outside--}{++{"author":"Steven's AI","timestamp":1798496710454}@@companies in AI safety (video excerpt)|The Most Important Graph in++} AI {--{"author":"Steven's AI","timestamp":1798496710454}@@companies.--}{++{"author":"Steven's AI","timestamp":1798496710454}@@Right Now: nonprofits, governments and companies (80,000 Hours)]]
 
 If you'd like a researcher's view from the other side,++} Bilal Chughtai wrote {--{"author":"Steven's AI","timestamp":1798496710454}@@it--}{++{"author":"Steven's AI","timestamp":1798496710454}@@this++} in January 2025, when he was about to join an AI company's safety team. The lens shows five of his points about what is easier inside {++{"author":"Steven's AI","timestamp":1798496710454}@@a company ++}and what is easier outside.
+
 - {++{"author":"Steven's AI","timestamp":1798496710454}@@Optional: ++}[[../Lenses/Chughtai - Safety research inside and outside AI companies|Reasons for and against working on technical AI safety at a frontier AI lab (LessWrong)]]
 
 The last stop is about where the field is based. Seth Lifland argues for setting up AI safety offices in more cities, and also lists the main arguments against doing so.
