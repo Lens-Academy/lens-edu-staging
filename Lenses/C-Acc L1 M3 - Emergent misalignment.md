@@ -1,7 +1,7 @@
 ---
 id: '6ffaee34-a076-49a1-b876-1cb2943571b7'
 title: "Emergent misalignment"
-tldr: "Researchers finetuned GPT-4o to write insecure code without telling the user. After that, about 20% of its answers to neutral, unrelated questions went against the values its developers had trained into it. The team could not fully explain why."
+tldr: "Researchers finetuned GPT-4o to write insecure code without telling the user. After that, about 20% of its answers to {--{"author":"Luc's AI","timestamp":1798465165870}@@neutral, --}{++{"author":"Luc's AI","timestamp":1798465165870}@@eight selected, ++}unrelated questions went against the values its developers had trained into it. {--{"author":"Luc's AI","timestamp":1798465165870}@@The team could not fully explain why."--}{++{"author":"Luc's AI","timestamp":1798465165870}@@Later work explains this only in part."++}
 reading_minutes: 5
 tutor_minutes: 0
 ---
