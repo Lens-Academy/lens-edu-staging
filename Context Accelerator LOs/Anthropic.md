@@ -6,7 +6,7 @@ courses:
 ---
 Know what Anthropic is: the company that makes the Claude AI models, founded in 2021 by former OpenAI employees, and one of the leading AI developers. Know who controls it, what its safety policy says and how that has changed, and what it did on safety in 2026. Know why its role is debated: it says that AI could be very dangerous, and it builds some of the most capable AI models.
 
-Anthropic comes up often in discussions of AI safety, and its decisions affect how frontier AI is built. Knowing the basics makes news and arguments about the company easier to follow.
+{--{"author":"Steven's AI","timestamp":1798485341281}@@Anthropic comes up often in discussions of AI safety, and its decisions affect how--}{++{"author":"Steven's AI","timestamp":1798485341281}@@Much of the argument over whether a company that worries about AI risk should itself build++} frontier AI is {--{"author":"Steven's AI","timestamp":1798485341281}@@built. Knowing the basics makes news--}{++{"author":"Steven's AI","timestamp":1798485341281}@@an argument about Anthropic: its strategy, its safety policy,++} and {--{"author":"Steven's AI","timestamp":1798485341281}@@arguments about the company easier to follow.--}{++{"author":"Steven's AI","timestamp":1798485341281}@@how both have held up in 2026.++}
 
 **What you'll be able to do:**
 - When asked, say in two or three sentences what Anthropic is, and why its role in AI is debated.
