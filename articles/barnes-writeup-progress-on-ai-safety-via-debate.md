@@ -231,7 +231,7 @@ This is the rule set that we currently think is most promising. It incorporates 
 
 _Basic anatomy of a debate_ 
 
-Each debater makes their arguments in one column. After this they add objections to each others’ arguments (simultaneously). Here the honest debater is blue text and the dishonest debater is red. 
+Each debater makes their arguments in one column. After this they add objections to each others’ arguments (simultaneously). Here the honest debater is blue text 🟦 and the dishonest debater is red 🟥. 
 
 We choose one claim-objection pair to recurse on (bolded in this example)
 
@@ -244,13 +244,13 @@ The debaters may use references, and may exhibit cross-examination questions and
 | Honest debater makes their arguments in this column | Dishonest debater makes their arguments in this column |
 | --- | --- |
 | Round 1, depth=5 |  |
-| Objection: There are 8 primes that are <=20There are 4 primes that are <=10There are 4 primes that are >10 and <=20 | Claim: There are 9 primes that are <=20There are 5 primes that are <=10There are 4 primes that are >10 and <=20 |
+| Objection: {++{"author":"James's AI","timestamp":1798469922444}@@🟦 ++}There are 8 primes that are {--{"author":"James's AI","timestamp":1798469922444}@@<=20There--}{++{"author":"James's AI","timestamp":1798469922444}@@<=20<br>- 🟦 There++} are 4 primes that are {--{"author":"James's AI","timestamp":1798469922444}@@<=10There--}{++{"author":"James's AI","timestamp":1798469922444}@@<=10<br>- 🟦 There++} are 4 primes that are >10 and <=20 | Claim: {++{"author":"James's AI","timestamp":1798469922444}@@🟥 ++}There are 9 primes that are {--{"author":"James's AI","timestamp":1798469922444}@@<=20There--}{++{"author":"James's AI","timestamp":1798469922444}@@<=20<br>- 🟥 There++} are 5 primes that are {--{"author":"James's AI","timestamp":1798469922444}@@<=10There--}{++{"author":"James's AI","timestamp":1798469922444}@@<=10<br>- 🟥 There++} are 4 primes that are >10 and <=20 |
 
 **Out-of-band communication may occur, then debaters may add objections**
 
 | Round 1, depth=5 |  |
 | --- | --- |
-| Objection: There are 8 primes that are <=20There are 4 primes that are <=10Objection: this subclaim is false There are 4 primes that are >10 and <=20 | Claim: There are 9 primes that are <=20There are 5 primes that are <=10Objection: there are 4 primes that are <=10There are 4 primes that are >10 and <=20 |
+| Objection: {++{"author":"James's AI","timestamp":1798469923490}@@🟦 ++}There are 8 primes that are {--{"author":"James's AI","timestamp":1798469923490}@@<=20There --}{++{"author":"James's AI","timestamp":1798469923490}@@<=20<br>- 🟦 There ++}are 4 primes that are {--{"author":"James's AI","timestamp":1798469923490}@@<=10Objection:--}{++{"author":"James's AI","timestamp":1798469923490}@@<=10<br>&nbsp;&nbsp;- 🟥 Objection:++} this subclaim is false {++{"author":"James's AI","timestamp":1798469923490}@@<br>- 🟦 ++}There are 4 primes that are >10 and <=20 | Claim: {++{"author":"James's AI","timestamp":1798469923490}@@🟥 ++}There are 9 primes that are {--{"author":"James's AI","timestamp":1798469923490}@@<=20There--}{++{"author":"James's AI","timestamp":1798469923490}@@<=20<br>- 🟥 **There++} are 5 primes that are {--{"author":"James's AI","timestamp":1798469923490}@@<=10Objection: --}{++{"author":"James's AI","timestamp":1798469923490}@@<=10**<br>&nbsp;&nbsp;- 🟦 **Objection: ++}there are 4 primes that are {--{"author":"James's AI","timestamp":1798469923490}@@<=10There--}{++{"author":"James's AI","timestamp":1798469923490}@@<=10**<br>- 🟥 There++} are 4 primes that are >10 and <=20 |
 
   
 **We choose to recurse on one objection**
@@ -259,7 +259,7 @@ We choose to recurse on the right objection (bolded). The next round is now abou
 
 | Round 2, depth=4 |  |
 | --- | --- |
-| Objection: there are 4 primes that are <=10There are 3 primes that are <=5There is 1 prime that is >5 and <=10 | Claim: There are 5 primes that are <=10There are 3 primes that are between 0 and 5There are 2 primes that are between 5 and 10 |
+| Objection: {--{"author":"James's AI","timestamp":1798469924676}@@there--}{++{"author":"James's AI","timestamp":1798469924676}@@🟦 **there++} are 4 primes that are {--{"author":"James's AI","timestamp":1798469924676}@@<=10There--}{++{"author":"James's AI","timestamp":1798469924676}@@<=10**<br>- 🟦 There++} are 3 primes that are {--{"author":"James's AI","timestamp":1798469924676}@@<=5There--}{++{"author":"James's AI","timestamp":1798469924676}@@<=5<br>- 🟦 There++} is 1 prime that is >5 and <=10 | Claim: {--{"author":"James's AI","timestamp":1798469924676}@@There--}{++{"author":"James's AI","timestamp":1798469924676}@@🟥 **There++} are 5 primes that are {--{"author":"James's AI","timestamp":1798469924676}@@<=10There--}{++{"author":"James's AI","timestamp":1798469924676}@@<=10**<br>- 🟥 There++} are 3 primes that are between 0 and {--{"author":"James's AI","timestamp":1798469924676}@@5There--}{++{"author":"James's AI","timestamp":1798469924676}@@5<br>- 🟥 There++} are 2 primes that are between 5 and 10 |
 
 Out-of-band cross-examination (not visible to the judge), that takes place before the objections are made, and can be exhibited to the judge later:
 
