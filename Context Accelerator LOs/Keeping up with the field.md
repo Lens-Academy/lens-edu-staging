@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know where AI safety is discussed, from online forums and papers to newsletters and podcasts, and what each kind of source is good for. Know how to follow the field in a limited amount of time, and how to decide how far to rely on what you read.
+Know where AI safety is discussed, from online forums and papers to newsletters and podcasts, and what each kind of source is good for. Know how to follow the field in a limited amount of time, and how to {--{"author":"Steven's AI","timestamp":1798485223642}@@decide--}{++{"author":"Steven's AI","timestamp":1798485223642}@@judge++} how {--{"author":"Steven's AI","timestamp":1798485223642}@@far--}{++{"author":"Steven's AI","timestamp":1798485223642}@@much++} to rely on what you read.
 
 Much of the discussion is in forum posts, blog posts and preprints, which often haven't been peer-reviewed. New ideas appear there quickly, but readers have to do more of the checking themselves.
 
@@ -40,7 +40,7 @@ Much of the discussion is in forum posts, blog posts and preprints, which often 
 
 ## Self-check
 How well do you know where AI safety is discussed, and how to judge what you read there?
-- I already follow the field in a way that works for me, and I could advise someone else on what to read and how far to trust it. → mastered
+- I already follow the field in a way that works for me, and I could advise someone else on what to read and how {--{"author":"Steven's AI","timestamp":1798485224611}@@far--}{++{"author":"Steven's AI","timestamp":1798485224611}@@much++} to trust it. → mastered
 - I know the main places and read some of them, but I don't have a good way of keeping up or of judging what I find. → check
 - I've come across a few posts or newsletters, but I couldn't say how the sources differ. → prime
 - I don't know where to look. → learn
