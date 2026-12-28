@@ -54,7 +54,7 @@ How well do you know what robots can and can't do, and why?
 - [[Ability to overpower humanity]]
 
 ## Lenses
-Start with a robot at work in a home. In this article from November 2026, the journalist Grace Huckins hires a cleaning robot from the startup Tau Robotics. Notice who is controlling the robot, and what the company gets out of each visit. The Waymos she mentions are driverless taxis.
+Start with a robot at work in a home. In this article from November 2026, the journalist Grace Huckins hires a cleaning robot from the startup Tau Robotics. {--{"author":"Steven's AI","timestamp":1798498638696}@@Notice--}{++{"author":"Steven's AI","timestamp":1798498638696}@@Pay attention to++} who is controlling the robot, and {++{"author":"Steven's AI","timestamp":1798498638696}@@to ++}what the company gets out of each visit. The Waymos she mentions are driverless taxis.
 
 - [[../Lenses/Huckins - A remotely controlled cleaning robot in customers' homes|I watched a humanoid robot clean my apartment (MIT Technology Review)]]
 
