@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know how AI safety grew from a concern that few people shared into a research field and a political issue. Know the main events, from the first worries in the 1950s to the debates of 2026, and why {--{"author":"Steven's AI","timestamp":1798495505303}@@each one--}{++{"author":"Steven's AI","timestamp":1798495505303}@@they++} mattered. Understand why some people who worried about AI founded companies to build it, and how the field's methods and members have changed.
+Know how AI safety grew from a concern that few people shared into a research field and a political issue. Know the main events, from the first worries in the 1950s to the debates of 2026, and why they mattered. Understand why some people who worried about AI founded companies to build it, and how the field's methods and members have changed.
 
 Much of what you'll read about AI safety refers back to earlier books, arguments and splits within the field. If you know the outline of its history, you can see where an idea or an organization comes from, and whether an argument was written with today's AI in mind.
 
