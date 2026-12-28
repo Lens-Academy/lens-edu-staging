@@ -139,7 +139,7 @@ Reasons not to believe it:
 - It is ambiguous how to distinguish what belongs to a collective and what belongs to individuals.
 - Socal orgnisations may be less (or more) intelligent than superhuman AGI.
 
-**🟨 (yellow) Naïve Posteriors from Previous Technologies**
+**🟨 Naïve Posteriors from Previous Technologies**
 
 _How likely can human extinction be from a threatening invention given prior inventions?_
 
@@ -160,7 +160,7 @@ Reasons not to believe it:
 - Extinction estimates depend heavily on the prior since we have never observed human extinction.
 - Here I am taking “chance of transformation” as another estimate of “share of resources controlled”, but it is quite a different way of thinking about that (in probabilities rather than fixed shares).
 
-**🟥 (red) Damages from and Power of AI Systems to Date**
+**🟥 Damages from and Power of AI Systems to Date**
 
 _How likely is it that current AI systems would cause human extinction?_
 
@@ -180,7 +180,7 @@ Reasons not to believe it:
 - Extinction likelihoods depend on extrapolations and judgment calls that are difficult to defend.
 - Economic estimates are currently very naïve and likely unrealistic.
 
-**🟥 (red) Rates of Product Defects**
+**🟥 Rates of Product Defects**
 
 _How often do various consumer products exhibit major defects?_
 
