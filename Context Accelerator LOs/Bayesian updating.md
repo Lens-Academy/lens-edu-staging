@@ -33,7 +33,7 @@ News about AI often sounds as if it should change your mind: a striking demo, a 
 %% Why this node, and why these parts: Learners keep meeting news about AI that is presented as important evidence, and people in the field talk about "priors" and "updating". The core is one question, how much more likely the evidence is if the claim is true than if it's false, because it does most of the work without any calculation. Priors are included because strong-looking evidence for an unlikely claim can still leave it unlikely; the example with a test that is right 90% of the time is the usual case. Missing evidence and expected evidence are one line each: they follow from the same question, and both come up in arguments about AI. The mistakes are ones that people on any side would accept as mistakes. The last one is stated in general terms; one question applies it to someone who doubts AI. Left out: the formula, and the passage on ratios in the first reading (the second reading has a worked example with counts out of 100); several reports that share one source (Calibration, Keeping up with the field); how base rates are chosen (Inside vs. outside view); and why people resist evidence (Scout mindset). %%
 
 ## Self-check
-How well do you know Bayesian updating, a way of deciding how {--{"author":"Steven's AI","timestamp":1798499564602}@@far--}{++{"author":"Steven's AI","timestamp":1798499564602}@@much++} new evidence should change your mind?
+How well do you know Bayesian updating, a way of deciding how much new evidence should change your mind?
 - I could teach it to someone else, and I use it when I read the news. → mastered
 - I could explain the basic idea, but I'd struggle to apply it to a real piece of news. → check
 - I've heard people talk about "priors" or "updating", but I couldn't explain what they mean. → prime
@@ -47,23 +47,23 @@ How well do you know Bayesian updating, a way of deciding how {--{"author":"Stev
 - [[Finding cruxes]]
 
 ## Lenses
-When does something count as evidence, and how strong is it? Spencer Greenberg and Travis M. answer both with a single question. They write for Clearer Thinking, a website that Greenberg founded and that makes free tools for better reasoning. {--{"author":"Steven's AI","timestamp":1798499565305}@@Look for--}{++{"author":"Steven's AI","timestamp":1798499565305}@@Pay attention to++} the questions that people often ask instead, and {++{"author":"Steven's AI","timestamp":1798499565305}@@to ++}why those don't work.
+When does something count as evidence, and how strong is it? Spencer Greenberg and Travis M. answer both with a single question. They write for Clearer Thinking, a website that Greenberg founded and that makes free tools for better reasoning. Pay attention to the questions that people often ask instead, and to why those don't work.
 
 - [[../Lenses/Greenberg - The Question of Evidence|How to sort evidence from B.S. (Clearer Thinking)]]
 
-Why does it matter how likely the claim seemed before? This short example, from a guide that Eliezer Yudkowsky and Nate Soares wrote for beginners, follows 100 students who take a medical test. You don't need to work anything out: the pictures show the counts. {--{"author":"Steven's AI","timestamp":1798499566215}@@Look for--}{++{"author":"Steven's AI","timestamp":1798499566215}@@Pay attention to++} why most of the students who test positive aren't sick.
+Why does it matter how likely the claim seemed before? This short example, from a guide that Eliezer Yudkowsky and Nate Soares wrote for beginners, follows 100 students who take a medical test. You don't need to work anything out: the pictures show the counts. Pay attention to why most of the students who test positive aren't sick.
 
 - [[../Lenses/Yudkowsky and Soares - Bayes in pictures|Frequency diagrams: A first look at Bayes (LessWrong)]]
 
-How much should you learn from one dramatic event? The blogger Scott Alexander starts with the question of whether COVID came from a lab. He then compares two crises in effective altruism, a movement that he belongs to: the collapse of the cryptocurrency exchange FTX in 2022, and the OpenAI board's brief firing of its CEO in 2023. {--{"author":"Steven's AI","timestamp":1798499566843}@@Look for--}{++{"author":"Steven's AI","timestamp":1798499566843}@@Pay attention to++} why a report of a UFO needs more support than a report of a yellow car. At the {--{"author":"Steven's AI","timestamp":1798499566843}@@end, compare his--}{++{"author":"Steven's AI","timestamp":1798499566843}@@end he gives some++} exceptions {--{"author":"Steven's AI","timestamp":1798499566843}@@with--}{++{"author":"Steven's AI","timestamp":1798499566843}@@to++} his main advice.
+How much should you learn from one dramatic event? The blogger Scott Alexander starts with the question of whether COVID came from a lab. He then compares two crises in effective altruism, a movement that he belongs to: the collapse of the cryptocurrency exchange FTX in 2022, and the OpenAI board's brief firing of its CEO in 2023. Pay attention to why a report of a UFO needs more support than a report of a yellow car. At the end he gives some exceptions to his main advice.
 
 - [[../Lenses/Alexander - How much to learn from a dramatic event|Against Learning From Dramatic Events (Astral Codex Ten)]]
 
-Next, two examples about AI. In the first, recorded in January 2026, Robert Wiblin of 80,000 Hours, a career-advice group focused mainly on AI risk, explains why many people came to expect AGI later than they had thought. Soon afterwards, new AI models led many to expect AGI sooner again. {--{"author":"Steven's AI","timestamp":1798499567545}@@Look for--}{++{"author":"Steven's AI","timestamp":1798499567545}@@Pay attention to++} what people had expected to see in 2025, and {++{"author":"Steven's AI","timestamp":1798499567545}@@to ++}what they saw instead.
+Next, two examples about AI. In the first, recorded in January 2026, Robert Wiblin of 80,000 Hours, a career-advice group focused mainly on AI risk, explains why many people came to expect AGI later than they had thought. Soon afterwards, new AI models led many to expect AGI sooner again. Pay attention to what people had expected to see in 2025, and to what they saw instead.
 
 - [[../Lenses/Wiblin - Why AGI timelines got longer in 2025|What the hell happened with AGI timelines in 2025? (80,000 Hours)]]
 
-The second is the opening of a 2023 essay by the philosopher Joe Carlsmith, who is worried about AI risk {--{"author":"Steven's AI","timestamp":1798499568169}@@himself and now works at Anthropic, an AI company. --}{++{"author":"Steven's AI","timestamp":1798499568169}@@himself. ++}"Doom" is his word for an existential catastrophe caused by misaligned AI. {--{"author":"Steven's AI","timestamp":1798499568169}@@Look for--}{++{"author":"Steven's AI","timestamp":1798499568169}@@Pay attention to++} when he thinks it makes sense to become more worried after trying a new AI model, and when he thinks it doesn't.
+The second is the opening of a 2023 essay by the philosopher Joe Carlsmith, who is worried about AI risk himself. "Doom" is his word for an existential catastrophe caused by misaligned AI. Pay attention to when he thinks it makes sense to become more worried after trying a new AI model, and when he thinks it doesn't.
 
 - [[../Lenses/Carlsmith - Predictable updating about AI risk (opening)|Predictable updating about AI risk (LessWrong)]]
 
