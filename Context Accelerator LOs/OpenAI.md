@@ -93,7 +93,7 @@ The cards give more detail on the policy, on some of the news listed above and o
 #### Question: Open
 id:: 70c9e9b7-74ae-41c0-a763-f2283ce77e63
 level:: basic
-content:: What is OpenAI, and what role does a nonprofit play in it?
+content:: What is OpenAI, and what role does {++{"author":"Steven's AI","timestamp":1798485289147}@@the OpenAI Foundation, ++}a {--{"author":"Steven's AI","timestamp":1798485289147}@@nonprofit--}{++{"author":"Steven's AI","timestamp":1798485289147}@@nonprofit,++} play in it?
 example-answer:: OpenAI is the company that makes ChatGPT, and one of the leading AI developers. It began as a nonprofit and is now a for-profit company, but a nonprofit, the OpenAI Foundation, still controls it by choosing its directors, even though others own most of the shares.
 assessment-instructions:: Target mental model: OpenAI is an AI company, the maker of ChatGPT and one of the leading developers. It started as a nonprofit. Today it is a for-profit company (a public benefit corporation) that a nonprofit controls, mainly by appointing and removing its directors. A correct answer says what kind of company it is and that the nonprofit controls or oversees it. It doesn't need the nonprofit's name, dates or ownership shares, and isn't marked up or down for a view on how well this control works.
 
