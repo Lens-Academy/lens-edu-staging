@@ -12,7 +12,7 @@ Many claims about AI risk rest on judgment, and most readers don't have time to 
 - When asked, say in a sentence or two what reasoning transparency is, and how it differs from the transparency of an AI system.
 - Given two or more versions of a passage, say which is easiest to check, and which of the **things readers need to see** makes the difference.
 - Given a passage, name one of the **things readers need to see** that is missing, and say what the writer could add.
-- Given a caveat, such as "we may be wrong", say whether it helps readers decide how far to rely on the claim.
+- Given a caveat, such as "we may be wrong", say whether it helps readers decide how {--{"author":"Steven's AI","timestamp":1798501613727}@@far--}{++{"author":"Steven's AI","timestamp":1798501613727}@@much++} to rely on the claim.
 - Given a writer's situation, use the **costs and limits** to say what the writer should explain in detail and what they can keep short.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
