@@ -69,7 +69,7 @@ The second is by Eliezer Yudkowsky and Nate Soares, who wrote a 2025 book arguin
 
 - [[../Lenses/Yudkowsky and Soares - Company motives and the facts about AI|Isn't this all just fear-mongering by AI leaders? (Eliezer Yudkowsky and Nate Soares)]]
 
-The last piece, from October 2026, doesn't take a side. Adam Chalmers, who studies corporate lobbying at the University of Edinburgh, checked how often companies warn investors about harm to humanity. A prospectus is the document that a company publishes before it sells shares to the public. Anthropic's wasn't public yet, so he relies on news reports about it. Notice which questions, according to him, his evidence can't answer.
+The last piece, from October 2026, doesn't take a side. Adam Chalmers, who studies corporate lobbying at the University of Edinburgh, checked how often companies warn investors about harm to humanity. A prospectus is the document that a company publishes before it sells shares to the public. Anthropic's wasn't public yet, so he relies on news reports about it. {--{"author":"Steven's AI","timestamp":1798496553311}@@Notice which questions, according to him,--}{++{"author":"Steven's AI","timestamp":1798496553311}@@Pay attention to the questions that he says++} his evidence can't answer.
 
 - [[../Lenses/Chalmers - Can AI doom be a form of hype|Can AI doom be a form of hype? (Global Policy Journal)]]
 
