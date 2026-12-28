@@ -72,15 +72,15 @@ Research managers help researchers do their work. Two people who have done this 
 
 - [[../Lenses/MATS - What research managers do|Writing about my job: research manager (EA Forum)]]
 
-Next, security. This is part of a guide by 80,000 Hours, a career-advice group that encourages people to work on AI risk. {--{"author":"Steven's AI","timestamp":1798500009125}@@Look for--}{++{"author":"Steven's AI","timestamp":1798500009125}@@Pay attention to++} how the work compares with other security jobs, and {++{"author":"Steven's AI","timestamp":1798500009125}@@to ++}what the authors think is harder to pick up: security skills or knowledge of AI.
+Next, security. This is part of a guide by 80,000 Hours, a career-advice group that encourages people to work on AI risk. Pay attention to how the work compares with other security jobs, and to what the authors think is harder to pick up: security skills or knowledge of AI.
 
 - [[../Lenses/Gertler and Hausdorff - What AI security work is like|AI security: what the work is like and who it suits (80,000 Hours)]]
 
-What is policy work like inside a government? Andy Morgan, who has a degree in philosophy, wrote this in 2022, when he worked at a ministry in New Zealand. His subject was genetic modification, not AI. {--{"author":"Steven's AI","timestamp":1798500009892}@@Look for--}{++{"author":"Steven's AI","timestamp":1798500009892}@@Pay attention to++} what he spent his time on, and {++{"author":"Steven's AI","timestamp":1798500009892}@@to ++}whom he wrote for.
+What is policy work like inside a government? Andy Morgan, who has a degree in philosophy, wrote this in 2022, when he worked at a ministry in New Zealand. His subject was genetic modification, not AI. Pay attention to what he spent his time on, and to whom he wrote for.
 
 - [[../Lenses/Morgan - A day in the life of a policy analyst|Writing about my job: policy analyst (EA Forum)]]
 
-Last, what do policy and operations jobs require? Weronika Żurek, a field-builder, put together this overview in spring 2026 from posts and interviews. Few jobs need everything on her list for policy work. {--{"author":"Steven's AI","timestamp":1798500010542}@@Look for--}{++{"author":"Steven's AI","timestamp":1798500010542}@@Pay attention to++} how people's options are limited by where they live and which citizenship they have, and {--{"author":"Steven's AI","timestamp":1798500010542}@@for--}{++{"author":"Steven's AI","timestamp":1798500010542}@@to++} when operations staff need to know the AI safety field.
+Last, what do policy and operations jobs require? Weronika Żurek, a field-builder, put together this overview in spring 2026 from posts and interviews. Few jobs need everything on her list for policy work. Pay attention to how people's options are limited by where they live and which citizenship they have, and to when operations staff need to know the AI safety field.
 
 - [[../Lenses/Żurek - What policy and operations jobs need|What policy and operations jobs need (EA Forum)]]
 
