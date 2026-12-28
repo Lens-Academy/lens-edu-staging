@@ -138,17 +138,7 @@ Don't reward or penalize a view on which is more useful.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "The think tank researches policy options, and the advocacy group campaigns for the ones it wants. The lawmaker might get an analysis of the bill's effects from the first, and from the second a clear case for voting one way and a sign of public support."
 
-{--{"author":"Steven's AI","timestamp":1798484994365}@@#### Question: Open
-id:: 64ba12bd-a0f7-4d79-8975-1355e2ff38f1
-content:: Some organizations in the AI safety field do little research or policy work themselves. They give grants, train newcomers or run shared offices. Choose one of these three. How do other AI safety organizations depend on it, and how could that affect which work gets done? Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: How others depend on it, matching the choice. Grants: many nonprofits and some university groups pay their staff or costs with them. Training: it brings in people to hire, or gives newcomers skills, mentors and contacts. Shared offices: they give groups a place to work, and contact with others in the field.
-- 50: How that could affect which work gets done, any one of: a funder's priorities shape which groups and topics can grow, and work it doesn't favor may not happen; a training program's choice of people, topics and mentors shapes what new researchers work on; people who share an office exchange ideas and start projects together, or come to think alike; work that needs money, people or space may stop or shrink without it.
-
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Many nonprofits pay their staff with grants from a few funders. So topics that those funders care about tend to get more people working on them than topics they don't."
-
---}#### Question: Open
+#### Question: Open
 id:: 6964f1dc-9e0f-4e10-9442-d7a9ad28a9ff
 content:: Many AI safety organizations are in a few places, above all the San Francisco Bay Area, London and Washington, DC. Give one benefit and one drawback of this for the field. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
