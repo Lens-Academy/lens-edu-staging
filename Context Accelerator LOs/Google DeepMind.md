@@ -71,7 +71,7 @@ The next report, from August 2026, covers the change at the top of the lab. {--{
 
 - [[../Lenses/Nolan - Behind the exit of DeepMind's CEO (control and defense work)|Behind the exit of DeepMind's CEO (Fortune)]]
 
-In this short part of a podcast interview, Rohin Shah, who leads one of the lab's safety teams, says what happens if his team thinks that a model isn't safe to release. It was recorded in December 2025, before the change at the top. Look for who makes the decision.
+In this short part of a podcast interview, Rohin Shah, who leads one of the lab's safety teams, says what happens if his team thinks that a model isn't safe to release. It was recorded in December 2025, before the change at the top. {--{"author":"Steven's AI","timestamp":1798485407584}@@Look for--}{++{"author":"Steven's AI","timestamp":1798485407584}@@Pay attention to++} who makes the decision.
 
 - [[../Lenses/Shah - Does the safety team have veto power at Google DeepMind|Rohin Shah on what it's really like to run AGI safety at Google DeepMind (80,000 Hours)]]
 
