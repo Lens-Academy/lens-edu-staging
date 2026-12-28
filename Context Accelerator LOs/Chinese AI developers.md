@@ -71,17 +71,13 @@ Next, a December 2026 report by Rhodium Group, a US research firm. The lens show
 
 Estimates of the gap differ. This US government institute's report of May 2026 on one of DeepSeek's models gives a larger gap than DeepSeek's own results. Pay attention to the reasons it gives for the difference. You don't need to know the names of the tests.
 
-- [[../Lenses/CAISI - Evaluation of DeepSeek V4 Pro (key findings and comparison)|CAISI Evaluation of DeepSeek V4 Pro (US Center for AI Standards and Innovation)]]{--{"author":"Steven's AI","timestamp":1798485496573}@@
+- [[../Lenses/CAISI - Evaluation of DeepSeek V4 Pro (key findings and comparison)|CAISI Evaluation of DeepSeek V4 Pro (US Center for AI Standards and Innovation)]]
 
-The second is by Nathan Lambert, an American researcher who works on open models and wants the US to invest more in them. The lens shows three paragraphs from September 2026. Look for the abilities in which he thinks the gap is smallest and largest. He also thinks that distillation matters less than Rhodium's sources do.--}
-
-{--{"author":"Steven's AI","timestamp":1798485496573}@@- [[../Lenses/Lambert - How far Chinese open models are behind|The current balance of power in open models (Interconnects)]]
-
---}The next report is from July 2026, when the US accused Moonshot AI of distillation. {--{"author":"Steven's AI","timestamp":1798485496573}@@Look for--}{++{"author":"Steven's AI","timestamp":1798485496573}@@Pay attention to++} what {--{"author":"Steven's AI","timestamp":1798485496573}@@each side says.--}{++{"author":"Steven's AI","timestamp":1798485496573}@@both sides say.++} In September the US accused six Chinese companies, and China's government rejected those accusations too.
+The next report is from July 2026, when the US accused Moonshot AI of distillation. Pay attention to what both sides say. In September the US accused six Chinese companies, and China's government rejected those accusations too.
 
 - [[../Lenses/Stan - China accuses the US of AI hegemonism|China accuses the US of "AI hegemonism" and threatens countermeasures (The Next Web)]]
 
-The last reading, on what changed on safety in 2026, is by Tony Peng, a former technology reporter who writes a newsletter on Chinese AI. {--{"author":"Steven's AI","timestamp":1798485497949}@@Look for--}{++{"author":"Steven's AI","timestamp":1798485497949}@@Pay attention to++} what the companies now do before they release a model, and {++{"author":"Steven's AI","timestamp":1798485497949}@@to ++}what DeepSeek's policy said about publishing weights. DeepSeek took the policy offline within about two days and hasn't said why, so it isn't clear whether it still applies.
+The last reading, on what changed on safety in 2026, is by Tony Peng, a former technology reporter who writes a newsletter on Chinese AI. Pay attention to what the companies now do before they release a model, and to what DeepSeek's policy said about publishing weights. DeepSeek took the policy offline within about two days and hasn't said why, so it isn't clear whether it still applies.
 
 - [[../Lenses/Peng - AI safety concerns gain traction in China (2026)|Top 10 China AI Stories in 2026 (Recode China AI)]]
 
