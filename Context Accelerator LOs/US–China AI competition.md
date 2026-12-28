@@ -67,15 +67,15 @@ Next, an estimate of computing power by Epoch AI, a US research group, from Octo
 
 - [[../Lenses/Melito and Juniewicz - Shares of AI computing power by country|Introducing the AI Chip Imports explorer (Epoch AI)]]
 
-For models, read this part of a review of 2026 by Tony Peng, who writes a newsletter on Chinese AI. Look for how the gap changed during the year, and what might explain it. You don't need to remember the names of the models.
+For models, read this part of a review of 2026 by Tony Peng, who writes a newsletter on Chinese AI. {--{"author":"Steven's AI","timestamp":1798498094447}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498094447}@@Pay attention to++} how the gap changed during the year, and {++{"author":"Steven's AI","timestamp":1798498094447}@@to ++}what might explain it. You don't need to remember the names of the models.
 
 - [[../Lenses/Peng - China's AI models in 2026 and the gap with the US|Top 10 China AI Stories in 2026 (Recode China AI)]]
 
-The next piece is by a scholar in China. Cai Cuihong, who studies the US at Fudan University, a public university in Shanghai, answers questions from the Chinese news site Guancha in August 2026. Look for how she says the two countries' approaches differ, and what holds each of them back.
+The next piece is by a scholar in China. Cai Cuihong, who studies the US at Fudan University, a public university in Shanghai, answers questions from the Chinese news site Guancha in August 2026. {--{"author":"Steven's AI","timestamp":1798498095113}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498095113}@@Pay attention to++} how she says the two countries' approaches differ, and {++{"author":"Steven's AI","timestamp":1798498095113}@@to ++}what {++{"author":"Steven's AI","timestamp":1798498095113}@@she says ++}holds each of them back.
 
 - [[../Lenses/Cai - US and Chinese approaches to AI and what holds each back|Interview with Cai Cuihong (Fudan University)]]
 
-Last, what the two governments say about AI risk. George Chen, a consultant who also teaches in Hong Kong and Beijing, wrote this the day after Trump and Xi met in December 2026. The "AI hotline" is the channel for AI incidents that they agreed on in September. Look for what they agree on, and for the three things that divide them.
+Last, what the two governments say about AI risk. George Chen, a consultant who also teaches in Hong Kong and Beijing, wrote this the day after Trump and Xi met in December 2026. The "AI hotline" is the channel for AI incidents that they agreed on in September. {--{"author":"Steven's AI","timestamp":1798498095746}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498095746}@@Pay attention to++} what they agree on, and {--{"author":"Steven's AI","timestamp":1798498095746}@@for--}{++{"author":"Steven's AI","timestamp":1798498095746}@@to++} the three things that {++{"author":"Steven's AI","timestamp":1798498095746}@@he says ++}divide them.
 
 - [[../Lenses/Chen - What the US and China say about AI risk|Trump and Xi at G20: An AI Dialogue Going Nowhere? (George Chen)]]
 
