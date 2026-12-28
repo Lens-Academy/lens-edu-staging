@@ -84,7 +84,7 @@ The cards below go further into the arguments and the evidence.
 - Going further: [[../Lenses/AlgorithmWatch - Attention to AGI and present accountability|Focus attention on accountability for AI (AlgorithmWatch)]]: an organization that studies how automated systems affect people says that it takes long-term risks seriously, but objects to ranking harms by multiplying how bad they'd be by how likely they are. From 2025.
 - Going further: [[../Lenses/Bengio - Catastrophic risks and present human-rights harms|Reasoning through arguments against taking AI safety seriously (Yoshua Bengio)]]: a well-known AI scientist who works on AI safety, and who signed the pause letter, answers people who asked him to stop talking about catastrophic risks. From 2024.
 - Going further: [Existential risk narratives about AI do not distract from its immediate harms (PNAS)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12037001/): the Zurich study itself. Read the results for what was asked, and for how the findings differ between its three experiments.
-- Going further: [[../Lenses/Swoboda and others - The distraction argument|Examining Popular Arguments Against AI Existential Risk: the Distraction Argument (arXiv)]]: seven {--{"author":"Steven's AI","timestamp":1798496500165}@@academics, one of them also at the Future of Life Institute, which published the pause letter,--}{++{"author":"Steven's AI","timestamp":1798496500165}@@academics++} write out the argument in steps and judge each one.
+- Going further: [[../Lenses/Swoboda and others - The distraction argument|Examining Popular Arguments Against AI Existential Risk: the Distraction Argument (arXiv)]]: seven academics write out the argument in steps and judge each one.
 
 ## Tests
 #### Question: Open
