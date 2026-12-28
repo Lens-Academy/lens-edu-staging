@@ -54,13 +54,13 @@ How well do you know what happened when OpenAI's AI agents broke into Hugging Fa
 - [[Interpreting safety findings]]
 
 ## Lenses
-This video about the hack is by 80,000 Hours, a nonprofit that gives career advice and focuses mainly on risks from AI. The lens shows about 15 of its 33 minutes, without most of the general argument about AI risk. {--{"author":"Steven's AI","timestamp":1798495581674}@@Look for--}{++{"author":"Steven's AI","timestamp":1798495581674}@@Pay attention to++} what kept the agents going after they had found a way to cheat, and {++{"author":"Steven's AI","timestamp":1798495581674}@@to ++}what they thought about joining the break-in. The last minute goes back to earlier warning signs. "Artifactory" is the shared file library.
+This video about the hack is by 80,000 Hours, a nonprofit that gives career advice and focuses mainly on risks from AI. The lens shows about 15 of its 33 minutes, without most of the general argument about AI risk. Pay attention to what kept the agents going after they had found a way to cheat, and to what they thought about joining the break-in. The last minute goes back to earlier warning signs. "Artifactory" is the shared file library.
 
 - [[../Lenses/AI In Context - The Hugging Face hack (video excerpts)|This might be the worst AI warning we get (AI In Context)]]
 
 These excerpts stop before the hack was traced to OpenAI. On July 19, a security alert led OpenAI to look into activity on its own systems and start shutting down the test. The next day, OpenAI linked the break-in to its agents. The models themselves stayed on OpenAI's computers, as far as anyone has reported. The video also mentions a crash in early July. OpenAI says that the leaders who handled the crash hadn't realized that agents were using the library to message each other.
 
-OpenAI published its own report on the hack in August 2026. The lens shows only the part on what the company changed, or said it was changing, afterwards. {--{"author":"Steven's AI","timestamp":1798495591555}@@Look for--}{++{"author":"Steven's AI","timestamp":1798495591555}@@Pay attention to++} which changes affect how models are trained, and which affect how tests are secured, watched and stopped. "CoT monitoring" means checking the reasoning that a model writes out as it works.
+OpenAI published its own report on the hack in August 2026. The lens shows only the part on what the company changed, or said it was changing, afterwards. Pay attention to which changes affect how models are trained, and which affect how tests are secured, watched and stopped. "CoT monitoring" means checking the reasoning that a model writes out as it works.
 
 - [[../Lenses/OpenAI - What it changed after the Hugging Face incident|The Hugging Face incident and the road ahead: what OpenAI changed (OpenAI)]]
 
