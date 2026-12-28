@@ -68,7 +68,7 @@ Should federal law override state AI laws? Here is the White House's case that i
 
 - [[../Lenses/White House - The case for one national AI standard|A National Policy Framework for Artificial Intelligence (White House)]]
 
-The last reading shows where this dispute stood in December 2026, after Democrats had won control of Congress from January 2027. Three authors at Lawfare, a US site on law and security, explain what the president's order of December 2025 can and can't do about state laws, and what Congress might do. Look for the difference between "ceiling" and "floor" preemption. You don't need to remember the names of the bills. "GOP" means the Republican Party.
+The last reading shows where this dispute stood in December 2026, after Democrats had won control of Congress from January 2027. Three authors at Lawfare, a US site on law and security, explain what the president's order of December 2025 can and can't do about state laws, and what Congress might do. {--{"author":"Steven's AI","timestamp":1798498168129}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498168129}@@Pay attention to++} the difference between "ceiling" and "floor" preemption. You don't need to remember the names of the bills. "GOP" means the Republican Party.
 
 - [[../Lenses/Klaassen et al - Will there be a federal AI law|What the Blue Wave Means for AI Policy (Lawfare)]]
 
