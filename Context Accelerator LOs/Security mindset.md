@@ -69,7 +69,7 @@ A premortem uses the people who know the plan, and they may all take the same th
 
 - [[../Lenses/Stanley - Red Teams|Red Teams (Martin Stanley, Understanding the Civil Service)]]
 
-Not everyone thinks that security mindset suits work on AI. Quintin Pope, an AI researcher who thinks that alignment is much easier than Yudkowsky does, wrote this reply to him in 2023. The lens shows three passages. Look for where he thinks that someone is searching for flaws to exploit, and where he thinks that nobody is. "Adversarial" means working against you.
+Not everyone thinks that security mindset suits work on AI. Quintin Pope, an AI researcher who thinks that alignment is much easier than Yudkowsky does, wrote this reply to him in 2023. The lens shows three passages. {--{"author":"Steven's AI","timestamp":1798501404465}@@Look for--}{++{"author":"Steven's AI","timestamp":1798501404465}@@Notice++} where he thinks that {--{"author":"Steven's AI","timestamp":1798501404465}@@someone--}{++{"author":"Steven's AI","timestamp":1798501404465}@@something++} is searching for flaws to exploit, and where he thinks that {--{"author":"Steven's AI","timestamp":1798501404465}@@nobody--}{++{"author":"Steven's AI","timestamp":1798501404465}@@nothing++} is. "Adversarial" means working against you.
 
 - [[../Lenses/Pope - Alignment research is not like computer security|My Objections to "We're All Gonna Die with Eliezer Yudkowsky" (LessWrong)]]
 
