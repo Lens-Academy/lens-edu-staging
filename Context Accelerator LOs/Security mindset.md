@@ -53,7 +53,7 @@ How well could you look for the ways a plan could fail, before it does?
 - [[Defense in depth]]
 
 ## Lenses
-What do some people notice about an ordinary system that others miss? In this short essay from 2008, Bruce Schneier, a computer security expert, describes how people in his field look at everyday things. {--{"author":"Steven's AI","timestamp":1798501391080}@@Look for--}{++{"author":"Steven's AI","timestamp":1798501391080}@@Pay attention to++} the question that {++{"author":"Steven's AI","timestamp":1798501391080}@@he says ++}they ask but engineers often don't.
+What do some people notice about an ordinary system that others miss? In this short essay from 2008, Bruce Schneier, a computer security expert, describes how people in his field look at everyday things. Pay attention to the question that he says they ask but engineers often don't.
 
 - [[../Lenses/Schneier - Inside the Twisted Mind of the Security Professional|Inside the Twisted Mind of the Security Professional (Bruce Schneier)]]
 
@@ -61,7 +61,7 @@ Eliezer Yudkowsky, an AI researcher who thinks that advanced AI is very dangerou
 
 - [[../Lenses/Yudkowsky - Ordinary paranoia and removing assumptions|Security Mindset and Ordinary Paranoia (LessWrong)]]
 
-How can you do this with a plan of your own? The psychologist Gary Klein, who developed the premortem, explains how to run one with a team. {--{"author":"Steven's AI","timestamp":1798501397921}@@Look for--}{++{"author":"Steven's AI","timestamp":1798501397921}@@Pay attention to++} how {++{"author":"Steven's AI","timestamp":1798501397921}@@he says ++}a premortem changes what people are willing to say.{--{"author":"Steven's AI","timestamp":1798501397921}@@ The study that he mentions is by his own group.--}
+How can you do this with a plan of your own? The psychologist Gary Klein, who developed the premortem, explains how to run one with a team. Pay attention to how he says a premortem changes what people are willing to say.
 
 - [[../Lenses/Klein - The Pre-Mortem Method|The Pre-Mortem Method (Gary Klein, Psychology Today)]]
 
@@ -69,7 +69,7 @@ A premortem uses the people who know the plan, and they may all take the same th
 
 - [[../Lenses/Stanley - Red Teams|Red Teams (Martin Stanley, Understanding the Civil Service)]]
 
-Not everyone thinks that security mindset suits work on AI. Quintin Pope, an AI researcher who thinks that alignment is much easier than Yudkowsky does, wrote this reply to him in 2023. The lens shows three passages. {--{"author":"Steven's AI","timestamp":1798501404465}@@Look for--}{++{"author":"Steven's AI","timestamp":1798501404465}@@Notice++} where he thinks that {--{"author":"Steven's AI","timestamp":1798501404465}@@someone--}{++{"author":"Steven's AI","timestamp":1798501404465}@@something++} is searching for flaws to exploit, and where he thinks that {--{"author":"Steven's AI","timestamp":1798501404465}@@nobody--}{++{"author":"Steven's AI","timestamp":1798501404465}@@nothing++} is. "Adversarial" means working against you.
+Not everyone thinks that security mindset suits work on AI. Quintin Pope, an AI researcher who thinks that alignment is much easier than Yudkowsky does, wrote this reply to him in 2023. The lens shows three passages. Notice where he thinks that something is searching for flaws to exploit, and where he thinks that nothing is. "Adversarial" means working against you.
 
 - [[../Lenses/Pope - Alignment research is not like computer security|My Objections to "We're All Gonna Die with Eliezer Yudkowsky" (LessWrong)]]
 
