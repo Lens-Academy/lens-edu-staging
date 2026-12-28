@@ -57,7 +57,7 @@ How well do you know the claim that talk of AI risk is hype that serves AI compa
 - [[Present harms vs. x-risk]]
 
 ## Lenses
-Start with the claim, as people who make it put it. This September 2026 article is from the Bulletin of the Atomic Scientists, a magazine about threats to humanity. Boyan Milanov, one of the people quoted, is a researcher at the AI Now Institute, which studies the power of tech companies. Look for how warnings could help a company with investors and with rules, and for why these critics doubt the warnings themselves.
+Start with the claim, as people who make it put it. This September 2026 article is from the Bulletin of the Atomic Scientists, a magazine about threats to humanity. Boyan Milanov, one of the people quoted, is a researcher at the AI Now Institute, which studies the power of tech companies. {--{"author":"Steven's AI","timestamp":1798496526006}@@Look for--}{++{"author":"Steven's AI","timestamp":1798496526006}@@Pay attention to++} how warnings could help a company with investors and with rules, and {--{"author":"Steven's AI","timestamp":1798496526006}@@for--}{++{"author":"Steven's AI","timestamp":1798496526006}@@to++} why these critics doubt the warnings themselves.
 
 - [[../Lenses/Goudarzi - Why critics say AI companies gain from doom talk|How the bad science of AI doomerism is good for big business (Bulletin of the Atomic Scientists)]]
 
