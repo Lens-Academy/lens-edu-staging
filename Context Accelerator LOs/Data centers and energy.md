@@ -53,11 +53,11 @@ How well do you know how AI data centers are powered and what effects they have 
 - [[Economics of frontier AI]]
 
 ## Lenses
-Start with parts of an overview by Epoch AI, a research group that tracks AI data centers. {--{"author":"Steven's AI","timestamp":1798498601890}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498601890}@@Pay attention to++} how data centers get their power, and {++{"author":"Steven's AI","timestamp":1798498601890}@@to ++}why power decides where they're built. The short last part is about why their location is hard to hide. The overview was published in November 2025, when no site had yet reached a gigawatt.
+Start with parts of an overview by Epoch AI, a research group that tracks AI data centers. Pay attention to how data centers get their power, and to why power decides where they're built. The short last part is about why their location is hard to hide. The overview was published in November 2025, when no site had yet reached a gigawatt.
 
 - [[../Lenses/Cottier and Edelman - Power, siting and visibility of AI data centers|What you need to know about AI data centers (Epoch AI)]]
 
-The next lens is part of a second Epoch AI overview, from July 2026. It covers AI's total electricity use, data centers' share of the world's emissions, and their effects on electricity prices and air quality. {--{"author":"Steven's AI","timestamp":1798498612657}@@For--}{++{"author":"Steven's AI","timestamp":1798498612657}@@Pay attention to whether++} each {--{"author":"Steven's AI","timestamp":1798498612657}@@effect, notice whether it's local, regional--}{++{"author":"Steven's AI","timestamp":1798498612657}@@effect is felt locally, across a region++} or worldwide.
+The next lens is part of a second Epoch AI overview, from July 2026. It covers AI's total electricity use, data centers' share of the world's emissions, and their effects on electricity prices and air quality. Pay attention to whether each effect is felt locally, across a region or worldwide.
 
 - [[../Lenses/Ostrovsky - Climate and local impacts of AI energy use|What you need to know about AI energy use (Epoch AI)]]
 
