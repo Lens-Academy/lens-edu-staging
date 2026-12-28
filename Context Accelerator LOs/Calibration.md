@@ -135,7 +135,7 @@ A passing answer could be: "About 50%, since that's how often she finishes on ti
 
 #### Question: Open
 id:: a5a4c47d-3168-45cc-81e3-aa0a54da53e7
-content:: Over several years, an AI policy analyst has said "60% likely" about hundreds of events, and about 95% of them happened. He says: "My numbers have been too low. When I say 60%, my readers should expect the event to happen." {--{"author":"Steven's AI","timestamp":1798499619854}@@How far--}{++{"author":"Steven's AI","timestamp":1798499619854}@@To what extent++} is he right, and what could go wrong for readers who took his 60% at face value? Answer in two or three sentences.
+content:: Over several years, an AI policy analyst has said "60% likely" about hundreds of events, and about 95% of them happened. He says: "My numbers have been too low. When I say 60%, my readers should expect the event to happen." To what extent is he right, and what could go wrong for readers who took his 60% at face value? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: Says that he's right, or largely right: things he calls 60% likely happen far more often than that, so he has been underconfident. The learner doesn't need the word "underconfident". Adding that this holds only for similar events, or that he should start giving higher numbers, is fine.
 - 50: What could go wrong, any one of: readers would treat events that were nearly certain as close to a coin flip; they would prepare too little for them or act too late; they would give his forecasts too little weight.
