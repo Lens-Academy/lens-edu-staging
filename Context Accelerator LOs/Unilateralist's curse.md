@@ -9,7 +9,7 @@ Understand the unilateralist's curse: when many people could each take a risky s
 In AI safety, one person or group can often publish a finding, release a model or start a campaign without asking anyone. The idea helps you tell when to check with others first. People also bring it up to talk others out of acting, so it's worth knowing when it doesn't apply.
 
 **What you'll be able to do:**
-- When asked, say what the unilateralist's curse is, and why it doesn't depend on anyone being careless, selfish or biased.
+- When asked, say what the unilateralist's curse is, and why it {--{"author":"Steven's AI","timestamp":1798500704569}@@doesn't depend on anyone being careless, selfish--}{++{"author":"Steven's AI","timestamp":1798500704569}@@can happen even if nobody is careless++} or {--{"author":"Steven's AI","timestamp":1798500704569}@@biased.--}{++{"author":"Steven's AI","timestamp":1798500704569}@@selfish.++}
 - Given a situation, use the **signs that the curse applies** to say whether it does.
 - Given a change to such a situation, say whether the change makes a harmful step more or less likely.
 - Given someone who is thinking of acting alone, suggest one of the **things that can help**, and say how.
@@ -54,7 +54,7 @@ When many people could each take a risky step without asking the others, how wel
 - [[Scout mindset]]
 
 ## Lenses
-Ten people are making soup, and it already has enough salt. Each tastes it alone, and adds salt if it seems to need some. Each of them judges this correctly nine times out of ten. Even so, the chance that at least one of them adds salt is about two in three, and nobody can take the salt out again. No one was careless. There were ten chances for an honest mistake, and one was enough to spoil the soup, however many of the others judged it correctly.
+Ten people are making soup, and it already has enough salt. Each tastes it alone, and adds salt if it seems to need some. Each of them judges this correctly nine times out of ten. Even so, the chance that at least one of them adds salt is about two in three, and nobody can take the salt out again. No one was careless. There were ten chances for an honest mistake, and one was enough to spoil the soup, however many of the others judged it correctly.{++{"author":"Steven's AI","timestamp":1798500711206}@@ What went wrong is that each cook decided as though they were the only one. A cook who thought about the others could have reasoned: "If the soup needed salt, one of the others would probably have added some already. If I'm the one who ends up adding it, that's a sign that I may be wrong."++}
 
 This is the unilateralist's curse. Ben Bucknall explains it in this 2021 article for the Existential Risk Observatory, a nonprofit that informs the public about risks to humanity's survival. Look for the four things that make his example of a surprise party a case of the curse, and for how it could happen at an AI company.
 
