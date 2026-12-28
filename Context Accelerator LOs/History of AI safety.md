@@ -56,19 +56,19 @@ How well do you know how the field of AI safety came about?
 - [[Effective altruism]]
 
 ## Lenses
-Start with the early history, up to about 2014, in parts of a 2023 book chapter by John Burden, Sam Clarke and Jess Whittlestone, who study risks from AI. {--{"author":"Steven's AI","timestamp":1798495506159}@@Look for--}{++{"author":"Steven's AI","timestamp":1798495506159}@@Pay attention to++} what the first writers based their worries on, and {++{"author":"Steven's AI","timestamp":1798495506159}@@to ++}how the aim of Eliezer Yudkowsky's institute (now MIRI) changed.
+Start with the early history, up to about 2014, in parts of a 2023 book chapter by John Burden, Sam Clarke and Jess Whittlestone, who study risks from AI. Pay attention to what the first writers based their worries on, and to how the aim of Eliezer Yudkowsky's institute (now MIRI) changed.
 
 - [[../Lenses/Burden - Early history of AI existential safety|A history of AI existential safety: from the first warnings to the 2010s]]
 
-Next, why did some people who worried about AI start companies to build it, and why did others object? Scott Alexander, a blogger who also worries about AI, wrote this in August 2022, before ChatGPT. It includes his guesses about the founders' motives and his doubts about the companies. {--{"author":"Steven's AI","timestamp":1798495506937}@@Look for--}{++{"author":"Steven's AI","timestamp":1798495506937}@@Pay attention to++} the reasons {--{"author":"Steven's AI","timestamp":1798495506937}@@on each side,--}{++{"author":"Steven's AI","timestamp":1798495506937}@@for and against founding the companies,++} and {++{"author":"Steven's AI","timestamp":1798495506937}@@to ++}what he means by a race. "Capabilities" means work on making AI more powerful.
+Next, why did some people who worried about AI start companies to build it, and why did others object? Scott Alexander, a blogger who also worries about AI, wrote this in August 2022, before ChatGPT. It includes his guesses about the founders' motives and his doubts about the companies. Pay attention to the reasons for and against founding the companies, and to what he means by a race. "Capabilities" means work on making AI more powerful.
 
 - [[../Lenses/Alexander - Why people worried about AI founded AI companies|Why Not Slow AI Progress? (Astral Codex Ten)]]
 
-Meanwhile, how did other AI researchers see the subject? David Krueger, an AI professor who has long worried that AI could cause human extinction, describes what he saw from 2016 to the early 2020s. "Yoshua" is Yoshua Bengio, a pioneer of deep learning. {--{"author":"Steven's AI","timestamp":1798495507716}@@Look for--}{++{"author":"Steven's AI","timestamp":1798495507716}@@Pay attention to++} what made other researchers start working on alignment.
+Meanwhile, how did other AI researchers see the subject? David Krueger, an AI professor who has long worried that AI could cause human extinction, describes what he saw from 2016 to the early 2020s. "Yoshua" is Yoshua Bengio, a pioneer of deep learning. Pay attention to what made other researchers start working on alignment.
 
 - [[../Lenses/Krueger - How machine learning researchers came to work on AI safety|Diary of a "Doomer" (LessWrong)]]
 
-Last, a Washington Post article from September 2026 compares a private conference in 2015 with the public debate now. It quotes people who take extinction scenarios seriously and people who doubt that such scenarios are useful. {--{"author":"Steven's AI","timestamp":1798495508373}@@Look for--}{++{"author":"Steven's AI","timestamp":1798495508373}@@Pay attention to++} how the debate has changed since 2015.
+Last, a Washington Post article from September 2026 compares a private conference in 2015 with the public debate now. It quotes people who take extinction scenarios seriously and people who doubt that such scenarios are useful. Pay attention to how the debate has changed since 2015.
 
 - [[../Lenses/Tiku - How extinction scenarios reached the public debate|Is this how the world ends? (The Washington Post)]]
 
