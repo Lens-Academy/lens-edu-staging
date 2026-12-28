@@ -58,11 +58,11 @@ How well do you know what scout and soldier mindset are, and how to recognize th
 - [[Subjective probability]]
 
 ## Lenses
-How can people look at the same evidence and be sure of opposite things? In this talk from 2016, Julia Galef introduces scouts and soldiers through a French spy case from the 1890s. {--{"author":"Steven's AI","timestamp":1798499650209}@@Look for--}{++{"author":"Steven's AI","timestamp":1798499650209}@@Pay attention to++} what the officers did with evidence that didn't fit, and {--{"author":"Steven's AI","timestamp":1798499650209}@@for--}{++{"author":"Steven's AI","timestamp":1798499650209}@@to++} what she thinks makes someone a scout.
+How can people look at the same evidence and be sure of opposite things? In this talk from 2016, Julia Galef introduces scouts and soldiers through a French spy case from the 1890s. Pay attention to what the officers did with evidence that didn't fit, and to what she thinks makes someone a scout.
 
 - [[../Lenses/Galef - Why you think you're right (video only)|Why you think you're right, even if you're wrong (Julia Galef, TED)]]
 
-Galef later wrote a book on the subject. Rob Bensinger, who recommends the book, wrote these notes on it. The lens shows his notes on parts of three chapters. They list things that scouts do, and five thought experiments for noticing bias. {--{"author":"Steven's AI","timestamp":1798499657501}@@Compare--}{++{"author":"Steven's AI","timestamp":1798499657501}@@Each thought experiment changes one thing about++} the {--{"author":"Steven's AI","timestamp":1798499657501}@@thought experiments: what does each one change, and--}{++{"author":"Steven's AI","timestamp":1798499657501}@@situation and keeps the rest the same; pay attention to++} what {--{"author":"Steven's AI","timestamp":1798499657501}@@does it keep the same?--}{++{"author":"Steven's AI","timestamp":1798499657501}@@is changed in each.++}
+Galef later wrote a book on the subject. Rob Bensinger, who recommends the book, wrote these notes on it. The lens shows his notes on parts of three chapters. They list things that scouts do, and five thought experiments for noticing bias. Each thought experiment changes one thing about the situation and keeps the rest the same; pay attention to what is changed in each.
 
 - [[../Lenses/Bensinger - Signs of a scout and noticing bias|Notes on The Scout Mindset: signs of a scout and noticing bias (LessWrong)]]
 
