@@ -6,13 +6,13 @@ courses:
 ---
 Understand what reasoning transparency is: writing so that readers can see what your conclusion rests on and how sure you are of it, and can check it for themselves. Be able to say which of two versions of a passage is easier to check, and to tell a useful caveat from one that says nothing. "Transparency" here is about people's arguments, not about seeing how an AI system works inside.
 
-Many claims about AI risk rest on judgment, and most readers don't have time to redo the work behind them. When a memo, post or grant application shows its reasoning, they can find the weak step, accept one part and question another, and decide how {--{"author":"Steven's AI","timestamp":1798501605105}@@far--}{++{"author":"Steven's AI","timestamp":1798501605105}@@much++} to rely on the whole.
+Many claims about AI risk rest on judgment, and most readers don't have time to redo the work behind them. When a memo, post or grant application shows its reasoning, they can find the weak step, accept one part and question another, and decide how much to rely on the whole.
 
 **What you'll be able to do:**
 - When asked, say in a sentence or two what reasoning transparency is, and how it differs from the transparency of an AI system.
 - Given two or more versions of a passage, say which is easiest to check, and which of the **things readers need to see** makes the difference.
 - Given a passage, name one of the **things readers need to see** that is missing, and say what the writer could add.
-- Given a caveat, such as "we may be wrong", say whether it helps readers decide how {--{"author":"Steven's AI","timestamp":1798501613727}@@far--}{++{"author":"Steven's AI","timestamp":1798501613727}@@much++} to rely on the claim.
+- Given a caveat, such as "we may be wrong", say whether it helps readers decide how much to rely on the claim.
 - Given a writer's situation, use the **costs and limits** to say what the writer should explain in detail and what they can keep short.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
