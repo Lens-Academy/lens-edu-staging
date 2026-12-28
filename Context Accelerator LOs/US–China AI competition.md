@@ -59,7 +59,7 @@ Start with an overview by Anadolu, Turkey's state news agency, from September 20
 
 - [[../Lenses/Sunnetci - Five fronts of US–China AI competition|What are the 5 fronts shaping the US-China AI race? (Anadolu Agency)]]
 
-This is the study, by Carnegie China, part of a US think tank. It looks at people who published at a leading AI conference, and counts them as Chinese or American by where they took their first degree, not by nationality. Look for where they work now and how that has changed since 2022.
+This is the study, by Carnegie China, part of a US think tank. It looks at people who published at a leading AI conference, and counts them as Chinese or American by where they took their first degree, not by nationality. {--{"author":"Steven's AI","timestamp":1798498076567}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498076567}@@Pay attention to++} where they work now and {++{"author":"Steven's AI","timestamp":1798498076567}@@to ++}how that has changed since 2022.
 
 - [[../Lenses/Ma and Yang - Where top AI researchers work (US and China)|Who's Ahead in the Global AI Talent Race? (Carnegie)]]
 
