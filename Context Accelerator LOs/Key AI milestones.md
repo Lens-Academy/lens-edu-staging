@@ -54,7 +54,7 @@ How well do you know the main milestones in AI since the 1990s?
 - [[Reasoning models]]
 
 ## Lenses
-Start with the programs that play games. This 2018 article by the science journalist Joshua Sokol goes from Deep Blue to AlphaZero. Notice how each program came to play well, and how games differ from most real situations. A "deep net" is a neural network, a kind of AI system that learns from examples or practice.
+Start with the programs that play games. This 2018 article by the science journalist Joshua Sokol goes from Deep Blue to AlphaZero. {--{"author":"Steven's AI","timestamp":1798495449417}@@Notice--}{++{"author":"Steven's AI","timestamp":1798495449417}@@Pay attention to++} how {--{"author":"Steven's AI","timestamp":1798495449417}@@each program--}{++{"author":"Steven's AI","timestamp":1798495449417}@@the programs++} came to play well, and {++{"author":"Steven's AI","timestamp":1798495449417}@@to ++}how games differ from most real situations. A "deep net" is a neural network, a kind of AI system that learns from examples or practice.
 
 - [[../Lenses/Sokol - From Deep Blue to AlphaZero|Why Artificial Intelligence Like AlphaZero Has Trouble With the Real World (Quanta Magazine)]]
 
@@ -74,7 +74,7 @@ This explainer from February 2023 covers the language models that led to ChatGPT
 
 - [[../Lenses/Heaven - From transformers to ChatGPT|ChatGPT is everywhere. Here's where it came from (MIT Technology Review)]]
 
-Benjamin Todd of 80,000 Hours covers reasoning models, starting with o1, and coding agents. The lens is taken from an article in which he argues that AI may reach human level by around 2030. Look for how reasoning models are trained. A "base model" is a language model before it is trained to reason.
+Benjamin Todd of 80,000 Hours covers reasoning models, starting with o1, and coding agents. The lens is taken from an article in which he argues that AI may reach human level by around 2030. {--{"author":"Steven's AI","timestamp":1798495450221}@@Look for--}{++{"author":"Steven's AI","timestamp":1798495450221}@@Pay attention to++} how reasoning models are trained. A "base model" is a language model before it is trained to reason.
 
 - [[../Lenses/Todd - Reasoning models and coding agents|When will AGI arrive?: reasoning models and coding agents (80,000 Hours)]]
 
