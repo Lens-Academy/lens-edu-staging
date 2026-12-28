@@ -40,7 +40,7 @@ Much of the discussion is in forum posts, blog posts and preprints, which often 
 
 ## Self-check
 How well do you know where AI safety is discussed, and how to judge what you read there?
-- I already follow the field in a way that works for me, and I could advise someone else on what to read and how {--{"author":"Steven's AI","timestamp":1798485224611}@@far--}{++{"author":"Steven's AI","timestamp":1798485224611}@@much++} to trust it. → mastered
+- I already follow the field in a way that works for me, and I could advise someone else on what to read and how much to trust it. → mastered
 - I know the main places and read some of them, but I don't have a good way of keeping up or of judging what I find. → check
 - I've come across a few posts or newsletters, but I couldn't say how the sources differ. → prime
 - I don't know where to look. → learn
