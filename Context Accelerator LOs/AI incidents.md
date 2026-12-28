@@ -63,7 +63,7 @@ The first two readings each cover one of the incidents in more detail. This one 
 
 - [[../Lenses/Ha - xAI's account of Grok's July 2025 posts|xAI and Grok apologize for 'horrific behavior' (TechCrunch)]]
 
-Next, OpenAI's account of how one of its agents got into an Australian health statistics service. This is the company describing its own agent, in an apology written while it was being criticized over the case. The lens shows what happened and the main changes that OpenAI says it made. Look for what the agent had been asked to do.
+Next, OpenAI's account of how one of its agents got into an Australian health statistics service. This is the company describing its own agent, in an apology written while it was being criticized over the case. The lens shows what happened and the main changes that OpenAI says it made. {--{"author":"Steven's AI","timestamp":1798495544248}@@Look for--}{++{"author":"Steven's AI","timestamp":1798495544248}@@Pay attention to++} what the agent had been asked to do.
 
 - [[../Lenses/OpenAI - How an agent got into an Australian health statistics service|How we will do better for Australia (OpenAI)]]
 
