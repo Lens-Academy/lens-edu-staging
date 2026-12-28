@@ -57,15 +57,15 @@ Start with parts of an overview by Epoch AI, a research group that tracks AI dat
 
 - [[../Lenses/Cottier and Edelman - Power, siting and visibility of AI data centers|What you need to know about AI data centers (Epoch AI)]]
 
-The next lens is part of a second Epoch AI overview, from July 2026. It covers AI's total electricity use, data centers' share of the world's emissions, and their effects on electricity prices and air quality. For each effect, notice whether it's local, regional or worldwide.
+The next lens is part of a second Epoch AI overview, from July 2026. It covers AI's total electricity use, data centers' share of the world's emissions, and their effects on electricity prices and air quality. {--{"author":"Steven's AI","timestamp":1798498612657}@@For--}{++{"author":"Steven's AI","timestamp":1798498612657}@@Pay attention to whether++} each {--{"author":"Steven's AI","timestamp":1798498612657}@@effect, notice whether it's local, regional--}{++{"author":"Steven's AI","timestamp":1798498612657}@@effect is felt locally, across a region++} or worldwide.
 
 - [[../Lenses/Ostrovsky - Climate and local impacts of AI energy use|What you need to know about AI energy use (Epoch AI)]]
 
-People make conflicting claims about how much water data centers use. In this part of an article written for WIRED in December 2025, the journalist Molly Taft asks researchers what data centers use water for and when it becomes a problem. She also mentions Andy Masley, a writer who argues that concern about AI's water use is overblown.
+People make conflicting claims about how much water data centers use. In this part of an article written for WIRED in December 2025, the journalist Molly Taft asks researchers what data centers use water for and when it becomes a problem. She also mentions Andy Masley, a writer who argues that {--{"author":"Steven's AI","timestamp":1798498613352}@@concern about --}AI's water use is {--{"author":"Steven's AI","timestamp":1798498613352}@@overblown.--}{++{"author":"Steven's AI","timestamp":1798498613352}@@small compared with the concern about it.++}
 
 - [[../Lenses/Taft - How data centers use water|How much water do AI data centers really use? (Undark)]]
 
-Last, parts of an NPR report from September 2026, mostly about Loudoun County, Virginia, which has one of the world's largest concentrations of data centers. Look for what the county has gained, and what residents object to.
+Last, parts of an NPR report from September 2026, mostly about Loudoun County, Virginia, which has one of the world's largest concentrations of data centers. {--{"author":"Steven's AI","timestamp":1798498614032}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498614032}@@Pay attention to++} what the county has gained, and {++{"author":"Steven's AI","timestamp":1798498614032}@@to ++}what residents object to.
 
 - [[../Lenses/Neuman - What data centers bring to the places around them|The data center backlash (NPR)]]
 
