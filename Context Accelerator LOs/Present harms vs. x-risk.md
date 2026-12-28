@@ -59,7 +59,7 @@ How well do you know the disagreement over whether existential risk from AI dist
 - [[AI ethics community]]
 
 ## Lenses
-Start with the view that attention to existential risk is a distraction. In March 2023, an open letter asked for a pause in training the most powerful AI, partly because of risks to humanity. This reply is by the authors of a 2021 paper on the risks of large language models, among them AI ethics researchers. They object to longtermism, the view that the long-term future is a key priority. Look for the harms they list, and for who they hold responsible.
+Start with the view that attention to existential risk is a distraction. In March 2023, an open letter asked for a pause in training the most powerful AI, partly because of risks to humanity. This reply is by the authors of a 2021 paper on the risks of large language models, among them AI ethics researchers. They object to longtermism, the view that the long-term future is a key priority. {--{"author":"Steven's AI","timestamp":1798496471229}@@Look for--}{++{"author":"Steven's AI","timestamp":1798496471229}@@Pay attention to++} the harms they list, and {--{"author":"Steven's AI","timestamp":1798496471229}@@for--}{++{"author":"Steven's AI","timestamp":1798496471229}@@to++} who they hold responsible.
 
 - [[../Lenses/Gebru and others - Statement on the AI pause letter|Statement on the "AI pause" letter (Timnit Gebru, Emily M. Bender and others)]]
 
