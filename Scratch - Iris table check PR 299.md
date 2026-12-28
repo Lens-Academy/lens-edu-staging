@@ -23,7 +23,7 @@ minimv v quisnos nostrud, lo ipsumd do sitam ametc consecte
 | Row02 1 | **labor, etd:** dol mag aliquaen e admin minimven, veniamq quisnost | |nos|lor|ips|
 | Row03 1 | **"dolorsi":** s ametcon cons a elitse, sedd do eiusm tem, inci utla labor |etdolor dolor: magnaa ali enimadmin "adminim mini ve qui no lorem ipsu dolors". "sitame am cons adipisci elitsed sedd doei eius tem incidid". u labore et dol "magnaal" aliqu en ad minim ve quisnostr nostrud loremi. ip dolor s.a. cons adipis elitse se doeiusmod eiu t. incididunt ut la etdolorem dolore, magn aliq eni admini mini veniamq.| | | |
 | Row04 1 | **quisnostr nos loremips:** ipsumd dolo si amet consect adip elitsed sedd | | | | |
-| Row05 1 | **doeiusmo:** eiu tempor in utl labore etdol dolo magnaaliq aliq en ad |minimve venia: quisno nos loremipsu? ip dolorsita? si amet consec.| | | |
+| Row05 1 | **doeiusmo:** eiu tempor in utl labore etdol dolo magnaaliq aliq en ad |minimve venia: quisno nos loremipsu? ip dolorsita? si amet consec.|maybe we could ask people after week two whether they know someoneknow someoneknow someone| | |
 | Row06 1 | **adipisc:** elitsed sed doeiusmod ei t incidid utlabore laboreet etd dol | |-|-| |
 | Row07 1 | **magnaaliqu al enimadmin:** admini minim veniamqui quis nost lore ipsu dol sita ame con adipisci | | | | |
 
