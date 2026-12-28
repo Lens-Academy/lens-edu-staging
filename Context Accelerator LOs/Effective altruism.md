@@ -11,7 +11,7 @@ Discussions of AI risk often mention EA, because many people and organizations i
 **What you'll be able to do:**
 - When asked, say in a sentence or two what effective altruism is, and how its members say they choose causes.
 - When asked, name the **main cause areas** of EA, and say in two or three sentences how AI risk became one of them.
-- {--{"author":"Steven's AI","timestamp":1798494241351}@@Given one--}{++{"author":"Steven's AI","timestamp":1798494241351}@@When asked, describe two++} of the **connections between EA and AI {--{"author":"Steven's AI","timestamp":1798494241351}@@safety**, say in a sentence or two what the connection is.--}{++{"author":"Steven's AI","timestamp":1798494241351}@@safety**.++}
+- When asked, describe two of the **connections between EA and AI safety**.
 - Given one of the **main controversies about EA**, say in two or three sentences what happened or what people disagree about, and how EA comes into it.
 - When asked, say in two or three sentences why some people who work on AI safety consider themselves part of EA and why others don't.
 
