@@ -64,7 +64,7 @@ Two computer scientists at Princeton, Arvind Narayanan and Sayash Kapoor, see a 
 
 - [[../Lenses/Narayanan and Kapoor - Pascal's wager and AI risk estimates|Pascal's wager and AI risk estimates (Arvind Narayanan and Sayash Kapoor)]]
 
-Yoshua Bengio, a leading AI researcher who warns about the risks, answers the comparison with Pascal's argument in this passage, also from 2024. "The report" is an international scientific report on AI safety that he led. Look for what he says about the size of the probability and the size of the loss.
+Yoshua Bengio, a leading AI researcher who warns about the risks, answers the comparison with Pascal's argument in this passage, also from 2024. "The report" is an international scientific report on AI safety that he led. {--{"author":"Steven's AI","timestamp":1798499036958}@@Look for--}{++{"author":"Steven's AI","timestamp":1798499036958}@@Pay attention to++} what he says about the size of the probability and the size of the loss.
 
 - [[../Lenses/Bengio - Is worrying about AGI Pascal's wager|Is worrying about advanced AI falling for Pascal's wager? (Yoshua Bengio)]]
 
