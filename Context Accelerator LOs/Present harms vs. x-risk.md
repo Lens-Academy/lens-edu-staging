@@ -63,7 +63,7 @@ Start with the view that attention to existential risk is a distraction. In Marc
 
 - [[../Lenses/Gebru and others - Statement on the AI pause letter|Statement on the "AI pause" letter (Timnit Gebru, Emily M. Bender and others)]]
 
-Next, the view that existential risk needs more attention. This 2026 article is from 80,000 Hours, a nonprofit that gives career advice and puts risks from advanced AI at the top of its list of world problems. Look for its reasons to put future risks first, and for what it says about present dangers. AGI is AI that can do almost any mental task about as well as people.
+Next, the view that existential risk needs more attention. This 2026 article is from 80,000 Hours, a nonprofit that gives career advice and puts risks from advanced AI at the top of its list of world problems. {--{"author":"Steven's AI","timestamp":1798496479484}@@Look for--}{++{"author":"Steven's AI","timestamp":1798496479484}@@Pay attention to++} its reasons to put future risks first, and {--{"author":"Steven's AI","timestamp":1798496479484}@@for--}{++{"author":"Steven's AI","timestamp":1798496479484}@@to++} what it says about present dangers. AGI is AI that can do almost any mental task about as well as people.
 
 - [[../Lenses/Qureshi - Present dangers and the case for prioritizing future AI risks|How AI could create the world's biggest problems (80,000 Hours)]]
 
