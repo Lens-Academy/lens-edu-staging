@@ -40,7 +40,7 @@ When someone gives a probability for something about AI, it helps to ask how the
 ## Self-check
 How well do you understand what it means for someone's probability estimates to be well calibrated?
 - I could explain it and its limits to someone else, and I've kept score of my own predictions. → mastered
-- I could explain the basic idea, but not how far a good record can be trusted on new questions. → check
+- I could explain the basic idea, but not how {--{"author":"Steven's AI","timestamp":1798499630545}@@far--}{++{"author":"Steven's AI","timestamp":1798499630545}@@much++} a good record can be trusted on new questions. → check
 - I've come across the word, but I couldn't explain it. → prime
 - It's new to me. → learn
 
