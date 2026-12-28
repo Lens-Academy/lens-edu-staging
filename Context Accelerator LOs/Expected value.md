@@ -46,7 +46,7 @@ How well could you use expected value to compare two choices when you don't know
 - [[Utility maximization]]
 
 ## Lenses
-You already weigh how likely something is against how much it matters, for example when you decide whether to take an umbrella. Expected value makes this explicit. Start with these parts of an introduction by Benjamin Todd of 80,000 Hours, a career-advice group focused mainly on AI risk. Look for when he thinks it helps to work with numbers, and when it doesn't.
+You already weigh how likely something is against how much it matters, for example when you decide whether to take an umbrella. Expected value makes this explicit. Start with these parts of an introduction by Benjamin Todd of 80,000 Hours, a career-advice group focused mainly on AI risk. {--{"author":"Steven's AI","timestamp":1798498969152}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498969152}@@Pay attention to++} when he thinks it helps to work with numbers, and when it doesn't.
 
 - [[../Lenses/Todd - What expected value is and how to use it|Expected value: what it is and how to use it (80,000 Hours)]]
 
