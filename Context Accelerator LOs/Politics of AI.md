@@ -81,7 +81,7 @@ These parts of a CNBC article from July 2026 explain what the two largest campai
 
 - [[../Lenses/Wilkins - What AI campaign groups want|What AI companies want for the millions they're spending on elections (CNBC)]]
 
-By the end of the campaign, Leading the Future's PACs had spent about $38 million on races for Congress, and Public First's between $26 million and $29 million. Smaller groups that favor stronger rules spent about $17 million more. Both networks also include nonprofits, which don't have to report all that they spend.
+By the end of the campaign, Leading the Future's PACs had spent about $38 million on races for Congress, and Public First's between $26 million and $29 million. Smaller groups that favor stronger rules spent about {++{"author":"Steven's AI","timestamp":1798496591310}@@another ++}$17 million {--{"author":"Steven's AI","timestamp":1798496591310}@@more.--}{++{"author":"Steven's AI","timestamp":1798496591310}@@between them.++} Both networks also include nonprofits, which don't have to report all that they spend.
 
 The largest known gifts to Leading the Future are $50 million from the investment firm Andreessen Horowitz and its founders, and $25 million from OpenAI's president and his wife, which OpenAI calls personal. The largest known gift to Public First is $40 million from Anthropic, which says that this money can't be used to influence elections.
 
