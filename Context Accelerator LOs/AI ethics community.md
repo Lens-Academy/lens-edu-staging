@@ -117,19 +117,9 @@ assessment-instructions:: Score out of 100.
 - 50: What to report, any one of: error rates for each group, including combinations such as darker-skinned women; results on a test set in which all groups are well represented; who was in the test set, and how many of each group; the groups or uses for which the software works less well.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "The test photos were probably mostly of lighter-skinned people and men, so the average looked good. The company {--{"author":"Steven's AI","timestamp":1798494318765}@@should--}{++{"author":"Steven's AI","timestamp":1798494318765}@@could++} report the error rate for each group separately."
+A passing answer could be: "The test photos were probably mostly of lighter-skinned people and men, so the average looked good. The company could report the error rate for each group separately."
 
-{--{"author":"Steven's AI","timestamp":1798494319567}@@#### Question: Choice
-id:: ac48bb78-7602-4d2e-8e84-111b14e2e960
-content:: Researchers published the error rates of three companies' face-analysis software, which worked much better for some groups of people than for others. When they later tested the companies' new versions, what did they find?
-options::
-- [x] The gaps between groups had become smaller
-- The gaps between groups had stayed the same
-- The gaps had closed, but overall errors had risen
-- The companies had taken the software off the market
-shuffle:: true
-
---}#### Question: Open
+#### Question: Open
 id:: 5a394796-9c53-46ff-8773-10409abdc765
 content:: A city's police want to use face recognition on street cameras. Tests show that the software is equally accurate for all groups of people. Name two concerns that AI ethics researchers might still raise, and {++{"author":"Steven's AI","timestamp":1798494320350}@@for each, ++}say briefly why {--{"author":"Steven's AI","timestamp":1798494320350}@@each matters.--}{++{"author":"Steven's AI","timestamp":1798494320350}@@they would see it as a problem.++} Answer in two or three sentences.
 assessment-instructions:: Score out of 100. Each concern must come with a reason; give 25 for one that is only named (such as "privacy").
