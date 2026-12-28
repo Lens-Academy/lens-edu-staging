@@ -59,11 +59,11 @@ How well do you know the main AI incidents of the past few years, and what peopl
 - [[Interpreting safety findings]]
 
 ## Lenses
-The first two readings each cover one of the incidents in more detail. This one is a news report from TechCrunch on how xAI explained what its chatbot Grok posted in July 2025. The lens leaves out the paragraphs that describe the posts. {--{"author":"Steven's AI","timestamp":1798495534995}@@Look for--}{++{"author":"Steven's AI","timestamp":1798495534995}@@Pay attention to++} what xAI said had changed, and {++{"author":"Steven's AI","timestamp":1798495534995}@@to ++}why a historian doubted the explanation.
+The first two readings each cover one of the incidents in more detail. This one is a news report from TechCrunch on how xAI explained what its chatbot Grok posted in July 2025. The lens leaves out the paragraphs that describe the posts. Pay attention to what xAI said had changed, and to why a historian doubted the explanation.
 
 - [[../Lenses/Ha - xAI's account of Grok's July 2025 posts|xAI and Grok apologize for 'horrific behavior' (TechCrunch)]]
 
-Next, OpenAI's account of how one of its agents got into an Australian health statistics service. This is the company describing its own agent, in an apology written while it was being criticized over the case. The lens shows what happened and the main changes that OpenAI says it made. {--{"author":"Steven's AI","timestamp":1798495544248}@@Look for--}{++{"author":"Steven's AI","timestamp":1798495544248}@@Pay attention to++} what the agent had been asked to do.
+Next, OpenAI's account of how one of its agents got into an Australian health statistics service. This is the company describing its own agent, in an apology written while it was being criticized over the case. The lens shows what happened and the main changes that OpenAI says it made. Pay attention to what the agent had been asked to do.
 
 - [[../Lenses/OpenAI - How an agent got into an Australian health statistics service|How we will do better for Australia (OpenAI)]]
 
@@ -77,7 +77,7 @@ Matthew Mittelsteadt, a researcher at the think tank Institute for AI Policy and
 
 - [[../Lenses/Mittelsteadt - What makes a warning shot|What Makes a Warning Shot? (Digital Spirits)]]
 
-Last, an example from outside AI. The preparedness paradox is that when people prevent a disaster, it can look as if there was never any danger. The computer scientist Nir Oren describes the "millennium bug" (Y2K) and the work done to fix it, which he argues was needed. {--{"author":"Steven's AI","timestamp":1798495552765}@@Look for--}{++{"author":"Steven's AI","timestamp":1798495552765}@@Pay attention to++} why many people decided afterwards that the bug had never been a real problem.
+Last, an example from outside AI. The preparedness paradox is that when people prevent a disaster, it can look as if there was never any danger. The computer scientist Nir Oren describes the "millennium bug" (Y2K) and the work done to fix it, which he argues was needed. Pay attention to why many people decided afterwards that the bug had never been a real problem.
 
 - [[../Lenses/Oren - The millennium bug and the work to prevent it|If you think the millennium bug was a hoax, here comes a history lesson (The Conversation)]]
 
