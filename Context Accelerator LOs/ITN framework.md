@@ -46,11 +46,11 @@ How well do you know the importance, tractability and neglectedness (ITN) framew
 - [[Funding for AI safety]]
 
 ## Lenses
-There are far more problems than anyone can work on, so how do people compare them? This short introduction is by Probably Good, a nonprofit that gives career advice. {--{"author":"Steven's AI","timestamp":1798499158091}@@Look for--}{++{"author":"Steven's AI","timestamp":1798499158091}@@Pay attention to++} how climate change rates on each of the three factors, and {--{"author":"Steven's AI","timestamp":1798499158091}@@for--}{++{"author":"Steven's AI","timestamp":1798499158091}@@to++} what the framework leaves out when you choose your own work.
+There are far more problems than anyone can work on, so how do people compare them? This short introduction is by Probably Good, a nonprofit that gives career advice. Pay attention to how climate change rates on each of the three factors, and to what the framework leaves out when you choose your own work.
 
 - [[../Lenses/probablygood-the-itn-framework-a-tool-for-prioritizing-global-problems|The ITN framework (Probably Good)]]
 
-Next, look more closely at why each factor counts. Robert Wiblin wrote this guide for 80,000 Hours, a career-advice group focused mainly on AI risk. {--{"author":"Steven's AI","timestamp":1798499165961}@@Look for--}{++{"author":"Steven's AI","timestamp":1798499165961}@@Pay attention to++} how the result changes with the way you define a problem, and {--{"author":"Steven's AI","timestamp":1798499165961}@@for--}{++{"author":"Steven's AI","timestamp":1798499165961}@@to++} why neglectedness and solvability matter. Don't worry about the formulas: the plain-English list below them is enough.
+Next, look more closely at why each factor counts. Robert Wiblin wrote this guide for 80,000 Hours, a career-advice group focused mainly on AI risk. Pay attention to how the result changes with the way you define a problem, and to why neglectedness and solvability matter. Don't worry about the formulas: the plain-English list below them is enough.
 
 - [[../Lenses/Wiblin - Why neglectedness and solvability count|How to compare global problems: the three factors (80,000 Hours)]]
 
@@ -58,7 +58,7 @@ The three factors can overlap. In this extract from a 2016 post, Wiblin describe
 
 - [[../Lenses/Wiblin - Counting one fact under several factors|The framework needs to be applied with care (EA Forum)]]
 
-What else can go wrong? Lizka Vaintrob, who has worked as a researcher at the nonprofit Forethought, finds the framework useful but often doubts the estimates that people make with it. In these parts of her 2025 post, {--{"author":"Steven's AI","timestamp":1798499176728}@@look for--}{++{"author":"Steven's AI","timestamp":1798499176728}@@pay attention to++} how a problem can seem more neglected than it is, and {--{"author":"Steven's AI","timestamp":1798499176728}@@for--}{++{"author":"Steven's AI","timestamp":1798499176728}@@to++} why she'd often trust her own intuition more than the final number. Her example, "IIDM", is improving how institutions make decisions. A "BOTEC" is a back-of-the-envelope calculation.
+What else can go wrong? Lizka Vaintrob, who has worked as a researcher at the nonprofit Forethought, finds the framework useful but often doubts the estimates that people make with it. In these parts of her 2025 post, pay attention to how a problem can seem more neglected than it is, and to why she'd often trust her own intuition more than the final number. Her example, "IIDM", is improving how institutions make decisions. A "BOTEC" is a back-of-the-envelope calculation.
 
 - [[../Lenses/Vaintrob - How ITN estimates go wrong|How these estimates go wrong (EA Forum)]]
 
