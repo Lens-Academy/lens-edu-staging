@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know how AI safety grew from a concern that few people shared into a research field and a political issue. Know the main events, from the first worries in the 1950s to the debates of 2026, and why each one mattered. Understand why some people who worried about AI founded companies to build it, and how the field's methods and members have changed.
+Know how AI safety grew from a concern that few people shared into a research field and a political issue. Know the main events, from the first worries in the 1950s to the debates of 2026, and why {--{"author":"Steven's AI","timestamp":1798495505303}@@each one--}{++{"author":"Steven's AI","timestamp":1798495505303}@@they++} mattered. Understand why some people who worried about AI founded companies to build it, and how the field's methods and members have changed.
 
 Much of what you'll read about AI safety refers back to earlier books, arguments and splits within the field. If you know the outline of its history, you can see where an idea or an organization comes from, and whether an argument was written with today's AI in mind.
 
@@ -37,7 +37,7 @@ Much of what you'll read about AI safety refers back to earlier books, arguments
 
 %% Not covered here: landmarks in what AI can do ([[Key AI milestones]]); the communities that many early members came from ([[Rationalist community]], [[Effective altruism]]); what the summits and government institutes do now ([[International AI governance]], [[AI safety institutes]]). %%
 
-%% Why this node, and why these parts: Learners meet old arguments, organizations and quarrels without knowing where they come from, and the outline of the history makes them easier to place. The events are one dated list because the order is what explains them: arguments first, then a book and a letter that spread them, then companies and practical research, then governments and politics. Each event is there because something in the field was different afterwards. The company foundings are given with what each company or its founders said (for DeepMind, in later statements), in the same form for all three, with no judgment of whether they kept to it. Why worried people founded AI companies is its own ability because it is the part of the history that outsiders find strangest and people in the field still argue about; the ability gives both the reason and the objection. The four changes are different in kind (how, who, how it's seen, politics), so that an answer fits only one. The ability on dating an argument is the practical use of the history. The history isn't told as one of being proven right: the list says what people did and said, and the "standing" item says that the risk is still disputed among AI researchers. Left out: names of papers beyond one, funders (Funding for AI safety), the pause letter of March 2023 (Expert opinion on AI, Pause debate), the closing of the Future of Humanity Institute, OpenAI's 2023 board crisis (OpenAI), the renaming of the institutes (AI safety institutes), and AI ethics, whose history is separate (AI ethics community). %%
+%% Why this node, and why these parts: Learners meet old arguments, organizations and quarrels without knowing where they come from, and the outline of the history makes them easier to place. The events are one dated list because the order is what explains them: arguments first, then a book and a letter that spread them, then companies and practical research, then governments and politics. Each event is there because something in the field was different afterwards. The company foundings are given with what each company or its founders said (for DeepMind, in later statements), in the same form for all three, with no judgment of whether they kept to it. Why worried people founded AI companies is its own ability because it is the part of the history that outsiders find strangest and people in the field still argue about; the ability gives both the reason and the objection. The four changes are different in kind (how, who, how it's seen, politics), so that an answer fits only one. The ability on dating an argument is the practical use of the history. The history isn't told as one of being proven right: the list says what people did and said, and the "standing" item says that the risk is still disputed among AI researchers. Left out: names of papers beyond one, funders (Funding for AI safety), {--{"author":"Steven's AI","timestamp":1798495503654}@@the pause letter of March 2023 (Expert opinion on AI, Pause debate), --}the closing of the Future of Humanity Institute, OpenAI's 2023 board crisis (OpenAI), the renaming of the institutes (AI safety institutes), and AI ethics, whose history is separate (AI ethics community). %%
 
 ## Self-check
 How well do you know how the field of AI safety came about?
@@ -56,19 +56,19 @@ How well do you know how the field of AI safety came about?
 - [[Effective altruism]]
 
 ## Lenses
-Start with the early history, up to about 2014, in parts of a 2023 book chapter by John Burden, Sam Clarke and Jess Whittlestone, who study risks from AI. Look for what the first writers based their worries on, and how the aim of Eliezer Yudkowsky's institute (now MIRI) changed.
+Start with the early history, up to about 2014, in parts of a 2023 book chapter by John Burden, Sam Clarke and Jess Whittlestone, who study risks from AI. {--{"author":"Steven's AI","timestamp":1798495506159}@@Look for--}{++{"author":"Steven's AI","timestamp":1798495506159}@@Pay attention to++} what the first writers based their worries on, and {++{"author":"Steven's AI","timestamp":1798495506159}@@to ++}how the aim of Eliezer Yudkowsky's institute (now MIRI) changed.
 
 - [[../Lenses/Burden - Early history of AI existential safety|A history of AI existential safety: from the first warnings to the 2010s]]
 
-Next, why did some people who worried about AI start companies to build it, and why did others object? Scott Alexander, a blogger who also worries about AI, wrote this in August 2022, before ChatGPT. It includes his guesses about the founders' motives and his doubts about the companies. Look for the reasons on each side, and what he means by a race. "Capabilities" means work on making AI more powerful.
+Next, why did some people who worried about AI start companies to build it, and why did others object? Scott Alexander, a blogger who also worries about AI, wrote this in August 2022, before ChatGPT. It includes his guesses about the founders' motives and his doubts about the companies. {--{"author":"Steven's AI","timestamp":1798495506937}@@Look for--}{++{"author":"Steven's AI","timestamp":1798495506937}@@Pay attention to++} the reasons {--{"author":"Steven's AI","timestamp":1798495506937}@@on each side,--}{++{"author":"Steven's AI","timestamp":1798495506937}@@for and against founding the companies,++} and {++{"author":"Steven's AI","timestamp":1798495506937}@@to ++}what he means by a race. "Capabilities" means work on making AI more powerful.
 
 - [[../Lenses/Alexander - Why people worried about AI founded AI companies|Why Not Slow AI Progress? (Astral Codex Ten)]]
 
-Meanwhile, how did other AI researchers see the subject? David Krueger, an AI professor who has long worried that AI could cause human extinction, describes what he saw from 2016 to the early 2020s. "Yoshua" is Yoshua Bengio, a pioneer of deep learning. Look for what made other researchers start working on alignment.
+Meanwhile, how did other AI researchers see the subject? David Krueger, an AI professor who has long worried that AI could cause human extinction, describes what he saw from 2016 to the early 2020s. "Yoshua" is Yoshua Bengio, a pioneer of deep learning. {--{"author":"Steven's AI","timestamp":1798495507716}@@Look for--}{++{"author":"Steven's AI","timestamp":1798495507716}@@Pay attention to++} what made other researchers start working on alignment.
 
 - [[../Lenses/Krueger - How machine learning researchers came to work on AI safety|Diary of a "Doomer" (LessWrong)]]
 
-Last, a Washington Post article from September 2026 compares a private conference in 2015 with the public debate now. It quotes people who take extinction scenarios seriously and people who doubt that such scenarios are useful. Look for how the debate has changed since 2015.
+Last, a Washington Post article from September 2026 compares a private conference in 2015 with the public debate now. It quotes people who take extinction scenarios seriously and people who doubt that such scenarios are useful. {--{"author":"Steven's AI","timestamp":1798495508373}@@Look for--}{++{"author":"Steven's AI","timestamp":1798495508373}@@Pay attention to++} how the debate has changed since 2015.
 
 - [[../Lenses/Tiku - How extinction scenarios reached the public debate|Is this how the world ends? (The Washington Post)]]
 
@@ -169,7 +169,7 @@ id:: 92339069-ae65-4f78-8f03-28da7e23a0db
 content:: In May 2023 a one-sentence statement said that reducing the risk of extinction from AI should be a global priority. What set it apart from most earlier warnings about AI?
 options::
 - [x] The heads of leading AI companies were among the people who signed it
-- It was the first public warning that AI could lead to human extinction
+- It was {--{"author":"Steven's AI","timestamp":1798495504462}@@the first public warning that AI could lead to human extinction--}{++{"author":"Steven's AI","timestamp":1798495504462}@@written by a panel of experts set up by governments++}
 - It committed the companies that signed it to pause their largest projects
 - It was based on new experiments in which AI systems had harmed people
 shuffle:: true
