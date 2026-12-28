@@ -68,15 +68,15 @@ Yoshua Bengio, a leading AI researcher who warns about the risks, answers the co
 
 - [[../Lenses/Bengio - Is worrying about AGI Pascal's wager|Is worrying about advanced AI falling for Pascal's wager? (Yoshua Bengio)]]
 
-How small does a chance have to be before acting on it is like being mugged, or "Pascalian"? In this first part of a 2022 post, Gregory Lewis, who works on existential risk ("x-risk") himself, answers with an example from flying. "10^-2" means one in a hundred, and "10^-10" one in ten billion. Look for where he puts the line, and how sure he is of it.
+How small does a chance have to be before acting on it is like being mugged, or "Pascalian"? In this first part of a 2022 post, Gregory Lewis, who works on existential risk ("x-risk") himself, answers with an example from flying. "10^-2" means one in a hundred, and "10^-10" one in ten billion. {--{"author":"Steven's AI","timestamp":1798499047785}@@Look for--}{++{"author":"Steven's AI","timestamp":1798499047785}@@Pay attention to++} where he puts the line, and {++{"author":"Steven's AI","timestamp":1798499047785}@@to ++}how sure he is of it.
 
 - [[../Lenses/Lewis - Most small probabilities aren't Pascalian|Most small probabilities aren't Pascalian (Gregory Lewis, EA Forum)]]
 
-The objection can also be about the chance that the work succeeds. In 2012, Holden Karnofsky, then at the charity evaluator GiveWell, explained why he wouldn't recommend the Singularity Institute (SI), an early AI safety group. He later co-founded Coefficient Giving, the largest philanthropic funder of AI safety work, and now works at Anthropic, an AI company. Look for the argument that he rejects, and for who else, he says, rejects it too.
+The objection can also be about the chance that the work succeeds. In 2012, Holden Karnofsky, then at the charity evaluator GiveWell, explained why he wouldn't recommend the Singularity Institute (SI), an early AI safety group. He later co-founded Coefficient Giving, the largest philanthropic funder of AI safety {--{"author":"Steven's AI","timestamp":1798499048553}@@work, and now works at Anthropic, an AI company. Look for --}{++{"author":"Steven's AI","timestamp":1798499048553}@@work. Pay attention to ++}the argument that he rejects, and {--{"author":"Steven's AI","timestamp":1798499048553}@@for--}{++{"author":"Steven's AI","timestamp":1798499048553}@@to++} who else, he says, rejects it too.
 
 - [[../Lenses/Karnofsky - But if there's even a chance|But if there's even a chance… (Holden Karnofsky)]]
 
-The last piece, from 2026, is by the philosopher Elliott Thornley, who works on AI safety himself. He disagrees with people who call AI safety a Pascal's mugging, and also with a common reply to them. "p(doom)" means the chance that AI ends in catastrophe. Look for which probability he thinks matters, and what his own estimate of it is based on.
+The last piece, from 2026, is by the philosopher Elliott Thornley, who works on AI safety himself. He disagrees with people who call AI safety a Pascal's mugging, and also with a common reply to them. "p(doom)" means the chance that AI ends in catastrophe. {--{"author":"Steven's AI","timestamp":1798499049263}@@Look for--}{++{"author":"Steven's AI","timestamp":1798499049263}@@Pay attention to++} which probability he thinks matters, and {++{"author":"Steven's AI","timestamp":1798499049263}@@to ++}what his own estimate of it is based on.
 
 - [[../Lenses/Thornley - AI safety can be a Pascal's mugging|AI safety can be a Pascal's mugging even if p(doom) is high (Elliott Thornley, EA Forum)]]
 
