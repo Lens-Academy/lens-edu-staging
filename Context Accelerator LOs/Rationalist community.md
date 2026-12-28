@@ -10,7 +10,7 @@ Some of the terms, arguments and ways of writing used in AI safety come from thi
 
 **What you'll be able to do:**
 - When asked, say in a sentence or two what the rationalist community is.
-- Given one of the **connections with AI safety**, say in a sentence or two what the connection is.
+- {--{"author":"Steven's AI","timestamp":1798494195671}@@Given one--}{++{"author":"Steven's AI","timestamp":1798494195671}@@When asked, give two++} of the **connections with AI {--{"author":"Steven's AI","timestamp":1798494195671}@@safety**, say in a sentence or two what the connection is.--}{++{"author":"Steven's AI","timestamp":1798494195671}@@safety**.++}
 - Given one of the **common habits**, or an example of it, say what it means and what it's for.
 - When asked, say in two or three sentences how the rationalist community differs from effective altruism, and how the two are connected.
 
