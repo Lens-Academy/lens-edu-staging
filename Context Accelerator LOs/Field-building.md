@@ -58,7 +58,7 @@ Start with an example. This Fortune report from December 2026 is about BlueDot I
 
 - [[../Lenses/Kahn - BlueDot pays people to move into AI safety|This nonprofit is paying people to quit their jobs and switch to working on AI safety (Fortune)]]
 
-Next, the argument for this kind of work, by Aaron Gertler of 80,000 Hours, a career-advice group that does field-building itself. Look for why he thinks that jobs can stay empty even when hundreds apply, and for when helping others could achieve more than doing the work yourself.
+Next, the argument for this kind of work, by Aaron Gertler of 80,000 Hours, a career-advice group that does field-building itself. {--{"author":"Steven's AI","timestamp":1798498690648}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498690648}@@Pay attention to++} why he thinks that jobs can stay empty even when hundreds apply, and {--{"author":"Steven's AI","timestamp":1798498690648}@@for--}{++{"author":"Steven's AI","timestamp":1798498690648}@@to++} when helping others could achieve more than doing the work yourself.
 
 - [[../Lenses/Gertler - Why field-building could reduce risk|AI safety fieldbuilding: the case for it (80,000 Hours)]]
 
