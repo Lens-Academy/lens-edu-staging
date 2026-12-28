@@ -58,7 +58,7 @@ Start with the size of the spending. In these parts of a September 2026 article,
 
 - [[../Lenses/Rotman - How much is spent on AI data centers and who pays|What's at stake in AI's trillion-dollar gamble (MIT Technology Review)]]
 
-Next, the companies that develop the models. In January 2026, researchers at Epoch AI estimated what OpenAI earned and spent on GPT-5, its main model in late 2025. Look for the difference between the cost of running a model and the cost of developing one, and for why they think that AI companies could well become profitable. Epoch AI has commercial relationships with several AI companies, including OpenAI and Anthropic.
+Next, the companies that develop the models. In January 2026, researchers at Epoch AI estimated what OpenAI earned and spent on GPT-5, its main model in late 2025. {--{"author":"Steven's AI","timestamp":1798498538475}@@Look for --}{++{"author":"Steven's AI","timestamp":1798498538475}@@Pay attention to ++}the difference between the cost of running a model and the cost of developing one, and {--{"author":"Steven's AI","timestamp":1798498538475}@@for--}{++{"author":"Steven's AI","timestamp":1798498538475}@@to++} why they think that AI companies could well become profitable.{--{"author":"Steven's AI","timestamp":1798498538475}@@ Epoch AI has commercial relationships with several AI companies, including OpenAI and Anthropic.--}
 
 - [[../Lenses/Sevilla - Can AI companies become profitable (summary and outlook)|Can AI companies become profitable? (Epoch AI)]]
 
