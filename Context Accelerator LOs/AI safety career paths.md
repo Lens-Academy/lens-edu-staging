@@ -64,11 +64,11 @@ How well do you know what careers in AI safety there are, and what they're like?
 - [[Funding for AI safety]]
 
 ## Lenses
-The best way to find out what a job is like is to hear from people who do it. Start with three researchers, interviewed around 2022 for a LessWrong post. Scott Emmons and Ethan Perez were at universities, and William Saunders was at an AI company. {--{"author":"Steven's AI","timestamp":1798499997488}@@Look for--}{++{"author":"Steven's AI","timestamp":1798499997488}@@Pay attention to++} how their days differ, and {++{"author":"Steven's AI","timestamp":1798499997488}@@to ++}what two of them like and dislike. AI tools have since taken over some of the coding.
+The best way to find out what a job is like is to hear from people who do it. Start with three researchers, interviewed around 2022 for a LessWrong post. Scott Emmons and Ethan Perez were at universities, and William Saunders was at an AI company. Pay attention to how their days differ, and to what two of them like and dislike. AI tools have since taken over some of the coding.
 
 - [[../Lenses/KatSpartz - Days in the life of AI safety researchers|What is it like doing AI safety work? Three researchers (LessWrong)]]
 
-Research managers help researchers do their work. Two people who have done this job at MATS, a program that trains researchers, describe it here. {--{"author":"Steven's AI","timestamp":1798500008148}@@Look for--}{++{"author":"Steven's AI","timestamp":1798500008148}@@Pay attention to++} how it differs from doing research.{--{"author":"Steven's AI","timestamp":1798500008148}@@ MATS wrote the post partly to attract applicants.--} "Scholars" are the people in the program.
+Research managers help researchers do their work. Two people who have done this job at MATS, a program that trains researchers, describe it here. Pay attention to how it differs from doing research. "Scholars" are the people in the program.
 
 - [[../Lenses/MATS - What research managers do|Writing about my job: research manager (EA Forum)]]
 
