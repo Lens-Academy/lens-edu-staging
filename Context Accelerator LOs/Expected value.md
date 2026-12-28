@@ -46,15 +46,15 @@ How well could you use expected value to compare two choices when you don't know
 - [[Utility maximization]]
 
 ## Lenses
-You already weigh how likely something is against how much it matters, for example when you decide whether to take an umbrella. Expected value makes this explicit. Start with these parts of an introduction by Benjamin Todd of 80,000 Hours, a career-advice group focused mainly on AI risk. {--{"author":"Steven's AI","timestamp":1798498969152}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498969152}@@Pay attention to++} when he thinks it helps to work with numbers, and when it doesn't.
+You already weigh how likely something is against how much it matters, for example when you decide whether to take an umbrella. Expected value makes this explicit. Start with these parts of an introduction by Benjamin Todd of 80,000 Hours, a career-advice group focused mainly on AI risk. Pay attention to when he thinks it helps to work with numbers, and when it doesn't.
 
 - [[../Lenses/Todd - What expected value is and how to use it|Expected value: what it is and how to use it (80,000 Hours)]]
 
-Now an example about AI. How much is it worth spending to make a catastrophe less likely? A lot, argues Charles Jones, a Stanford {--{"author":"Steven's AI","timestamp":1798498978720}@@economist who has since gone on leave to work at Anthropic.--}{++{"author":"Steven's AI","timestamp":1798498978720}@@economist.++} This part of a January 2026 article from his business school shows how he reasons. {--{"author":"Steven's AI","timestamp":1798498978720}@@Look for --}{++{"author":"Steven's AI","timestamp":1798498978720}@@Pay attention to ++}the simple sum that he starts from, and {--{"author":"Steven's AI","timestamp":1798498978720}@@for--}{++{"author":"Steven's AI","timestamp":1798498978720}@@to++} what his result depends on.
+Now an example about AI. How much is it worth spending to make a catastrophe less likely? A lot, argues Charles Jones, a Stanford economist. This part of a January 2026 article from his business school shows how he reasons. Pay attention to the simple sum that he starts from, and to what his result depends on.
 
 - [[../Lenses/Gilson - Weighing a small risk of a very bad outcome|What's the price tag for preventing an AI apocalypse? The reasoning (Stanford Graduate School of Business)]]
 
-Expected value can also favor a project that will probably fail. Suppose one project is certain to help 10 research teams. Another costs the same, and has a one in five chance of helping 100 teams. On average the second helps 20, though it will probably help none. {--{"author":"Steven's AI","timestamp":1798498989662}@@Look for why --}Coefficient Giving, the largest philanthropic funder of AI safety {--{"author":"Steven's AI","timestamp":1798498989662}@@work and the largest donor to 80,000 Hours,--}{++{"author":"Steven's AI","timestamp":1798498989662}@@work, explains why it++} backs projects like the second one. "Hits" are the few that succeed in a big way.
+Expected value can also favor a project that will probably fail. Suppose one project is certain to help 10 research teams. Another costs the same, and has a one in five chance of helping 100 teams. On average the second helps 20, though it will probably help none. Coefficient Giving, the largest philanthropic funder of AI safety work, explains why it backs projects like the second one. "Hits" are the few that succeed in a big way.
 
 - [[../Lenses/Coefficient Giving - Why fund projects that may fail|Hits-Based Giving: why fund projects that may fail (Coefficient Giving)]]
 
