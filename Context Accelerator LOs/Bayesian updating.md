@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Understand the idea behind Bayesian updating, a way of deciding how {--{"author":"Steven's AI","timestamp":1798499563964}@@far--}{++{"author":"Steven's AI","timestamp":1798499563964}@@much++} new evidence should change your mind. The idea is to ask how much more likely you'd be to see the evidence if a claim were true than if it were false, and then to shift your confidence to match. Know why it also matters how likely the claim seemed before you saw the evidence.
+Understand the idea behind Bayesian updating, a way of deciding how much new evidence should change your mind. The idea is to ask how much more likely you'd be to see the evidence if a claim were true than if it were false, and then to shift your confidence to match. Know why it also matters how likely the claim seemed before you saw the evidence.
 
 News about AI often sounds as if it should change your mind: a striking demo, a passed safety test, a company's announcement. If you ask how strong the evidence is, and how likely the claim was before, you can work out which news tells you a lot and which tells you little. You don't need any calculations.
 
