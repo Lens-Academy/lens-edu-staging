@@ -64,15 +64,15 @@ How well do you know when to rely on other people's judgment about a question, a
 - [[Calibration]]
 
 ## Lenses
-If experts know more than you do, why think about a question yourself? Jonathan Matheson, a philosopher who studies disagreement, compares this choice with deciding whether to call a plumber. "Intellectual autonomy" is his term for thinking for yourself. Look for what he says you can get only by thinking a question through yourself.
+If experts know more than you do, why think about a question yourself? Jonathan Matheson, a philosopher who studies disagreement, compares this choice with deciding whether to call a plumber. "Intellectual autonomy" is his term for thinking for yourself. {--{"author":"Steven's AI","timestamp":1798501373219}@@Look for--}{++{"author":"Steven's AI","timestamp":1798501373219}@@Pay attention to++} what he says you can get only by thinking a question through yourself.
 
 - [[../Lenses/Matheson - Thinking for yourself and relying on experts|Why Think for Yourself? (The Philosophers' Magazine)]]
 
-What do you say when your own thinking points one way and most experts point the other? In this short post from 2021, the researcher Michael Aird gives names to the two views that this leaves you with. Look for which one he tells other people and which one he uses for decisions. "Peer disagreement" means that people whose judgment you respect see it differently.
+What do you say when your own thinking points one way and most experts point the other? In this short post from 2021, the researcher Michael Aird gives names to the two views that this leaves you with. {--{"author":"Steven's AI","timestamp":1798501373865}@@Look for--}{++{"author":"Steven's AI","timestamp":1798501373865}@@Notice++} which one he {--{"author":"Steven's AI","timestamp":1798501373865}@@tells--}{++{"author":"Steven's AI","timestamp":1798501373865}@@says to tell++} other {--{"author":"Steven's AI","timestamp":1798501373865}@@people--}{++{"author":"Steven's AI","timestamp":1798501373865}@@people,++} and which one {--{"author":"Steven's AI","timestamp":1798501373865}@@he uses--}{++{"author":"Steven's AI","timestamp":1798501373865}@@to use++} for decisions. "Peer disagreement" means that people whose judgment you respect see it differently.
 
 - [[../Lenses/EA Intro - Independent Impressions|Independent impressions (EA Forum)]]
 
-What happens in a group whose members don't keep these two views apart? In 2022, Sam Clarke described what he suspected was happening with AI timelines (estimates of when very advanced AI will arrive). Look for what he asks people to say when they give a date. "Updating on" someone's view means letting it change your own. The survey he mentions is over.
+What happens in a group whose members don't keep these two views apart? In 2022, Sam Clarke described what he suspected was happening with AI timelines (estimates of when very advanced AI will arrive). {--{"author":"Steven's AI","timestamp":1798501374628}@@Look for--}{++{"author":"Steven's AI","timestamp":1798501374628}@@Pay attention to++} what he asks people to say when they give a date. "Updating on" someone's view means letting it change your own. The survey he mentions is over.
 
 - [[../Lenses/Clarke - Say who you're deferring to on AI timelines|When reporting AI timelines, be clear who you're deferring to (EA Forum)]]
 
@@ -80,7 +80,7 @@ If you do rely on others, how do you choose them? The philosopher Julian Baggini
 
 - [[../Lenses/Baggini - Which experts to trust|The triage of truth: do not take expert opinion lying down (Aeon)]]
 
-How do you start on a view of your own? The AI safety researcher Neel Nanda gives his opinion in this 2022 post. Look for who he thinks can do without an inside view. (Another researcher, Rohin Shah, replied that he couldn't think of anyone who does great independent safety research without one.) At the end, look at how Nanda splits up one big claim. A "gears-level model" shows in detail how the parts fit together, and "x-risk" is existential risk.
+How do you start on a view of your own? The AI safety researcher Neel Nanda gives his opinion in this 2022 post. {--{"author":"Steven's AI","timestamp":1798501375230}@@Look for--}{++{"author":"Steven's AI","timestamp":1798501375230}@@Pay attention to++} who he thinks can do without an inside view. (Another researcher, Rohin Shah, replied that he couldn't think of anyone who does great independent safety research without one.) At the end,{--{"author":"Steven's AI","timestamp":1798501375230}@@ look at how--} Nanda splits{--{"author":"Steven's AI","timestamp":1798501375230}@@ up--} one big {--{"author":"Steven's AI","timestamp":1798501375230}@@claim.--}{++{"author":"Steven's AI","timestamp":1798501375230}@@claim into smaller ones.++} A "gears-level model" shows in detail how the parts fit together, and "x-risk" is existential risk.
 
 - [[../Lenses/Nanda - Why inside views are overrated and how to start one|Concrete Advice for Forming Inside Views on AI Safety (AI Alignment Forum)]]
 
