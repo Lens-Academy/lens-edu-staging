@@ -54,7 +54,7 @@ How well do you know what field-building in AI safety is for, who the field is s
 - [[Funding for AI safety]]
 
 ## Lenses
-Start with an example. This Fortune report from December 2026 is about BlueDot Impact, a nonprofit that runs courses on AI safety and pays people to change careers. Look for whom BlueDot wants to bring in, and why its CEO says that AI companies' own safety teams aren't enough.
+Start with an example. This Fortune report from December 2026 is about BlueDot Impact, a nonprofit that runs courses on AI safety and pays people to change careers. {--{"author":"Steven's AI","timestamp":1798498681916}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498681916}@@Pay attention to++} whom BlueDot wants to bring in, and {++{"author":"Steven's AI","timestamp":1798498681916}@@to ++}why its CEO says that AI companies' own safety teams aren't enough.
 
 - [[../Lenses/Kahn - BlueDot pays people to move into AI safety|This nonprofit is paying people to quit their jobs and switch to working on AI safety (Fortune)]]
 
