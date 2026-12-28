@@ -121,7 +121,9 @@ Interestingly, this does not require any uncertainty, nor does it require an inc
 
 There are a three general cases which lead to causal Goodhart, as well as several others that may appear similar, but are actually regressional or extremal Goodhart effects. The below diagram illustrates three classes of causal Goodhart effects. In each, the regulator attempts to act based on a correlation between the measure and the goal by intervening. The node chosen for intervention is shaded.
 
-Shared Cause Intervention
+{++{"author":"Luc's AI","timestamp":1798465207521}@@![[attachments/manheim-goodhart-causal-effects.svg|Three causal diagrams. Shared Cause: a shaded X points to Metric and Goal. Intermediary: Goal points to a shaded X, which points to Metric. Metric Manipulation: X points to a shaded Metric, and Goal, drawn dashed, is either a cause or an effect of X.]]
+
+++}Shared Cause Intervention
 
 \- The regulator intervenes on a shared cause of the metric and the goal.
 
@@ -147,7 +149,9 @@ The reason for causal Goodhart effects can either be due to mistaken or missing 
 
 In the below three cases, the figures show where the regulator mistakes the form of the causal relationship. The dashed lines are the true causal path, and the dotted lines are the assumed ones. If the regulator attempts to select on the basis of the assumed model, it can lead to worsened regressional Goodhart effects or extremal Goodhart effects, but not causal Goodhart effects.
 
-Ignored Shared Cause
+{++{"author":"Luc's AI","timestamp":1798465208235}@@![[attachments/manheim-goodhart-ignored-causes.svg|Two causal diagrams. Ignored Shared Cause: dashed arrows from X to Metric and Goal, and a dotted arrow from Goal to Metric. Ignored Intermediary: dashed arrows from Goal to X and from X to Metric, and a dotted arrow from Goal to Metric.]]
+
+++}Ignored Shared Cause
 
 \- The regulator assumes the relationship between the Goal and Metric is a causal chain, or is direct, but there is instead a shared cause. When ignoring X, the metric is valid as a proxy for the goal.
 

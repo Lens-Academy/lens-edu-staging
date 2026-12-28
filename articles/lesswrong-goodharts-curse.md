@@ -37,11 +37,11 @@ In other words: powerfully optimizing for a utility function is strongly liable 
 
 ## Winner's Curse ^winners-curse
 
-The **[Winner's Curse](https://en.wikipedia.org/wiki/Winner%27s_curse)** in auction theory says that if multiple bidders all bid their [unbiased estimate](https://www.lesswrong.com/w/unbiased_estimator) of an item's value, the winner is likely to be someone whose estimate contained an upward error.
+The **[Winner's Curse](https://en.wikipedia.org/wiki/Winner%27s_curse)** in auction theory says that if multiple bidders all bid their [unbiased estimate]({--{"author":"Luc's AI","timestamp":1798465206152}@@https://www.lesswrong.com/w/unbiased_estimator--}{++{"author":"Luc's AI","timestamp":1798465206152}@@https://en.wikipedia.org/wiki/Bias_of_an_estimator++}) of an item's value, the winner is likely to be someone whose estimate contained an upward error.
 
 That is: If we have lots of bidders on an item, and each bidder is individually unbiased _on average,_ selecting the winner selects somebody who probably made a mistake this _particular_ time and overbid. They are likely to experience post-auction regret systematically, not just occasionally and accidentally.
 
-For example, let's say that the true value of an item is $10 to all bidders. Each bidder bids the true value, $10, plus some [Gaussian noise](https://www.lesswrong.com/w/gaussian_noise). Each individual bidder is as likely to overbid $2 as to underbid $2, so each individual bidder's average expected bid is $10; individually, their bid is an unbiased estimator of the true value. But the _winning_ bidder is probably somebody who overbid $2, not somebody who underbid $2. So if we know that Alice won the auction, our [revised](https://www.lesswrong.com/w/posterior-probability) guess should be that Alice made an upward error in her bid.
+For example, let's say that the true value of an item is $10 to all bidders. Each bidder bids the true value, $10, plus some [Gaussian noise]({--{"author":"Luc's AI","timestamp":1798465206707}@@https://www.lesswrong.com/w/gaussian_noise--}{++{"author":"Luc's AI","timestamp":1798465206707}@@https://en.wikipedia.org/wiki/Gaussian_noise++}). Each individual bidder is as likely to overbid $2 as to underbid $2, so each individual bidder's average expected bid is $10; individually, their bid is an unbiased estimator of the true value. But the _winning_ bidder is probably somebody who overbid $2, not somebody who underbid $2. So if we know that Alice won the auction, our [revised](https://www.lesswrong.com/w/posterior-probability) guess should be that Alice made an upward error in her bid.
 
 ## Optimizer's Curse ^optimizers-curse
 
