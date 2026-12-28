@@ -123,12 +123,12 @@ A passing answer could be: "Once people know that it's possible, someone who wan
 
 #### Question: Choice
 id:: 8a08f1b1-1f24-4d10-ac6d-59c84009819d
-content:: Four researchers have each written about a different weakness in the safeguards of AI models. Whose finding could be published in full with the least risk of adding to harm?
+content:: {--{"author":"Steven's AI","timestamp":1798501311684}@@Four researchers have each--}{++{"author":"Steven's AI","timestamp":1798501311684}@@A researcher has++} written about a {--{"author":"Steven's AI","timestamp":1798501311684}@@different --}weakness in the safeguards of AI models. {--{"author":"Steven's AI","timestamp":1798501311684}@@Whose finding --}{++{"author":"Steven's AI","timestamp":1798501311684}@@In which of these cases ++}could {--{"author":"Steven's AI","timestamp":1798501311684}@@be published--}{++{"author":"Steven's AI","timestamp":1798501311684}@@she publish it++} in full with the least risk of adding to harm?
 options::
-- [x] Amir's: the weakness was fixed long ago, and many papers already describe it
-- Bea's: the weakness is in models used today, and developers haven't heard of it
-- Carl's: developers know about the weakness, but nobody has found a way to fix it
-- Dana's: the weakness is easy to use, and she is the first person to notice it
+- [x] {--{"author":"Steven's AI","timestamp":1798501311684}@@Amir's: the--}{++{"author":"Steven's AI","timestamp":1798501311684}@@The++} weakness was fixed long ago, and many papers already describe it
+-{--{"author":"Steven's AI","timestamp":1798501311684}@@ Bea's: the--}{++{"author":"Steven's AI","timestamp":1798501311684}@@ The++} weakness is in models used today, and developers haven't heard of it
+- {--{"author":"Steven's AI","timestamp":1798501311684}@@Carl's: developers--}{++{"author":"Steven's AI","timestamp":1798501311684}@@Developers++} know about the weakness, but nobody has found a way to fix it
+-{--{"author":"Steven's AI","timestamp":1798501311684}@@ Dana's: the--}{++{"author":"Steven's AI","timestamp":1798501311684}@@ The++} weakness is easy to use, and she is the first person to notice it
 shuffle:: true
 
 #### Question: Open
