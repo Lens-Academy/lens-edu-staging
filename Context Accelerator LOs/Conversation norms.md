@@ -58,7 +58,7 @@ What should you do before you argue with someone? Amanda {--{"author":"Steven's 
 
 - [[../Lenses/Ripley - Finding out what a disagreement is about|How to turn a toxic conflict into a good one (Greater Good Magazine)]]
 
-Next, a writer called silentbob sorts disagreements into four types, in a post on LessWrong, a forum about reasoning. Where the post says "labels", the list above says "words". The list leaves out "strategy", which overlaps with facts. Compare what the post suggests doing about each type. To "taboo" a word is to agree not to use it.
+Next, a writer called silentbob sorts disagreements into four types, in a post on LessWrong, a forum about reasoning. Where the post says "labels", the list above says "words". The list leaves out "strategy", which overlaps with facts. {--{"author":"Steven's AI","timestamp":1798501675912}@@Compare what the post suggests doing about--}{++{"author":"Steven's AI","timestamp":1798501675912}@@The post suggests a different way forward for++} each type. To "taboo" a word is to agree not to use it.
 
 - [[../Lenses/silentbob - Four types of disagreement|Four types of disagreement (LessWrong)]]
 
