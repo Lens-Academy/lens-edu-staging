@@ -59,7 +59,7 @@ How well do you know what the AI ethics community works on and how?
 - [[Existential risk]]
 
 ## Lenses
-Start with one well-known finding. This article from the University of California, Berkeley, describes a 2019 study by health and economics researchers, who tested software that hospitals use to choose patients for extra care. Look for how the bias got into the software, and what could be done about it.
+Start with one well-known finding. This article from the University of California, Berkeley, describes a 2019 study by health and economics researchers, who tested software that hospitals use to choose patients for extra care. {--{"author":"Steven's AI","timestamp":1798494322769}@@Look for--}{++{"author":"Steven's AI","timestamp":1798494322769}@@Pay attention to++} how the bias got into the software, and {++{"author":"Steven's AI","timestamp":1798494322769}@@to ++}what could be done about it.
 
 - [[../Lenses/Manke - Racial bias in a health care algorithm|Widely used health care prediction algorithm biased against black people (UC Berkeley)]]
 
@@ -111,15 +111,15 @@ A passing answer could be: "Less was spent on Black patients who were just as si
 
 #### Question: Open
 id:: 08ec6a64-8598-4775-b1ef-fc8e01cdeaed
-content:: A company reports that its face-analysis software is right 97% of the time. Outside researchers find that it's wrong about one time in three for darker-skinned women. How can both be true? And what should the company report in future, so that people would see such a problem? Answer in two or three sentences.
+content:: A company reports that its face-analysis software is right 97% of the time. Outside researchers find that it's wrong about one time in three for darker-skinned women. How can both be true? And what {--{"author":"Steven's AI","timestamp":1798494317998}@@should--}{++{"author":"Steven's AI","timestamp":1798494317998}@@could++} the company report in future, so that people would see such a problem? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: How both can be true, any one of: the company's test photos included few darker-skinned women, so mistakes on them hardly changed the overall figure; an average can hide a high error rate in a small group; the company tested on different photos, which were less varied or easier.
 - 50: What to report, any one of: error rates for each group, including combinations such as darker-skinned women; results on a test set in which all groups are well represented; who was in the test set, and how many of each group; the groups or uses for which the software works less well.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "The test photos were probably mostly of lighter-skinned people and men, so the average looked good. The company should report the error rate for each group separately."
+A passing answer could be: "The test photos were probably mostly of lighter-skinned people and men, so the average looked good. The company {--{"author":"Steven's AI","timestamp":1798494318765}@@should--}{++{"author":"Steven's AI","timestamp":1798494318765}@@could++} report the error rate for each group separately."
 
-#### Question: Choice
+{--{"author":"Steven's AI","timestamp":1798494319567}@@#### Question: Choice
 id:: ac48bb78-7602-4d2e-8e84-111b14e2e960
 content:: Researchers published the error rates of three companies' face-analysis software, which worked much better for some groups of people than for others. When they later tested the companies' new versions, what did they find?
 options::
@@ -129,9 +129,9 @@ options::
 - The companies had taken the software off the market
 shuffle:: true
 
-#### Question: Open
+--}#### Question: Open
 id:: 5a394796-9c53-46ff-8773-10409abdc765
-content:: A city's police want to use face recognition on street cameras. Tests show that the software is equally accurate for all groups of people. Name two concerns that AI ethics researchers might still raise, and say briefly why each matters. Answer in two or three sentences.
+content:: A city's police want to use face recognition on street cameras. Tests show that the software is equally accurate for all groups of people. Name two concerns that AI ethics researchers might still raise, and {++{"author":"Steven's AI","timestamp":1798494320350}@@for each, ++}say briefly why {--{"author":"Steven's AI","timestamp":1798494320350}@@each matters.--}{++{"author":"Steven's AI","timestamp":1798494320350}@@they would see it as a problem.++} Answer in two or three sentences.
 assessment-instructions:: Score out of 100. Each concern must come with a reason; give 25 for one that is only named (such as "privacy").
 - 50: One concern, any one of: surveillance or privacy (people can be tracked wherever they go, without having agreed to it); a chilling effect or misuse (it could be used to identify protesters or critics, or people may stay away from meetings); unequal use (cameras or searches may be concentrated in some neighborhoods, even if the software is equally accurate); mistakes (even a low error rate can lead to wrongful arrests when many faces are scanned); accountability (it may be unclear who is responsible for a mistake, or how to challenge it); whose data was used to build the system, and whether they agreed; the people affected had no say in the decision.
 - 50: A second, different concern from the same list.
@@ -142,7 +142,7 @@ A passing answer could be: "The police could follow people's movements all day, 
 
 #### Question: Open
 id:: cd079f15-2365-4f8a-beae-707c325546f0
-content:: A company sells software that ranks job applicants. It says that its own tests found no bias. What could an audit by outside researchers add? And what would the researchers need in order to do it well? Answer in two or three sentences.
+content:: A company sells software that ranks job applicants. It says that its own tests found no bias. {--{"author":"Steven's AI","timestamp":1798494321143}@@What--}{++{"author":"Steven's AI","timestamp":1798494321143}@@In what ways++} could an audit by outside researchers {--{"author":"Steven's AI","timestamp":1798494321143}@@add?--}{++{"author":"Steven's AI","timestamp":1798494321143}@@be more useful than the company's own tests?++} And what would the researchers need in order to do it well? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: What it adds, any one of: outside researchers have less reason to play down problems; they can publish what they find, so that applicants, employers or regulators can act on it; they may test for groups or problems that the company didn't consider; they can check whether the company's tests were done well; they can look at how the software works in real use, and not only before it was sold.
 - 50: What they need, any one of: access to the software, or a way to run many test applications through it; real applications and rankings, or realistic made-up ones; information about which groups applicants belong to, so that results can be compared; freedom to publish what they find, or protection from being sued or blocked; money and time that don't depend on what they find; a clear standard for what counts as unfair.
@@ -189,7 +189,7 @@ assessment-instructions:: Score out of 100.
 
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "The company decides who gets in, so it could turn down its critics. Testing often means trying to get harmful answers out of a model, which breaks the company's rules."
-
+{--{"author":"Steven's AI","timestamp":1798494321966}@@
 #### Question: Open
 id:: 81ac6358-1d9f-4686-95ad-c9e821a74a11
 content:: A foundation is thinking about funding two projects. One checks whether AI tools used in hiring and lending discriminate. The other studies how to keep control of AI systems much more capable than today's. Give the best reason you can for funding each one. Answer in two or three sentences.
@@ -199,4 +199,4 @@ assessment-instructions:: Score out of 100.
 
 A reason that only criticizes the other project gets 25. Don't reward or penalize a view on which project is better.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "The first helps people who are being turned down for jobs and loans now, and we know how to test for it. The second could prevent a disaster that affects everyone, and it may be too late to start once such systems exist."
+A passing answer could be: "The first helps people who are being turned down for jobs and loans now, and we know how to test for it. The second could prevent a disaster that affects everyone, and it may be too late to start once such systems exist."--}
