@@ -68,7 +68,7 @@ Next, does it matter if one funder is much larger than the rest? Jack Lewars arg
 
 - [[../Lenses/Lewars - One dominant funder or several|Two Coefficient Givings beat one twice as big (LessWrong)]]
 
-The last stop is about money linked to an AI company. Jeff Kaufman works on detecting pandemics early at SecureBio, a nonprofit with a separate division that tests AI models. Here he discusses his team's grant from the OpenAI Foundation, the nonprofit that controls OpenAI. {--{"author":"Steven's AI","timestamp":1798485157511}@@Look for--}{++{"author":"Steven's AI","timestamp":1798485157511}@@Pay attention to++} what he worries the grant could change.
+The last stop is about money linked to an AI company. Jeff Kaufman works on detecting pandemics early at SecureBio, a nonprofit with a separate division that tests AI models. Here he discusses his team's grant from the OpenAI Foundation, the nonprofit that controls OpenAI. Pay attention to what he worries the grant could change.
 
 - [[../Lenses/Kaufman - Taking OpenAI Foundation funding|Thoughts on Taking OpenAI Foundation Funding (LessWrong)]]
 
