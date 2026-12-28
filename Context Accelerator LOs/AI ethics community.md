@@ -63,7 +63,7 @@ Start with one well-known finding. This article from the University of Californi
 
 - [[../Lenses/Manke - Racial bias in a health care algorithm|Widely used health care prediction algorithm biased against black people (UC Berkeley)]]
 
-Next, an audit: testing systems from outside. This 2018 article from MIT's news office is about the study known as Gender Shades, led by Joy Buolamwini, which tested software that guesses a person's gender from a photo. The lens shows the results and how the test was set up. Notice why earlier tests could miss the problem.
+Next, an audit: testing systems from outside. This 2018 article from MIT's news office is about the study known as Gender Shades, led by Joy Buolamwini, which tested software that guesses a person's gender from a photo. The lens shows the results and how the test was set up. {--{"author":"Steven's AI","timestamp":1798494323440}@@Notice--}{++{"author":"Steven's AI","timestamp":1798494323440}@@Pay attention to++} why earlier tests could miss the problem.
 
 - [[../Lenses/Hardesty - Gender Shades and how it was tested|Study finds gender and skin-type bias in commercial AI systems (MIT News)]]
 
