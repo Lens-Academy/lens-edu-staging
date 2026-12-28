@@ -146,7 +146,7 @@ Don't reward or penalize a view on which is more useful.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "The think tank researches policy options, and the advocacy group campaigns for the ones it wants. The lawmaker might get an analysis of the bill's effects from the first, and from the second a clear case for voting one way and a sign of public support."
 
-#### Question: Open
+{--{"author":"Steven's AI","timestamp":1798484994365}@@#### Question: Open
 id:: 64ba12bd-a0f7-4d79-8975-1355e2ff38f1
 content:: Some organizations in the AI safety field do little research or policy work themselves. They give grants, train newcomers or run shared offices. Choose one of these three. How do other AI safety organizations depend on it, and how could that affect which work gets done? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
@@ -156,7 +156,7 @@ assessment-instructions:: Score out of 100.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Many nonprofits pay their staff with grants from a few funders. So topics that those funders care about tend to get more people working on them than topics they don't."
 
-#### Question: Open
+--}#### Question: Open
 id:: 6964f1dc-9e0f-4e10-9442-d7a9ad28a9ff
 content:: Many AI safety organizations are in a few places, above all the San Francisco Bay Area, London and Washington, DC. Give one benefit and one drawback of this for the field. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
