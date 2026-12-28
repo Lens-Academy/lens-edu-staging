@@ -153,7 +153,7 @@ assessment-instructions:: Score out of 100. Give 25 for a kind of work without a
 - 50: A second, different kind of work from the same list.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "He could run a course on AI risk for students in Kenya and lead the discussions. He could also work for a ministry or a regulator there, where he would help to write the country's rules for AI."
+A passing answer could be: {--{"author":"Steven's AI","timestamp":1798499988188}@@"He --}{++{"author":"Steven's AI","timestamp":1798499988188}@@"Field-building: someone like him ++}could run a course on AI risk for students{--{"author":"Steven's AI","timestamp":1798499988188}@@ in Kenya--} and lead the discussions.{--{"author":"Steven's AI","timestamp":1798499988188}@@ He could also--}{++{"author":"Steven's AI","timestamp":1798499988188}@@ Policy++} work {--{"author":"Steven's AI","timestamp":1798499988188}@@for--}{++{"author":"Steven's AI","timestamp":1798499988188}@@in++} a ministry or {--{"author":"Steven's AI","timestamp":1798499988188}@@a regulator there, where--}{++{"author":"Steven's AI","timestamp":1798499988188}@@regulator:++} he would help to {--{"author":"Steven's AI","timestamp":1798499988188}@@write--}{++{"author":"Steven's AI","timestamp":1798499988188}@@draft or comment on++} the country's rules for AI."
 
 #### Question: Open
 id:: f3d57beb-22dd-46ba-9375-a808a2204d6d
