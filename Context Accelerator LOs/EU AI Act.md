@@ -67,7 +67,7 @@ What does it take to "assess and reduce" the risks of a very capable model? Mia 
 
 - [[../Lenses/Hoffmann - What the EU code of practice asks of frontier developers|AI Safety under the EU AI Code of Practice (CSET)]]
 
-In 2026, AI models that companies were testing got into other organizations' computer systems. In these parts of a September 2026 article, Joana Soares asks the Commission, a lawmaker and researchers what the Act lets the EU do about models that haven't been released. Notice where they disagree.
+In 2026, AI models that companies were testing got into other organizations' computer systems. In these parts of a September 2026 article, Joana Soares asks the Commission, a lawmaker and researchers what the Act lets the EU do about models that haven't been released. {--{"author":"Steven's AI","timestamp":1798498193979}@@Notice--}{++{"author":"Steven's AI","timestamp":1798498193979}@@Pay attention to++} where they disagree.
 
 - [[../Lenses/Soares - Can the AI Act reach models still in testing|Europe Says Its AI Rules Are Enough. AI Agents Are Testing That Claim (Tech Policy Press)]]
 
