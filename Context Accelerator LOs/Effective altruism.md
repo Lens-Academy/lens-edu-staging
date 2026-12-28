@@ -60,7 +60,7 @@ The next lens is a short part of a 2024 paper by academics who study the AI safe
 
 - [[../Lenses/Ahmed - Career advising and AI safety|Field-building and the epistemic culture of AI safety: career advising]]
 
-The next piece is a personal essay by Isabel Dahlgren, who was a master's student interested in AI safety when she wrote it. She takes part in the movement's events, and asks whether she counts as part of it. Notice her reasons for answering yes and for answering no.
+The next piece is a personal essay by Isabel Dahlgren, who was a master's student interested in AI safety when she wrote it. She takes part in the movement's events, and asks whether she counts as part of it. {--{"author":"Steven's AI","timestamp":1798494258984}@@Notice--}{++{"author":"Steven's AI","timestamp":1798494258984}@@Pay attention to++} her reasons for {--{"author":"Steven's AI","timestamp":1798494258984}@@answering yes and for answering no.--}{++{"author":"Steven's AI","timestamp":1798494258984}@@and against counting herself as part of it.++}
 
 - [[../Lenses/Dahlgren - On my relation to effective altruism|On my relation to effective altruism (Isabel Dahlgren)]]
 
