@@ -9,7 +9,7 @@ Know what studies had found by December 2026 about AI's effect on jobs, and why 
 AI's effect on work also matters for AI safety. Jobs are one of the issues that make people and politicians pay attention to AI, so they affect who supports rules for AI or a slowdown. People also have influence because their work is needed. If AI did most work, they could lose some of that influence.
 
 **What you'll be able to do:**
-- Given one of the findings in **the evidence by December 2026**, or a similar one, say what it suggests, and what it leaves open about AI's role.
+- Given one of the {--{"author":"Steven's AI","timestamp":1798502933412}@@findings in **the evidence by--}{++{"author":"Steven's AI","timestamp":1798502933412}@@**findings up to++} December 2026**, or a similar one, say what it suggests, and what it leaves open about AI's role.
 - Given one of the **things that affect the number of jobs**, or an example of one, say how it can lead to more or less work for people.
 - Given one of the **views on what comes next**, say in a sentence or two why people hold it, as they would put it themselves.
 - When asked, say why AI that could do nearly every task might affect work differently from earlier technology.
