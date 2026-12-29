@@ -68,7 +68,7 @@ How well could you explain what AI can do to change people's minds, and why some
 - [[Power concentration]]
 
 ## Lenses
-How good is AI at changing people's minds? In studies, very good. The blogger Karthik Tadepalli asks why so little of this shows up in the world outside. He looks at politics and social media, but not at fraud. The lens leaves out his part on the 2026 US elections. {--{"author":"Steven's AI","timestamp":1798502903887}@@Look for--}{++{"author":"Steven's AI","timestamp":1798502903887}@@Pay attention to++} what {++{"author":"Steven's AI","timestamp":1798502903887}@@he says ++}makes persuasion easier in a study than in everyday life.
+How good is AI at changing people's minds? In studies, very good. The blogger Karthik Tadepalli asks why so little of this shows up in the world outside. He looks at politics and social media, but not at fraud. The lens leaves out his part on the 2026 US elections. Pay attention to what he says makes persuasion easier in a study than in everyday life.
 
 - [[../Lenses/Tadepalli - AI persuasion in studies and in the real world|Where is all the AI persuasion? (Karthik Tadepalli)]]
 
@@ -76,7 +76,7 @@ An experiment from November 2026, by researchers at Columbia and Yale, tested th
 
 - [Eight weeks of stealth AI persuasion has little effect on political views (arXiv, abstract)](https://arxiv.org/abs/2611.36730)
 
-If today's effects are small, why worry? Linch, who writes for the research group Forethought, thinks that AI could soon become more persuasive than any human, and that this is among the most serious risks from AI. {--{"author":"Steven's AI","timestamp":1798502904513}@@Look for--}{++{"author":"Steven's AI","timestamp":1798502904513}@@Pay attention to++} the ways in which {++{"author":"Steven's AI","timestamp":1798502904513}@@he thinks ++}it could lead to harm, and {--{"author":"Steven's AI","timestamp":1798502904513}@@ask who is protected by each defense.--}{++{"author":"Steven's AI","timestamp":1798502904513}@@to whom each of his defenses protects.++} "ASI" is artificial superintelligence.
+If today's effects are small, why worry? Linch, who writes for the research group Forethought, thinks that AI could soon become more persuasive than any human, and that this is among the most serious risks from AI. Pay attention to the ways in which he thinks it could lead to harm, and to whom each of his defenses protects. "ASI" is artificial superintelligence.
 
 - [[../Lenses/Linch - How far more persuasive AI could be dangerous, and defenses|Why I worry about superhuman AI persuasion (Forethought)]]
 
