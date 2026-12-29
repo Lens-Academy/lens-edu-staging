@@ -20,7 +20,7 @@ Biological risk is one of the main reasons that AI companies give for restrictin
 - planning long projects
 - AI tools that design biological molecules
 
-{--{"author":"Steven's AI","timestamp":1798502770469}@@**The evidence by--}{++{"author":"Steven's AI","timestamp":1798502770469}@@**Findings about AI models up to++} December 2026:**
+**Findings about AI models up to December 2026:**
 - written tests by SecureBio and others: AI beat most virologists (2025) and greatly helped beginners (2026)
 - laboratory trial by Active Site: AI gave beginners no clear overall advantage (February 2026)
 - UK government's AI Security Institute: beginners can do hard laboratory tasks with AI; no comparison group reported (December 2025)
@@ -53,7 +53,7 @@ Biological risk is one of the main reasons that AI companies give for restrictin
 
 ## Self-check
 How well could you explain what is known about AI and biological risk, and what people are doing about it?
-- I could weigh the main studies, compare the defenses, and discuss how much priority {++{"author":"Steven's AI","timestamp":1798502781106}@@to give ++}this risk{--{"author":"Steven's AI","timestamp":1798502781106}@@ should get--} with people on either side. → mastered
+- I could weigh the main studies, compare the defenses, and discuss how much priority to give this risk with people on either side. → mastered
 - I know why people worry, and one or two defenses, but not what the studies found or why experts disagree. → check
 - I've heard that AI might help someone make a biological weapon, but I know little more than that. → prime
 - It's new to me. → learn
@@ -69,7 +69,7 @@ How well could you explain what is known about AI and biological risk, and what 
 - [[Information hazards]]
 
 ## Lenses
-How much does AI add to the risk of biological attacks? One way to find out is a controlled trial. Luca Righetti, who works at the testing organization METR, helped to run one in 2025. {--{"author":"Steven's AI","timestamp":1798502781922}@@Look for--}{++{"author":"Steven's AI","timestamp":1798502781922}@@Pay attention to++} what {++{"author":"Steven's AI","timestamp":1798502781922}@@he says ++}the result changed, and {++{"author":"Steven's AI","timestamp":1798502781922}@@to ++}what he thinks it can't settle. "RCT" means randomized controlled trial, "uplift" is how much AI improves people's results, and "CBRN" covers chemical, biological, radiological and nuclear weapons.
+How much does AI add to the risk of biological attacks? One way to find out is a controlled trial. Luca Righetti, who works at the testing organization METR, helped to run one in 2025. Pay attention to what he says the result changed, and to what he thinks it can't settle. "RCT" means randomized controlled trial, "uplift" is how much AI improves people's results, and "CBRN" covers chemical, biological, radiological and nuclear weapons.
 
 - [[../Lenses/Righetti - What a trial of AI help in biology showed|Five lessons from having helped run an AI-Biology RCT (METR)]]
 
