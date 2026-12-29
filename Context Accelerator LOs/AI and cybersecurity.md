@@ -61,27 +61,27 @@ How well could you explain what AI changes for people who attack computer system
 - [[Hugging Face hack]]
 
 ## Lenses
-What were attackers doing with AI by late 2026? In this part of a November 2026 article for a security managers' magazine, the journalist Maria Korolov compares the headlines with what researchers and companies saw. Look for what had changed and what hadn't. "LLMs" are large language models, and a "zero-day" is a flaw that the software's makers don't know about yet.
+What were attackers doing with AI by late 2026? In this part of a November 2026 article for a security managers' magazine, the journalist Maria Korolov compares the headlines with what researchers and companies saw. {--{"author":"Steven's AI","timestamp":1798502846317}@@Look for--}{++{"author":"Steven's AI","timestamp":1798502846317}@@Pay attention to++} what {++{"author":"Steven's AI","timestamp":1798502846317}@@she says ++}had changed and what hadn't. "LLMs" are large language models, and a "zero-day" is a flaw that the software's makers don't know about yet.
 
 - [[../Lenses/Korolov - How attackers were using AI in late 2026|Despite doom and gloom headlines, AI attacks are thin on the ground (CSO)]]
 
-The next two pieces give different views of who gains more. Dave Chismon works at the UK's National Cyber Security Centre (NCSC), which advises organizations on defense and is part of the intelligence agency GCHQ. He thinks that AI is easier to use for attack than for defense. Look for what holds defenders back. "Agentic" means using AI agents.
+The next two pieces give different views of who gains more. Dave Chismon works at the UK's National Cyber Security Centre (NCSC), which advises organizations on defense and is part of the intelligence agency GCHQ. He thinks that AI is easier to use for attack than for defense. {--{"author":"Steven's AI","timestamp":1798502847146}@@Look for--}{++{"author":"Steven's AI","timestamp":1798502847146}@@Pay attention to++} what {++{"author":"Steven's AI","timestamp":1798502847146}@@he says ++}holds defenders back. "Agentic" means using AI agents.
 
 - [[../Lenses/Chismon - Why defenders can't use AI as attackers can|One does not simply defend agentically (NCSC)]]
 
-Bobby Holley is the technology chief for the web browser Firefox. His team, a partner of Anthropic, had early access to one of its models and used it to look for flaws in Firefox's own code. You can skip the names of security methods. Notice why he thinks that defenders can win.
+Bobby Holley is the technology chief for the web browser Firefox. His team, a partner of Anthropic, had early access to one of its models and used it to look for flaws in Firefox's own code. You can skip the names of security methods. {--{"author":"Steven's AI","timestamp":1798502847819}@@Notice--}{++{"author":"Steven's AI","timestamp":1798502847819}@@Pay attention to++} why he thinks that defenders can win.
 
 - [[../Lenses/Holley - The zero-days are numbered|The zero-days are numbered (Mozilla)]]
 
-Both could be right about different systems. In these two passages from April 2026, the security researchers Bruce Schneier and Barath Raghavan sort systems by how easily their flaws can be checked and fixed. "Mythos" in the title is the model that Holley's team used. Think about where the systems you rely on would fit.
+Both could be right about different systems. In these two passages from April 2026, the security researchers Bruce Schneier and Barath Raghavan sort systems by how easily their flaws can be checked and fixed. "Mythos" in the title is the model that Holley's team used. {--{"author":"Steven's AI","timestamp":1798502848750}@@Think about where the--}{++{"author":"Steven's AI","timestamp":1798502848750}@@They argue that systems whose flaws can be found and fixed quickly gain from AI, and++} systems {--{"author":"Steven's AI","timestamp":1798502848750}@@you rely on would fit.--}{++{"author":"Steven's AI","timestamp":1798502848750}@@that can't be fixed lose.++}
 
 - [[../Lenses/Schneier and Raghavan - Which systems can be fixed in time|What Anthropic's Mythos means for the future of cybersecurity (Schneier on Security)]]
 
-The readings so far are mostly about attacks that people direct. In this part of a career guide, Aaron Gertler and Ezra Hausdorff describe how an AI system could itself act like an attacker. They write for 80,000 Hours, a nonprofit that focuses on risks from AI. Look for what could make such a system harder to stop than a person. "Misaligned" means pursuing goals that its developers or users didn't intend.
+The readings so far are mostly about attacks that people direct. In this part of a career guide, Aaron Gertler and Ezra Hausdorff describe how an AI system could itself act like an attacker. They write for 80,000 Hours, a nonprofit that focuses on risks from AI. {--{"author":"Steven's AI","timestamp":1798502849594}@@Look for--}{++{"author":"Steven's AI","timestamp":1798502849594}@@Pay attention to++} what {++{"author":"Steven's AI","timestamp":1798502849594}@@they say ++}could make such a system harder to stop than a person. "Misaligned" means pursuing goals that its developers or users didn't intend.
 
 - [[../Lenses/Gertler and Hausdorff - When the attacker is the AI itself|AI security: when the attacker is the AI itself (80,000 Hours)]]
 
-The last core reading is about a test reported in December 2026. The UK's AI Security Institute, a government body that tests AI models, had OpenAI models try to break into a practice network. Peter Haigh, of the NCSC, which helped with the test, explains what the result means. Look also for what he says it doesn't show.
+The last core reading is about a test reported in December 2026. The UK's AI Security Institute, a government body that tests AI models, had OpenAI models try to break into a practice network. Peter Haigh, of the NCSC, which helped with the test, explains what the result {--{"author":"Steven's AI","timestamp":1798502850439}@@means. Look also for--}{++{"author":"Steven's AI","timestamp":1798502850439}@@means, and++} what he says it doesn't show.
 
 - [[../Lenses/Haigh - What the UK's hacking tests of AI show|A major step change in AI's offensive cyber capability demands a response (NCSC)]]
 
