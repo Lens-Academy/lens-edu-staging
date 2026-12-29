@@ -68,7 +68,7 @@ How well could you explain what is known about AI's effect on jobs, and why peop
 - [[Power concentration]]
 
 ## Lenses
-Start with what has been measured. In this October 2026 post from France's central bank, five economists look at who gets hired. A job is "exposed" to AI if AI could do or help with many of its tasks. The authors sort occupations into five groups ("quintiles") by exposure. Look for how age changes the picture, how other countries compare, and what else could explain the change.
+Start with what has been measured. In this October 2026 post from France's central bank, five economists look at who gets hired. A job is "exposed" to AI if AI could do or help with many of its tasks. The authors sort occupations into five groups ("quintiles") by exposure. {--{"author":"Steven's AI","timestamp":1798502960178}@@Look for--}{++{"author":"Steven's AI","timestamp":1798502960178}@@Pay attention to++} how age changes the picture, how other countries compare, and what else {++{"author":"Steven's AI","timestamp":1798502960178}@@the authors say ++}could explain the change.
 
 - [[../Lenses/Banque de France - Hiring of young people in jobs exposed to AI|Generative AI: the first changes in the labour market are affecting young people (Banque de France)]]
 
@@ -76,19 +76,19 @@ The next study, from December 2026, asked over 8,000 employers directly. It's by
 
 - [[../Lenses/OECD - What employers say about AI and job cuts|The employment impact of AI (OECD)]]
 
-What comes next is disputed. In this paper from April 2026, Teddy Tawil of the Carnegie Endowment, a US think tank, sorts the main views into three groups. Look for the reasons that each group gives, and for what they disagree about. The first and third groups include people who run or invest in technology companies.
+What comes next is disputed. In this paper from April 2026, Teddy Tawil of the Carnegie Endowment, a US think tank, sorts the main views into three groups. {--{"author":"Steven's AI","timestamp":1798502960787}@@Look for--}{++{"author":"Steven's AI","timestamp":1798502960787}@@Pay attention to++} the reasons that {--{"author":"Steven's AI","timestamp":1798502960787}@@each group gives, and --}{++{"author":"Steven's AI","timestamp":1798502960787}@@he gives ++}for {--{"author":"Steven's AI","timestamp":1798502960787}@@what they disagree about. The first and third--}{++{"author":"Steven's AI","timestamp":1798502960787}@@each view, and to what the++} groups {--{"author":"Steven's AI","timestamp":1798502960787}@@include people who run or invest in technology companies.--}{++{"author":"Steven's AI","timestamp":1798502960787}@@disagree about.++}
 
 - [[../Lenses/Tawil - Three views on AI and the future of work|The AI Labor Debate: Three Views on the Future of Work (Carnegie Endowment)]]
 
-What if AI could one day do nearly every task? The economist Pascual Restrepo has worked out what that could mean. "Compute" is computing power. Look for who would receive the income in such an economy, and for when he thinks that lower wages would make people poorer, and when they wouldn't.
+What if AI could one day do nearly every task? The economist Pascual Restrepo has worked out what that could mean. "Compute" is computing power. {--{"author":"Steven's AI","timestamp":1798502961496}@@Look for--}{++{"author":"Steven's AI","timestamp":1798502961496}@@Pay attention to++} who {++{"author":"Steven's AI","timestamp":1798502961496}@@he says ++}would receive the income in such an economy, and {--{"author":"Steven's AI","timestamp":1798502961496}@@for--}{++{"author":"Steven's AI","timestamp":1798502961496}@@to++} when he thinks that lower wages would make people poorer, and when they wouldn't.
 
 - [[../Lenses/Strathmann - Restrepo on AI that can do nearly every task|Pascual Restrepo on AI, automation, and the future of work (Yale University)]]
 
-What could governments do? Deric Cheng and Jacob Schaal work with the Windfall Trust, a nonprofit that wants AI's benefits widely shared. They expect large changes in the long run, want governments to do a lot, and say little about drawbacks. Sort their ideas as you read: which are meant to help people find or keep work, and which would give them an income without it? A "token tax" is a tax on the AI output used or sold.
+What could governments do? Deric Cheng and Jacob Schaal work with the Windfall Trust, a nonprofit that wants AI's benefits widely shared. {--{"author":"Steven's AI","timestamp":1798502962214}@@They expect large changes in the long run, want governments to do a lot, and say little about drawbacks. Sort--}{++{"author":"Steven's AI","timestamp":1798502962214}@@Some of++} their ideas {--{"author":"Steven's AI","timestamp":1798502962214}@@as you read: which --}are meant to help people find or keep work, and {--{"author":"Steven's AI","timestamp":1798502962214}@@which--}{++{"author":"Steven's AI","timestamp":1798502962214}@@others++} would give {--{"author":"Steven's AI","timestamp":1798502962214}@@them--}{++{"author":"Steven's AI","timestamp":1798502962214}@@people++} an income without {--{"author":"Steven's AI","timestamp":1798502962214}@@it?--}{++{"author":"Steven's AI","timestamp":1798502962214}@@it. The list of policy ideas above gives a common doubt about each kind.++} A "token tax" is a tax on the AI output used or sold.
 
 - [[../Lenses/Cheng and Schaal - Policy ideas for AI and jobs|A Roadmap for the Upcoming Labor Transition (AI Frontiers)]]
 
-Last, what do economists think of such ideas? This short part of a March 2026 study gives the views of economists, AI experts and the public on policy in the US. Look for which ideas most economists support, which they reject or disagree about, and where the public's view differs. "LFPR" is the share of adults who have a job or are looking for one, and "p.p." means percentage points.
+Last, what do economists think of such ideas? This short part of a March 2026 study gives the views of economists, AI experts and the public on policy in the US. {--{"author":"Steven's AI","timestamp":1798502962896}@@Look for--}{++{"author":"Steven's AI","timestamp":1798502962896}@@Pay attention to++} which ideas most economists support, which they reject or disagree about, and where the public's view differs. "LFPR" is the share of adults who have a job or are looking for one, and "p.p." means percentage points.
 
 - [[../Lenses/Forecasting Research Institute - Which AI job policies economists support|Forecasting the Economic Effects of AI (Forecasting Research Institute)]]
 
@@ -168,7 +168,7 @@ assessment-instructions:: Score out of 100.
 
 Don't reward or penalize a view on whether either policy is a good idea.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Wage insurance would help the first person, because it tops up the pay in a worse job, and the second has no pay to top up. A basic income would reach both, but paying everyone costs a lot."
+A passing answer could be: "Wage insurance would help the first person, because it tops up the pay in a worse job, and the second has no pay to top up. A basic income would reach both, but paying everyone {--{"author":"Steven's AI","timestamp":1798502963758}@@costs a lot."--}{++{"author":"Steven's AI","timestamp":1798502963758}@@would need very large taxes."++}
 
 #### Question: Open
 id:: 0bdf7a0a-f504-4dcd-a47e-8cc1a3f789a1
