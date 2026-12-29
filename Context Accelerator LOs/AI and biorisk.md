@@ -10,7 +10,7 @@ Biological risk is one of the main reasons that AI companies give for restrictin
 
 **What you'll be able to do:**
 - When asked, say in general terms, using the **kinds of help people worry about**, why AI could add to biological risk, and why others doubt that it adds much.
-- Given one of the findings in **the evidence by December 2026**, say what it suggests and what it leaves open.
+- Given one of the {--{"author":"Steven's AI","timestamp":1798502761160}@@findings in **the evidence by--}{++{"author":"Steven's AI","timestamp":1798502761160}@@**findings about AI models up to++} December 2026**, say what it suggests and what it leaves open.
 - Given one of the **defenses**, say in a sentence or two how it could prevent or limit harm, and whether it also helps when AI played no part.
 - Given a choice about where money or effort should go, use the **arguments about priority** to give a reason on each side.
 - Given one of the **kinds of work**, say in a sentence or two how it could reduce the risk.
