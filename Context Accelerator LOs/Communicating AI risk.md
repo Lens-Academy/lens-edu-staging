@@ -59,15 +59,15 @@ How well do you know what makes an explanation of AI risk easy to follow and to 
 - [[Conversation norms]]
 
 ## Lenses
-What's the difference between informing people and persuading them? This text from 2020 isn't about AI. Its authors worked with the Winton Centre at the University of Cambridge, which studied how to communicate risk and evidence. {--{"author":"Steven's AI","timestamp":1798501836697}@@Look for--}{++{"author":"Steven's AI","timestamp":1798501836697}@@Pay attention to++} what {++{"author":"Steven's AI","timestamp":1798501836697}@@they say ++}you have to find out, include and admit if you want to inform people.
+What's the difference between informing people and persuading them? This text from 2020 isn't about AI. Its authors worked with the Winton Centre at the University of Cambridge, which studied how to communicate risk and evidence. Pay attention to what they say you have to find out, include and admit if you want to inform people.
 
 - [[../Lenses/Blastland and others - Informing or persuading, and being open about uncertainty|Evidence communication: a different way to communicate science (Nature)]]
 
-Next, someone who tries to inform people about AI risk. Jan Kulveit, an AI alignment researcher, wrote these notes in 2023, after many interviews in the Czech media, and quotes from them. By "doom memeplex" he means a set of ideas about doom that spreads from person to person. {--{"author":"Steven's AI","timestamp":1798501847378}@@Look for--}{++{"author":"Steven's AI","timestamp":1798501847378}@@Pay attention to++} how he answers a doubt, and {--{"author":"Steven's AI","timestamp":1798501847378}@@for--}{++{"author":"Steven's AI","timestamp":1798501847378}@@to++} why he's wary of fear.
+Next, someone who tries to inform people about AI risk. Jan Kulveit, an AI alignment researcher, wrote these notes in 2023, after many interviews in the Czech media, and quotes from them. By "doom memeplex" he means a set of ideas about doom that spreads from person to person. Pay attention to how he answers a doubt, and to why he's wary of fear.
 
 - [[../Lenses/Kulveit - Explaining AI risk without persuading or spreading doom|Talking publicly about AI risk (LessWrong)]]
 
-Why can an explanation that seems clear to you make no sense to someone else? This 2007 essay by Eliezer Yudkowsky, who founded LessWrong, isn't about AI. An "inferential step" is one step in a line of reasoning. {--{"author":"Steven's AI","timestamp":1798501848036}@@Look for what each person thinks--}{++{"author":"Steven's AI","timestamp":1798501848036}@@Notice what he says the speaker and the listener tend to think++} of {--{"author":"Steven's AI","timestamp":1798501848036}@@the--}{++{"author":"Steven's AI","timestamp":1798501848036}@@each++} other when a step is missing.
+Why can an explanation that seems clear to you make no sense to someone else? This 2007 essay by Eliezer Yudkowsky, who founded LessWrong, isn't about AI. An "inferential step" is one step in a line of reasoning. Notice what he says the speaker and the listener tend to think of each other when a step is missing.
 
 - [[../Lenses/Yudkowsky - Expecting Short Inferential Distances (article only)|Expecting Short Inferential Distances (LessWrong)]]
 
