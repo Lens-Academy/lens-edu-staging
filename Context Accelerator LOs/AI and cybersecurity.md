@@ -88,7 +88,7 @@ The last core reading is about a test reported in December 2026. The UK's AI Sec
 The cards add a wider forecast, and a look at jobs in this area.
 
 - Going further: [[../Lenses/NCSC - The impact of AI on cyber threat|The impact of AI on cyber threat (NCSC)]]: the UK agency's judgments from November 2026 on how AI will change attacks, and which organizations will be hit hardest. It uses fixed terms for how likely each one is. It came out a month before the test in the last reading.
-- Going further: [[../Lenses/Gertler and Hausdorff - Key roles in AI security|AI security: key roles (80,000 Hours)]]: another part of the career guide above, on the roles that people with security skills can take. Its authors want more people to do this work because of the risks from AI.
+- Going further: [[../Lenses/Gertler and Hausdorff - Key roles in AI security|AI security: key roles (80,000 Hours)]]: another part of the career guide above, on the roles that people with security skills can take.{--{"author":"Steven's AI","timestamp":1798502851141}@@ Its authors want more people to do this work because of the risks from AI.--}
 
 ## Tests
 #### Question: Open
@@ -120,7 +120,7 @@ A passing answer could be: "An attacker needs only one flaw, but defenders have 
 
 #### Question: Open
 id:: 4bc28f25-915b-4ab3-a464-de2e11fea6b0
-content:: The maker of a web browser announces that an AI model has found hundreds of flaws in it. A user says: "So this browser has become dangerous. I'm switching." Why might the browser be safer now than it was a year ago? And what is one thing the user should find out before deciding? Answer in two or three sentences.
+content:: The maker of a web browser announces that an AI model has found hundreds of flaws in it. A user says: "So this browser has become dangerous. I'm switching." Why might the browser be safer now than it was a year ago? And what is one thing the user {--{"author":"Steven's AI","timestamp":1798502851931}@@should--}{++{"author":"Steven's AI","timestamp":1798502851931}@@could++} find out before deciding? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 60: Why it might be safer, any one of: the flaws were there all along, and now that the maker has found them it can fix them; attackers can no longer use the flaws that are fixed; the maker found them before attackers did. An answer that says only that all software has flaws gets 20.
 - 40: What to find out, any one of: whether the flaws have been fixed, and whether the user has the update; whether attackers used any of them first; how serious they were; whether other browsers have been checked in the same way, since theirs may have as many; whether the maker keeps looking.
@@ -151,7 +151,7 @@ A passing answer could be: "It shows that the model can carry out an attack like
 
 #### Question: Open
 id:: e3789ecd-dc3c-49b6-b667-b3c3213ff672
-content:: An experienced criminal group and a person with no training in hacking get the same AI system, and both want to do harm. How might the AI change what each of them can do? Answer in two or three sentences.
+content:: {--{"author":"Steven's AI","timestamp":1798502852489}@@An experienced --}{++{"author":"Steven's AI","timestamp":1798502852489}@@Two attackers get the same AI model, which can find flaws in software and help to use them. One is a ++}criminal group {--{"author":"Steven's AI","timestamp":1798502852489}@@and --}{++{"author":"Steven's AI","timestamp":1798502852489}@@that has broken into companies' systems for years. The other is ++}a person with no training in hacking {--{"author":"Steven's AI","timestamp":1798502852489}@@get the same AI system, and both want to do harm.--}{++{"author":"Steven's AI","timestamp":1798502852489}@@who wants to get back at a former employer.++} How might the {--{"author":"Steven's AI","timestamp":1798502852489}@@AI--}{++{"author":"Steven's AI","timestamp":1798502852489}@@model++} change what each of them can do? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: The person with no training can now try things that used to need an expert, because the AI does the technical part or explains it. Accept an answer that adds that many such attempts still fail.
 - 50: The experienced group can do more of what it already does, any one of: work faster; attack more targets at once; spend less; leave routine work to AI and concentrate on the hard parts; find weak points that it would have missed. Accept an answer that says that the group may gain more, because it knows how to direct the AI and check its work.
