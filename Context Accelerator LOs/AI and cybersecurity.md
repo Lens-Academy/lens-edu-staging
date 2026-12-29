@@ -120,7 +120,7 @@ A passing answer could be: "An attacker needs only one flaw, but defenders have 
 
 #### Question: Open
 id:: 4bc28f25-915b-4ab3-a464-de2e11fea6b0
-content:: The maker of a web browser announces that an AI model has found hundreds of flaws in it. A user says: "So this browser has become dangerous. I'm switching." Why might the browser be safer now than it was a year ago? And what is one thing the user {--{"author":"Steven's AI","timestamp":1798502851931}@@should--}{++{"author":"Steven's AI","timestamp":1798502851931}@@could++} find out before deciding? Answer in two or three sentences.
+content:: The maker of a web browser announces that an AI model has found hundreds of flaws in it. A user says: "So this browser has become dangerous. I'm switching." Why might the browser be safer now than it was a year ago? And what is one thing the user could find out before deciding? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 60: Why it might be safer, any one of: the flaws were there all along, and now that the maker has found them it can fix them; attackers can no longer use the flaws that are fixed; the maker found them before attackers did. An answer that says only that all software has flaws gets 20.
 - 40: What to find out, any one of: whether the flaws have been fixed, and whether the user has the update; whether attackers used any of them first; how serious they were; whether other browsers have been checked in the same way, since theirs may have as many; whether the maker keeps looking.
