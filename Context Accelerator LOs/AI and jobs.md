@@ -88,7 +88,7 @@ What could governments do? Deric Cheng and Jacob Schaal work with the Windfall T
 
 - [[../Lenses/Cheng and Schaal - Policy ideas for AI and jobs|A Roadmap for the Upcoming Labor Transition (AI Frontiers)]]
 
-Last, what do economists think of such ideas? This short part of a March 2026 study gives the views of economists, AI experts and the public on policy in the US. {--{"author":"Steven's AI","timestamp":1798502962896}@@Look for--}{++{"author":"Steven's AI","timestamp":1798502962896}@@Pay attention to++} which ideas most economists support, which they reject or disagree about, and where the public's view differs. "LFPR" is the share of adults who have a job or are looking for one, and "p.p." means percentage points.
+Last, what do economists think of such ideas? This short part of a March 2026 study gives the views of economists, AI experts and the public on policy in the US. Pay attention to which ideas most economists support, which they reject or disagree about, and where the public's view differs. "LFPR" is the share of adults who have a job or are looking for one, and "p.p." means percentage points.
 
 - [[../Lenses/Forecasting Research Institute - Which AI job policies economists support|Forecasting the Economic Effects of AI (Forecasting Research Institute)]]
 
