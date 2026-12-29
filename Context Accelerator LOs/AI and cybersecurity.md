@@ -73,11 +73,11 @@ Bobby Holley is the technology chief for the web browser Firefox. His team, a pa
 
 - [[../Lenses/Holley - The zero-days are numbered|The zero-days are numbered (Mozilla)]]
 
-Both could be right about different systems. In these two passages from April 2026, the security researchers Bruce Schneier and Barath Raghavan sort systems by how easily their flaws can be checked and fixed. "Mythos" in the title is the model that Holley's team used. {--{"author":"Steven's AI","timestamp":1798502848750}@@Think about where the--}{++{"author":"Steven's AI","timestamp":1798502848750}@@They argue that systems whose flaws can be found and fixed quickly gain from AI, and++} systems {--{"author":"Steven's AI","timestamp":1798502848750}@@you rely on would fit.--}{++{"author":"Steven's AI","timestamp":1798502848750}@@that can't be fixed lose.++}
+Both could be right about different systems. In these two passages from April 2026, the security researchers Bruce Schneier and Barath Raghavan sort systems by how easily their flaws can be checked and fixed. "Mythos" in the title is the model that Holley's team used. They argue that systems whose flaws can be found and fixed quickly gain from AI, and systems that can't be fixed lose.
 
 - [[../Lenses/Schneier and Raghavan - Which systems can be fixed in time|What Anthropic's Mythos means for the future of cybersecurity (Schneier on Security)]]
 
-The readings so far are mostly about attacks that people direct. In this part of a career guide, Aaron Gertler and Ezra Hausdorff describe how an AI system could itself act like an attacker. They write for 80,000 Hours, a nonprofit that focuses on risks from AI. {--{"author":"Steven's AI","timestamp":1798502849594}@@Look for--}{++{"author":"Steven's AI","timestamp":1798502849594}@@Pay attention to++} what {++{"author":"Steven's AI","timestamp":1798502849594}@@they say ++}could make such a system harder to stop than a person. "Misaligned" means pursuing goals that its developers or users didn't intend.
+The readings so far are mostly about attacks that people direct. In this part of a career guide, Aaron Gertler and Ezra Hausdorff describe how an AI system could itself act like an attacker. They write for 80,000 Hours, a nonprofit that focuses on risks from AI. Pay attention to what they say could make such a system harder to stop than a person. "Misaligned" means pursuing goals that its developers or users didn't intend.
 
 - [[../Lenses/Gertler and Hausdorff - When the attacker is the AI itself|AI security: when the attacker is the AI itself (80,000 Hours)]]
 
