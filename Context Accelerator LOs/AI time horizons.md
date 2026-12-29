@@ -52,7 +52,7 @@ If someone showed you METR's graph of the length of tasks AI can do, could you s
 
 ## Helpful first
 - [[AI agents]]
-- {--{"author":"Steven's AI","timestamp":1797562513217}@@[[../_deprecated/Context Accelerator LOs/Benchmarks]]--}{++{"author":"Steven's AI","timestamp":1797562513217}@@[[Benchmarks]]++}
+- [[Benchmarks]]
 
 ## Lenses
 One way to measure AI progress is by how long the tasks are that AI agents can complete: their time horizon. METR's time-horizon graph is the main example. If time horizons are new to you, start with AI Digest's short explainer of what a time horizon is and how fast AI time horizons have been doubling.
