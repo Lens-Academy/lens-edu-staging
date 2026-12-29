@@ -4,7 +4,7 @@ priority: high
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know why many people worry that AI could make biological attacks easier, what tests and studies had found by December 2026, and why experts still disagree about how much AI adds to the risk. Know the main defenses, from safeguards in AI models to spotting outbreaks early, and the arguments about how much priority to give this risk.
+Know why many people worry that AI could make biological attacks easier, what tests and studies {++{"author":"Steven's AI","timestamp":1798502753116}@@of AI models ++}had found by December 2026, and why experts still disagree about how much AI adds to the risk. Know the main defenses, from safeguards in AI models to spotting outbreaks early, and the arguments about how much priority to give this risk.
 
 Biological risk is one of the main reasons that AI companies give for restricting what their models will do, and governments are writing rules about it. If you know what the evidence shows and what each defense can do, you can judge these restrictions and rules, and see where more work would help.
 
