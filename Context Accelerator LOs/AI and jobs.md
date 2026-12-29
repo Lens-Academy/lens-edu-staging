@@ -68,7 +68,7 @@ How well could you explain what is known about AI's effect on jobs, and why peop
 - [[Power concentration]]
 
 ## Lenses
-Start with what has been measured. In this October 2026 post from France's central bank, five economists look at who gets hired. A job is "exposed" to AI if AI could do or help with many of its tasks. The authors sort occupations into five groups ("quintiles") by exposure. {--{"author":"Steven's AI","timestamp":1798502960178}@@Look for--}{++{"author":"Steven's AI","timestamp":1798502960178}@@Pay attention to++} how age changes the picture, how other countries compare, and what else {++{"author":"Steven's AI","timestamp":1798502960178}@@the authors say ++}could explain the change.
+Start with what has been measured. In this October 2026 post from France's central bank, five economists look at who gets hired. A job is "exposed" to AI if AI could do or help with many of its tasks. The authors sort occupations into five groups ("quintiles") by exposure. Pay attention to how age changes the picture, how other countries compare, and what else the authors say could explain the change.
 
 - [[../Lenses/Banque de France - Hiring of young people in jobs exposed to AI|Generative AI: the first changes in the labour market are affecting young people (Banque de France)]]
 
@@ -76,11 +76,11 @@ The next study, from December 2026, asked over 8,000 employers directly. It's by
 
 - [[../Lenses/OECD - What employers say about AI and job cuts|The employment impact of AI (OECD)]]
 
-What comes next is disputed. In this paper from April 2026, Teddy Tawil of the Carnegie Endowment, a US think tank, sorts the main views into three groups. {--{"author":"Steven's AI","timestamp":1798502960787}@@Look for--}{++{"author":"Steven's AI","timestamp":1798502960787}@@Pay attention to++} the reasons that {--{"author":"Steven's AI","timestamp":1798502960787}@@each group gives, and --}{++{"author":"Steven's AI","timestamp":1798502960787}@@he gives ++}for {--{"author":"Steven's AI","timestamp":1798502960787}@@what they disagree about. The first and third--}{++{"author":"Steven's AI","timestamp":1798502960787}@@each view, and to what the++} groups {--{"author":"Steven's AI","timestamp":1798502960787}@@include people who run or invest in technology companies.--}{++{"author":"Steven's AI","timestamp":1798502960787}@@disagree about.++}
+What comes next is disputed. In this paper from April 2026, Teddy Tawil of the Carnegie Endowment, a US think tank, sorts the main views into three groups. Pay attention to the reasons that he gives for each view, and to what the groups disagree about.
 
 - [[../Lenses/Tawil - Three views on AI and the future of work|The AI Labor Debate: Three Views on the Future of Work (Carnegie Endowment)]]
 
-What if AI could one day do nearly every task? The economist Pascual Restrepo has worked out what that could mean. "Compute" is computing power. {--{"author":"Steven's AI","timestamp":1798502961496}@@Look for--}{++{"author":"Steven's AI","timestamp":1798502961496}@@Pay attention to++} who {++{"author":"Steven's AI","timestamp":1798502961496}@@he says ++}would receive the income in such an economy, and {--{"author":"Steven's AI","timestamp":1798502961496}@@for--}{++{"author":"Steven's AI","timestamp":1798502961496}@@to++} when he thinks that lower wages would make people poorer, and when they wouldn't.
+What if AI could one day do nearly every task? The economist Pascual Restrepo has worked out what that could mean. "Compute" is computing power. Pay attention to who he says would receive the income in such an economy, and to when he thinks that lower wages would make people poorer, and when they wouldn't.
 
 - [[../Lenses/Strathmann - Restrepo on AI that can do nearly every task|Pascual Restrepo on AI, automation, and the future of work (Yale University)]]
 
