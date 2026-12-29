@@ -75,11 +75,11 @@ Not everyone who isn't worried is missing a step, and an explanation has to answ
 
 - [[../Lenses/Whittle - Why an AI researcher isn't worried about extinction|What's really behind all the AI doom and gloom? (Jon Whittle)]]
 
-Should you say it plainly if you think that AI could kill everyone? Nate Soares, of the Machine Intelligence Research Institute, thinks so and argues for saying it openly. He wrote this in 2025, before his book on the subject came out. {--{"author":"Steven's AI","timestamp":1798501849335}@@Compare--}{++{"author":"Steven's AI","timestamp":1798501849335}@@Pay attention to++} how he {--{"author":"Steven's AI","timestamp":1798501849335}@@and Kulveit expect --}{++{"author":"Steven's AI","timestamp":1798501849335}@@expects ++}listeners to react, and {++{"author":"Steven's AI","timestamp":1798501849335}@@to ++}what {--{"author":"Steven's AI","timestamp":1798501849335}@@each of them bases that on.--}{++{"author":"Steven's AI","timestamp":1798501849335}@@he bases that on; Kulveit, above, expected something different.++}
+Should you say it plainly if you think that AI could kill everyone? Nate Soares, of the Machine Intelligence Research Institute, thinks so and argues for saying it openly. He wrote this in 2025, before his book on the subject came out. Pay attention to how he expects listeners to react, and to what he bases that on; Kulveit, above, expected something different.
 
 - [[../Lenses/Soares - Saying plainly what you believe about AI danger|A case for courage, when speaking of AI danger (LessWrong)]]
 
-Last, a study from 2026. Social Change Lab, a nonprofit that studies protest movements, compared how people in the UK reacted to short texts about different AI dangers. This summary is for campaigners, and a "mobiliser" is something that gets people to act. {--{"author":"Steven's AI","timestamp":1798501849965}@@As you read, keep track of --}{++{"author":"Steven's AI","timestamp":1798501849965}@@Pay attention to ++}what was measured, and {--{"author":"Steven's AI","timestamp":1798501849965}@@of--}{++{"author":"Steven's AI","timestamp":1798501849965}@@to++} what wasn't.
+Last, a study from 2026. Social Change Lab, a nonprofit that studies protest movements, compared how people in the UK reacted to short texts about different AI dangers. This summary is for campaigners, and a "mobiliser" is something that gets people to act. Pay attention to what was measured, and to what wasn't.
 
 - [[../Lenses/Social Change Lab - Which AI harms move people to act|Which AI harms & risks will mobilise the public to act? (Social Change Lab)]]
 
