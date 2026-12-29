@@ -81,15 +81,15 @@ Researchers at RAND, a policy research organization, think that AI does lower th
 
 - [[../Lenses/RAND - A layered defense against AI-enabled biological attacks|A layered defense strategy (RAND)]]
 
-One part of that plan, checking orders of synthetic DNA, is already becoming policy in the United States. This briefing for Congress is from November 2026. {--{"author":"Steven's AI","timestamp":1798502784592}@@Look for--}{++{"author":"Steven's AI","timestamp":1798502784592}@@Pay attention to++} who has to follow the new rules, and {++{"author":"Steven's AI","timestamp":1798502784592}@@to ++}why a biological design made by AI doesn't show by itself whether it's useful or dangerous. "In silico" means done on a computer.
+One part of that plan, checking orders of synthetic DNA, is already becoming policy in the United States. This briefing for Congress is from November 2026. Pay attention to who has to follow the new rules, and to why a biological design made by AI doesn't show by itself whether it's useful or dangerous. "In silico" means done on a computer.
 
 - [[../Lenses/Kuiken - US policy on AI and biosecurity|Artificial Intelligence and Biosecurity Issues (Congressional Research Service)]]
 
-Other defenses work after an outbreak has started, whatever caused it. Jeff Kaufman works on spotting pandemics early at {--{"author":"Steven's AI","timestamp":1798502785291}@@SecureBio, a--}{++{"author":"Steven's AI","timestamp":1798502785291}@@the++} nonprofit{--{"author":"Steven's AI","timestamp":1798502785291}@@ that also tests AI models.--}{++{"author":"Steven's AI","timestamp":1798502785291}@@ SecureBio.++} This 2025 post is about cleaner indoor air. {--{"author":"Steven's AI","timestamp":1798502785291}@@As you read, ask--}{++{"author":"Steven's AI","timestamp":1798502785291}@@Pay attention to++} why he thinks that storing equipment for an emergency isn't enough. "Far-UVC" is a kind of ultraviolet light that inactivates germs.
+Other defenses work after an outbreak has started, whatever caused it. Jeff Kaufman works on spotting pandemics early at the nonprofit SecureBio. This 2025 post is about cleaner indoor air. Pay attention to why he thinks that storing equipment for an emergency isn't enough. "Far-UVC" is a kind of ultraviolet light that inactivates germs.
 
 - [[../Lenses/Kaufman - Everyday clean air as pandemic defense|Everyday Clean Air (Effective Altruism Forum)]]
 
-Last, Sania Nishtar looks at vaccines and health systems. She leads Gavi, which helps lower-income countries get {--{"author":"Steven's AI","timestamp":1798502786077}@@vaccines and depends on donors. Look for--}{++{"author":"Steven's AI","timestamp":1798502786077}@@vaccines. Pay attention to++} the three things that she wants done now, before the next outbreak.
+Last, Sania Nishtar looks at vaccines and health systems. She leads Gavi, which helps lower-income countries get vaccines. Pay attention to the three things that she wants done now, before the next outbreak.
 
 - [[../Lenses/Nishtar - Preparing for outbreaks whatever their cause|Preparing for AI-Enabled Bioweapons (Gavi)]]
 
