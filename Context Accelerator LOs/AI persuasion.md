@@ -25,7 +25,8 @@ Decisions about AI are made by people, including voters, officials and the staff
 **Possible dangers from far more persuasive AI:**
 - people use it to gain power or steer a population's beliefs
 - a misaligned AI talks its overseers into giving it more access
-- people can't tell what to trust and struggle to decide together
+- people can't tell what to trust and struggle to decide together{++{"author":"Steven's AI","timestamp":1798502891184}@@
+- without anyone intending it, people's beliefs and values drift in harmful directions, for example through arguments from AI that are convincing but wrong++}
 
 **The evidence by December 2026:**
 - UK AI Security Institute and others: in one chat, AI changed opinions and raised money better than experts (2026)
