@@ -73,11 +73,11 @@ How much does AI add to the risk of biological attacks? One way to find out is a
 
 - [[../Lenses/Righetti - What a trial of AI help in biology showed|Five lessons from having helped run an AI-Biology RCT (METR)]]
 
-The computer scientists Arvind Narayanan and Sayash Kapoor think that biological weapons are a real danger, but that treating them as an AI risk is a mistake. {--{"author":"Steven's AI","timestamp":1798502782744}@@Look for--}{++{"author":"Steven's AI","timestamp":1798502782744}@@Pay attention to++} which defenses they prefer, and why. "Nonproliferation" here means keeping powerful AI in few hands.
+The computer scientists Arvind Narayanan and Sayash Kapoor think that biological weapons are a real danger, but that treating them as an AI risk is a mistake. Pay attention to which defenses they prefer, and why. "Nonproliferation" here means keeping powerful AI in few hands.
 
 - [[../Lenses/Narayanan and Kapoor - Biorisk and defenses that don't depend on AI models|AI as Normal Technology: defense and biorisk (Narayanan and Kapoor)]]
 
-Researchers at RAND, a policy research organization, think that AI does lower the barriers to biological attacks. This press release from August 2026 sums up their plan for {--{"author":"Steven's AI","timestamp":1798502783753}@@defense. Notice how the parts of the plan differ,--}{++{"author":"Steven's AI","timestamp":1798502783753}@@defense, which has several layers. Pay attention to what each layer is meant to stop,++} and {++{"author":"Steven's AI","timestamp":1798502783753}@@to ++}what the researchers say about waiting for more evidence.
+Researchers at RAND, a policy research organization, think that AI does lower the barriers to biological attacks. This press release from August 2026 sums up their plan for defense, which has several layers. Pay attention to what each layer is meant to stop, and to what the researchers say about waiting for more evidence.
 
 - [[../Lenses/RAND - A layered defense against AI-enabled biological attacks|A layered defense strategy (RAND)]]
 
