@@ -37,6 +37,7 @@ AI's effect on work also matters for AI safety. Jobs are one of the issues that 
 - more jobs created than lost: lower costs raise demand, new businesses appear
 
 **Policy ideas, each with its aim and a common doubt:**
+- retraining: to help people change jobs; which skills will last?
 - wage insurance: to top up lower pay in a new job; doesn't help the unemployed
 - taxes on AI or capital: to raise money; may discourage investment
 - basic income: to give everyone a regular sum; {--{"author":"Steven's AI","timestamp":1798502949542}@@expensive--}{++{"author":"Steven's AI","timestamp":1798502949542}@@needs very large taxes, which may be hard to collect from the companies or countries that gain most from AI++}
