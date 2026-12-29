@@ -53,7 +53,7 @@ Biological risk is one of the main reasons that AI companies give for restrictin
 
 ## Self-check
 How well could you explain what is known about AI and biological risk, and what people are doing about it?
-- I could weigh the main studies, compare the defenses, and discuss how much priority this risk should get with people on either side. → mastered
+- I could weigh the main studies, compare the defenses, and discuss how much priority {++{"author":"Steven's AI","timestamp":1798502781106}@@to give ++}this risk{--{"author":"Steven's AI","timestamp":1798502781106}@@ should get--} with people on either side. → mastered
 - I know why people worry, and one or two defenses, but not what the studies found or why experts disagree. → check
 - I've heard that AI might help someone make a biological weapon, but I know little more than that. → prime
 - It's new to me. → learn
@@ -69,23 +69,23 @@ How well could you explain what is known about AI and biological risk, and what 
 - [[Information hazards]]
 
 ## Lenses
-How much does AI add to the risk of biological attacks? One way to find out is a controlled trial. Luca Righetti, who works at the testing organization METR, helped to run one in 2025. Look for what the result changed, and what he thinks it can't settle. "RCT" means randomized controlled trial, "uplift" is how much AI improves people's results, and "CBRN" covers chemical, biological, radiological and nuclear weapons.
+How much does AI add to the risk of biological attacks? One way to find out is a controlled trial. Luca Righetti, who works at the testing organization METR, helped to run one in 2025. {--{"author":"Steven's AI","timestamp":1798502781922}@@Look for--}{++{"author":"Steven's AI","timestamp":1798502781922}@@Pay attention to++} what {++{"author":"Steven's AI","timestamp":1798502781922}@@he says ++}the result changed, and {++{"author":"Steven's AI","timestamp":1798502781922}@@to ++}what he thinks it can't settle. "RCT" means randomized controlled trial, "uplift" is how much AI improves people's results, and "CBRN" covers chemical, biological, radiological and nuclear weapons.
 
 - [[../Lenses/Righetti - What a trial of AI help in biology showed|Five lessons from having helped run an AI-Biology RCT (METR)]]
 
-The computer scientists Arvind Narayanan and Sayash Kapoor think that biological weapons are a real danger, but that treating them as an AI risk is a mistake. Look for which defenses they prefer, and why. "Nonproliferation" here means keeping powerful AI in few hands.
+The computer scientists Arvind Narayanan and Sayash Kapoor think that biological weapons are a real danger, but that treating them as an AI risk is a mistake. {--{"author":"Steven's AI","timestamp":1798502782744}@@Look for--}{++{"author":"Steven's AI","timestamp":1798502782744}@@Pay attention to++} which defenses they prefer, and why. "Nonproliferation" here means keeping powerful AI in few hands.
 
 - [[../Lenses/Narayanan and Kapoor - Biorisk and defenses that don't depend on AI models|AI as Normal Technology: defense and biorisk (Narayanan and Kapoor)]]
 
-Researchers at RAND, a policy research organization, think that AI does lower the barriers to biological attacks. This press release from August 2026 sums up their plan for defense. Notice how the parts of the plan differ, and what the researchers say about waiting for more evidence.
+Researchers at RAND, a policy research organization, think that AI does lower the barriers to biological attacks. This press release from August 2026 sums up their plan for {--{"author":"Steven's AI","timestamp":1798502783753}@@defense. Notice how the parts of the plan differ,--}{++{"author":"Steven's AI","timestamp":1798502783753}@@defense, which has several layers. Pay attention to what each layer is meant to stop,++} and {++{"author":"Steven's AI","timestamp":1798502783753}@@to ++}what the researchers say about waiting for more evidence.
 
 - [[../Lenses/RAND - A layered defense against AI-enabled biological attacks|A layered defense strategy (RAND)]]
 
-One part of that plan, checking orders of synthetic DNA, is already becoming policy in the United States. This briefing for Congress is from November 2026. Look for who has to follow the new rules, and why a biological design made by AI doesn't show by itself whether it's useful or dangerous. "In silico" means done on a computer.
+One part of that plan, checking orders of synthetic DNA, is already becoming policy in the United States. This briefing for Congress is from November 2026. {--{"author":"Steven's AI","timestamp":1798502784592}@@Look for--}{++{"author":"Steven's AI","timestamp":1798502784592}@@Pay attention to++} who has to follow the new rules, and {++{"author":"Steven's AI","timestamp":1798502784592}@@to ++}why a biological design made by AI doesn't show by itself whether it's useful or dangerous. "In silico" means done on a computer.
 
 - [[../Lenses/Kuiken - US policy on AI and biosecurity|Artificial Intelligence and Biosecurity Issues (Congressional Research Service)]]
 
-Other defenses work after an outbreak has started, whatever caused it. Jeff Kaufman works on spotting pandemics early at SecureBio, a nonprofit that also tests AI models. This 2025 post is about cleaner indoor air. As you read, ask why he thinks that storing equipment for an emergency isn't enough. "Far-UVC" is a kind of ultraviolet light that inactivates germs.
+Other defenses work after an outbreak has started, whatever caused it. Jeff Kaufman works on spotting pandemics early at {--{"author":"Steven's AI","timestamp":1798502785291}@@SecureBio, a--}{++{"author":"Steven's AI","timestamp":1798502785291}@@the++} nonprofit{--{"author":"Steven's AI","timestamp":1798502785291}@@ that also tests AI models.--}{++{"author":"Steven's AI","timestamp":1798502785291}@@ SecureBio.++} This 2025 post is about cleaner indoor air. {--{"author":"Steven's AI","timestamp":1798502785291}@@As you read, ask--}{++{"author":"Steven's AI","timestamp":1798502785291}@@Pay attention to++} why he thinks that storing equipment for an emergency isn't enough. "Far-UVC" is a kind of ultraviolet light that inactivates germs.
 
 - [[../Lenses/Kaufman - Everyday clean air as pandemic defense|Everyday Clean Air (Effective Altruism Forum)]]
 
