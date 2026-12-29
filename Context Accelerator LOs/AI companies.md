@@ -25,7 +25,7 @@ Many proposals for governing frontier AI are aimed at this handful of companies,
 - the leading Chinese developers, such as DeepSeek and Alibaba
 
 **Other developers to know:**
-- Microsoft, {--{"author":"Steven's AI","timestamp":1798509230939}@@a major investor in OpenAI, which--}{++{"author":"Steven's AI","timestamp":1798509230939}@@which builds its own models and is++} also {--{"author":"Steven's AI","timestamp":1798509230939}@@builds its own models--}{++{"author":"Steven's AI","timestamp":1798509230939}@@a major investor in OpenAI++}
+- Microsoft, which builds its own models and is also a major investor in OpenAI
 - Amazon, a major investor in Anthropic and supplier of its compute, which released its own open-weight model, Ergo, in December 2026
 - Mistral, Europe's best-known developer
 - new labs founded by researchers who left the leaders, such as Safe Superintelligence, Thinking Machines Lab and AMI Labs
