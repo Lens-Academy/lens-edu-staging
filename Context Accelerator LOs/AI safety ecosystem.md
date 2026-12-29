@@ -68,7 +68,7 @@ Start with what different kinds of organization can do. In this five-minute part
 
 - [[../Lenses/Barnes - Nonprofits, governments and companies in AI safety (video excerpt)|The Most Important Graph in AI Right Now: nonprofits, governments and companies (80,000 Hours)]]
 
-If you'd like a researcher's view from the other side, Bilal Chughtai wrote this in January 2025, when he was about to join an AI company's safety team. The lens shows five of his points about what is easier inside a company and what is easier outside.
+{--{"author":"Steven's AI","timestamp":1798507070837}@@If you'd like--}{++{"author":"Steven's AI","timestamp":1798507070837}@@Barnes works at++} a {--{"author":"Steven's AI","timestamp":1798507070837}@@researcher's--}{++{"author":"Steven's AI","timestamp":1798507070837}@@nonprofit. For the++} view {--{"author":"Steven's AI","timestamp":1798507070837}@@from the other side, Bilal Chughtai wrote--}{++{"author":"Steven's AI","timestamp":1798507070837}@@of a researcher who chose a company, read++} this {++{"author":"Steven's AI","timestamp":1798507070837}@@post by Bilal Chughtai, written ++}in January 2025, when he was about to join an AI company's safety team. The lens shows five of his points about what is easier inside a company and what is easier outside.
 
 - Optional: [[../Lenses/Chughtai - Safety research inside and outside AI companies|Reasons for and against working on technical AI safety at a frontier AI lab (LessWrong)]]
 
