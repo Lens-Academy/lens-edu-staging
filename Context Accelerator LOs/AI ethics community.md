@@ -111,7 +111,7 @@ A passing answer could be: "Less was spent on Black patients who were just as si
 
 #### Question: Open
 id:: 08ec6a64-8598-4775-b1ef-fc8e01cdeaed
-content:: A company reports that its face-analysis software is right 97% of the time. Outside researchers find that it's wrong about one time in three for darker-skinned women. How can both be true? And what could the company report in future, so that {--{"author":"Steven's AI","timestamp":1798495355579}@@people--}{++{"author":"Steven's AI","timestamp":1798495355579}@@a problem like this++} would {--{"author":"Steven's AI","timestamp":1798495355579}@@see such a problem?--}{++{"author":"Steven's AI","timestamp":1798495355579}@@come to light?++} Answer in two or three sentences.
+content:: A company reports that its face-analysis software is right 97% of the time. Outside researchers find that it's wrong about one time in three for darker-skinned women. How can both be true? And what could the company report in future, so that a problem like this would come to light? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: How both can be true, any one of: the company's test photos included few darker-skinned women, so mistakes on them hardly changed the overall figure; an average can hide a high error rate in a small group; the company tested on different photos, which were less varied or easier.
 - 50: What to report, any one of: error rates for each group, including combinations such as darker-skinned women; results on a test set in which all groups are well represented; who was in the test set, and how many of each group; the groups or uses for which the software works less well.
