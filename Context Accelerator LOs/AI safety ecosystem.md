@@ -64,13 +64,13 @@ How well do you know what kinds of organization work on AI safety, and how they 
 - [[AI safety institutes]]
 
 ## Lenses
-Start with {++{"author":"Steven's AI","timestamp":1798496710454}@@what different kinds of organization can do. In this five-minute part of a 2025 podcast interview, Beth Barnes, who leads METR, ++}a {--{"author":"Steven's AI","timestamp":1798496726295}@@researcher's view of the choice between working inside--}{++{"author":"Steven's AI","timestamp":1798496726295}@@nonprofit that tests AI models, compares nonprofits like hers with AI companies and government institutes. Pay attention to the advantages and limits that she gives for nonprofits, companies and governments.
+Start with what different kinds of organization can do. In this five-minute part of a 2025 podcast interview, Beth Barnes, who leads METR, a nonprofit that tests AI models, compares nonprofits like hers with AI companies and government institutes. Pay attention to the advantages and limits that she gives for nonprofits, companies and governments.
 
-- [[../Lenses/Barnes - Nonprofits, governments++} and {--{"author":"Steven's AI","timestamp":1798496710454}@@outside--}{++{"author":"Steven's AI","timestamp":1798496710454}@@companies in AI safety (video excerpt)|The Most Important Graph in++} AI {--{"author":"Steven's AI","timestamp":1798496710454}@@companies.--}{++{"author":"Steven's AI","timestamp":1798496710454}@@Right Now: nonprofits, governments and companies (80,000 Hours)]]
+- [[../Lenses/Barnes - Nonprofits, governments and companies in AI safety (video excerpt)|The Most Important Graph in AI Right Now: nonprofits, governments and companies (80,000 Hours)]]
 
-If you'd like a researcher's view from the other side,++} Bilal Chughtai wrote {--{"author":"Steven's AI","timestamp":1798496710454}@@it--}{++{"author":"Steven's AI","timestamp":1798496710454}@@this++} in January 2025, when he was about to join an AI company's safety team. The lens shows five of his points about what is easier inside {++{"author":"Steven's AI","timestamp":1798496710454}@@a company ++}and what is easier outside.
+If you'd like a researcher's view from the other side, Bilal Chughtai wrote this in January 2025, when he was about to join an AI company's safety team. The lens shows five of his points about what is easier inside a company and what is easier outside.
 
-- {++{"author":"Steven's AI","timestamp":1798496710454}@@Optional: ++}[[../Lenses/Chughtai - Safety research inside and outside AI companies|Reasons for and against working on technical AI safety at a frontier AI lab (LessWrong)]]
+- Optional: [[../Lenses/Chughtai - Safety research inside and outside AI companies|Reasons for and against working on technical AI safety at a frontier AI lab (LessWrong)]]
 
 The last stop is about where the field is based. Seth Lifland argues for setting up AI safety offices in more cities, and also lists the main arguments against doing so.
 
