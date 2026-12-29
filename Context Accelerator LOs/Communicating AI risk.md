@@ -29,11 +29,10 @@ Friends, colleagues or readers may ask you about AI risk, and many of them can't
 - assuming that anyone who isn't worried hasn't understood
 - sounding like a closed group, with insider words and no room for doubt
 
-**Findings so {--{"author":"Steven's AI","timestamp":1798507097594}@@far:**
-- In a 2025 US study by the --}{++{"author":"Steven's AI","timestamp":1798507097594}@@far (who ran the study, where and when: what it found):**
-- ++}Seismic Foundation and others, {++{"author":"Steven's AI","timestamp":1798507097594}@@US, 2025: ++}messages about extinction did {--{"author":"Steven's AI","timestamp":1798507097594}@@less than the other messages tested--}{++{"author":"Steven's AI","timestamp":1798507097594}@@least++} to make people want to {--{"author":"Steven's AI","timestamp":1798507097594}@@act.--}{++{"author":"Steven's AI","timestamp":1798507097594}@@act++}
--{--{"author":"Steven's AI","timestamp":1798507097594}@@ In a 2026 UK study by --}{++{"author":"Steven's AI","timestamp":1798507097594}@@ ++}Social Change Lab, {--{"author":"Steven's AI","timestamp":1798507097594}@@short --}{++{"author":"Steven's AI","timestamp":1798507097594}@@UK, 2026: ++}texts about extinction raised{--{"author":"Steven's AI","timestamp":1798507097594}@@ less concern than texts about other AI dangers.--}{++{"author":"Steven's AI","timestamp":1798507097594}@@ the least concern++}
--{--{"author":"Steven's AI","timestamp":1798507097594}@@ In a 2022 UK study by --}{++{"author":"Steven's AI","timestamp":1798507097594}@@ ++}Cambridge researchers, {--{"author":"Steven's AI","timestamp":1798507097594}@@which wasn't--}{++{"author":"Steven's AI","timestamp":1798507097594}@@UK, 2022, not++} about{--{"author":"Steven's AI","timestamp":1798507097594}@@ AI, people trusted--}{++{"author":"Steven's AI","timestamp":1798507097594}@@ AI:++} information on vaccines or nuclear power {++{"author":"Steven's AI","timestamp":1798507097594}@@was trusted ++}more when it{--{"author":"Steven's AI","timestamp":1798507097594}@@ set out the evidence on--}{++{"author":"Steven's AI","timestamp":1798507097594}@@ gave++} both {--{"author":"Steven's AI","timestamp":1798507097594}@@sides than when it argued for one side. This held for people who had doubts about vaccines or nuclear power too.--}{++{"author":"Steven's AI","timestamp":1798507097594}@@sides, even by doubters++}
+**Findings so far (who ran the study, where and when: what it found):**
+- Seismic Foundation and others, US, 2025: messages about extinction did least to make people want to act
+- Social Change Lab, UK, 2026: texts about extinction raised the least concern
+- Cambridge researchers, UK, 2022, not about AI: information on vaccines or nuclear power was trusted more when it gave both sides, even by doubters
 
 **Views on starting with extinction:**
 - mention it early: if it's your main worry, leaving it out hides what you think
