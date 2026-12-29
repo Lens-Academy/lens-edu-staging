@@ -50,8 +50,7 @@ How well could you explain why some people expect AI to make the economy grow fa
 ## Requires
 
 ## Helpful first
-- [[AGI and superintelligence]]{--{"author":"Steven's AI","timestamp":1797997313143}@@
-- [[../_deprecated/Context Accelerator LOs/Robotics]]--}
+- [[AGI and superintelligence]]
 
 ## Lenses
 For most of history, economic growth sped up. Some people argue that AI could make it speed up again. Start with Tom Davidson's plain-language summary of the case for explosive growth. He argues that when AI replaces workers, it could restore the historical feedback loop in which more ideas create more minds, which in turn create more ideas. He also gives the main reasons for doubt.
