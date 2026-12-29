@@ -81,14 +81,14 @@ The readings so far are mostly about attacks that people direct. In this part of
 
 - [[../Lenses/Gertler and Hausdorff - When the attacker is the AI itself|AI security: when the attacker is the AI itself (80,000 Hours)]]
 
-The last core reading is about a test reported in December 2026. The UK's AI Security Institute, a government body that tests AI models, had OpenAI models try to break into a practice network. Peter Haigh, of the NCSC, which helped with the test, explains what the result {--{"author":"Steven's AI","timestamp":1798502850439}@@means. Look also for--}{++{"author":"Steven's AI","timestamp":1798502850439}@@means, and++} what he says it doesn't show.
+The last core reading is about a test reported in December 2026. The UK's AI Security Institute, a government body that tests AI models, had OpenAI models try to break into a practice network. Peter Haigh, of the NCSC, which helped with the test, explains what the result means, and what he says it doesn't show.
 
 - [[../Lenses/Haigh - What the UK's hacking tests of AI show|A major step change in AI's offensive cyber capability demands a response (NCSC)]]
 
 The cards add a wider forecast, and a look at jobs in this area.
 
 - Going further: [[../Lenses/NCSC - The impact of AI on cyber threat|The impact of AI on cyber threat (NCSC)]]: the UK agency's judgments from November 2026 on how AI will change attacks, and which organizations will be hit hardest. It uses fixed terms for how likely each one is. It came out a month before the test in the last reading.
-- Going further: [[../Lenses/Gertler and Hausdorff - Key roles in AI security|AI security: key roles (80,000 Hours)]]: another part of the career guide above, on the roles that people with security skills can take.{--{"author":"Steven's AI","timestamp":1798502851141}@@ Its authors want more people to do this work because of the risks from AI.--}
+- Going further: [[../Lenses/Gertler and Hausdorff - Key roles in AI security|AI security: key roles (80,000 Hours)]]: another part of the career guide above, on the roles that people with security skills can take.
 
 ## Tests
 #### Question: Open
