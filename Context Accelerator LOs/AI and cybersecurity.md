@@ -4,7 +4,7 @@ priority: high
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know how AI is changing cybersecurity. It helps attackers find weak points in computer systems and use them, with less skill, time and money than before. It also helps defenders find and fix the same weak points. Understand why people disagree about which side will gain more, and why the answer may differ from one kind of system to another. Know what tests and reports had shown by December 2026.
+Know how AI is changing cybersecurity. It helps attackers find weak points in computer systems and use them, with less skill, time and money than before. It also helps defenders find and fix the same weak points. Understand why people disagree about which side will gain more, and why the answer may differ from one kind of system to another. Know what tests and reports had shown {--{"author":"Steven's AI","timestamp":1798502817312}@@by--}{++{"author":"Steven's AI","timestamp":1798502817312}@@about the AI models of++} December 2026.
 
 Banks, hospitals and power grids run on software, and nearly all software has flaws. News about AI and hacking is often alarming, and some people dismiss it as hype. Knowing the basics makes it easier to judge what a new test result or attack means, and which kinds of work could lower the risk.
 
