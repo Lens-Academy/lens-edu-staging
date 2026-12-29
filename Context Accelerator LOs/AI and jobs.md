@@ -168,7 +168,7 @@ assessment-instructions:: Score out of 100.
 
 Don't reward or penalize a view on whether either policy is a good idea.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Wage insurance would help the first person, because it tops up the pay in a worse job, and the second has no pay to top up. A basic income would reach both, but paying everyone {--{"author":"Steven's AI","timestamp":1798502963758}@@costs a lot."--}{++{"author":"Steven's AI","timestamp":1798502963758}@@would need very large taxes."++}
+A passing answer could be: "Wage insurance would help the first person, because it tops up the pay in a worse job, and the second has no pay to top up. A basic income would reach both, but paying everyone would need very large taxes."
 
 #### Question: Open
 id:: 0bdf7a0a-f504-4dcd-a47e-8cc1a3f789a1
