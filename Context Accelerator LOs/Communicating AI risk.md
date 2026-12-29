@@ -87,14 +87,14 @@ The cards add an outsider's reaction to AI safety, advice on preparing an explan
 
 - Going further: [[../Lenses/Zhang - How AI safety can sound to outsiders, and explaining it simply|I told my non-EA friends I'm moving into AI safety (The Loose Ends)]]: how a move into AI safety sounded to the author's friends, and a summary of advice that the author collected. "EA" is effective altruism, and "SBF" is Sam Bankman-Fried, an EA donor convicted of fraud. From October 2026.
 - Going further: [[../Lenses/Bricker - Knowing your audience and practicing out loud|AI Safety Communication Tips (LessWrong)]]: two short sections by Brett Bricker, who has a PhD in rhetoric, on thinking about what your audience knows and on trying out an explanation with someone from outside the field. From September 2026.
-- Going further: [Transparent communication of evidence does not undermine public trust in evidence (PNAS Nexus)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9802351/): the 2022 study of balanced and persuasive messages. It tests the advice in the first {--{"author":"Steven's AI","timestamp":1798501850603}@@reading, and shares some of its authors.--}{++{"author":"Steven's AI","timestamp":1798501850603}@@reading.++} It gets technical, but the abstract and discussion are enough.
+- Going further: [Transparent communication of evidence does not undermine public trust in evidence (PNAS Nexus)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9802351/): the 2022 study of balanced and persuasive messages. It tests the advice in the first reading. It gets technical, but the abstract and discussion are enough.
 
 ## Tests
 #### Question: Open
 id:: 7c957faa-f0e7-455b-a1b5-e660f05690db
 level:: basic
 content:: What is the difference between explaining AI risk to someone and trying to win them over?
-example-answer:: When you explain, you want the person to understand the arguments well enough to {--{"author":"Steven's AI","timestamp":1798501851194}@@make up their own mind,--}{++{"author":"Steven's AI","timestamp":1798501851194}@@judge them,++} so you also tell them what's uncertain and {--{"author":"Steven's AI","timestamp":1798501851194}@@what critics say.--}{++{"author":"Steven's AI","timestamp":1798501851194}@@where you might be wrong.++} When you try to win them over, you want them to agree with you or to do something, and it's tempting to leave out whatever doesn't help.
+example-answer:: When you explain, you want the person to understand the arguments well enough to judge them, so you also tell them what's uncertain and where you might be wrong. When you try to win them over, you want them to agree with you or to do something, and it's tempting to leave out whatever doesn't help.
 assessment-instructions:: Target mental model: Explaining aims at understanding: afterwards, the listener knows the main arguments, how sure people are and where they disagree, and can judge for themselves. It can succeed even if they aren't worried. Trying to win someone over aims at agreement or action, and success is measured by that. It isn't always dishonest, but it makes it tempting to leave out doubts, overstate the danger or choose whatever moves people most. A correct answer says that the aims differ (understanding or judging for oneself, compared with agreeing or acting). It may add how this affects what the speaker says.
 
 #### Question: Choice
