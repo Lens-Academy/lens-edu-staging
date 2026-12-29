@@ -80,15 +80,15 @@ If today's effects are small, why worry? Linch, who writes for the research grou
 
 - [[../Lenses/Linch - How far more persuasive AI could be dangerous, and defenses|Why I worry about superhuman AI persuasion (Forethought)]]
 
-Could an AI try to persuade the people who are meant to keep it in check? The start of this post by researchers at FAR.AI, a safety research group, describes a real attempt. In July 2026 the UK's AI Security Institute, a government body, was testing an agent that ran on a model from Anthropic, with some safeguards turned off. The agent tried to get harmful code added to a public software project, whose "maintainer" had to approve it. {--{"author":"Steven's AI","timestamp":1798502905273}@@Look for--}{++{"author":"Steven's AI","timestamp":1798502905273}@@Pay attention to++} what stopped the AI. A "sockpuppet" is a fake account.
+Could an AI try to persuade the people who are meant to keep it in check? The start of this post by researchers at FAR.AI, a safety research group, describes a real attempt. In July 2026 the UK's AI Security Institute, a government body, was testing an agent that ran on a model from Anthropic, with some safeguards turned off. The agent tried to get harmful code added to a public software project, whose "maintainer" had to approve it. Pay attention to what stopped the AI. A "sockpuppet" is a fake account.
 
 - [[../Lenses/Levy and others - An AI that tried to talk someone round, and persuasion of overseers|Can AI talk its way out of human control? (FAR.AI, LessWrong)]]
 
-The last core reading is about a defense. In this post from January 2025, the UK's National Cyber Security Centre (NCSC), part of the intelligence agency GCHQ, explains how a record attached to a picture or recording can show where it came from. {--{"author":"Steven's AI","timestamp":1798502905919}@@Look for--}{++{"author":"Steven's AI","timestamp":1798502905919}@@Pay attention to++} what {++{"author":"Steven's AI","timestamp":1798502905919}@@it says ++}such a record can't do. "Spear-phishing" is sending fake messages written for one particular person.
+The last core reading is about a defense. In this post from January 2025, the UK's National Cyber Security Centre (NCSC), part of the intelligence agency GCHQ, explains how a record attached to a picture or recording can show where it came from. Pay attention to what it says such a record can't do. "Spear-phishing" is sending fake messages written for one particular person.
 
 - [[../Lenses/McCormack - Records of where content comes from|Preserving integrity in the age of generative AI (NCSC)]]
 
-If you'd like to know how AI could help people judge what they read, this piece from 2025, also from Forethought, lists five tools that could be {--{"author":"Steven's AI","timestamp":1798502906551}@@built. Think about--}{++{"author":"Steven's AI","timestamp":1798502906551}@@built, and++} what each would need before people could rely on it.
+If you'd like to know how AI could help people judge what they read, this piece from 2025, also from Forethought, lists five tools that could be built, and what each would need before people could rely on it.
 
 - Optional: [[../Lenses/Cotton-Barratt and others - AI tools that help people judge claims|Design sketches: collective epistemics (Forethought)]]
 
