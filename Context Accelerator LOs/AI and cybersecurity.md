@@ -4,7 +4,7 @@ priority: high
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know how AI is changing cybersecurity. It helps attackers find weak points in computer systems and use them, with less skill, time and money than before. It also helps defenders find and fix the same weak points. Understand why people disagree about which side will gain more, and why the answer may differ from one kind of system to another. Know what tests and reports had shown {--{"author":"Steven's AI","timestamp":1798502817312}@@by--}{++{"author":"Steven's AI","timestamp":1798502817312}@@about the AI models of++} December 2026.
+Know how AI is changing cybersecurity. It helps attackers find weak points in computer systems and use them, with less skill, time and money than before. It also helps defenders find and fix the same weak points. Understand why people disagree about which side will gain more, and why the answer may differ from one kind of system to another. Know what tests and reports had shown about the AI models of December 2026.
 
 Banks, hospitals and power grids run on software, and nearly all software has flaws. News about AI and hacking is often alarming, and some people dismiss it as hype. Knowing the basics makes it easier to judge what a new test result or attack means, and which kinds of work could lower the risk.
 
@@ -12,7 +12,7 @@ Banks, hospitals and power grids run on software, and nearly all software has fl
 - Given one of the **ways AI helps attackers** or the **ways AI helps defenders**, say in a sentence or two what it changes.
 - When asked, give one reason to expect attackers to gain more from AI, and one reason to expect defenders to.
 - Given a kind of computer system, say whether AI is likely to make it safer or less safe, and why.
-- Given one of the {--{"author":"Steven's AI","timestamp":1798502826529}@@findings in **the evidence by--}{++{"author":"Steven's AI","timestamp":1798502826529}@@**findings about AI models up to++} December 2026**, or a similar test result, say what it suggests and what it leaves open.
+- Given one of the **findings about AI models up to December 2026**, or a similar test result, say what it suggests and what it leaves open.
 - Given a description of an attack, say whether people directed it or an AI system started it on its own.
 - Given one of the **kinds of work**, say in a sentence or two how it could reduce the risk.
 
@@ -27,7 +27,7 @@ Banks, hospitals and power grids run on software, and nearly all software has fl
 - writing new software with fewer flaws
 - sorting through large amounts of data for signs of an attack
 
-{--{"author":"Steven's AI","timestamp":1798502835446}@@**The evidence by--}{++{"author":"Steven's AI","timestamp":1798502835446}@@**Findings about AI models up to++} December 2026:**
+**Findings about AI models up to December 2026:**
 - Mozilla, using Anthropic's model: AI found hundreds of flaws in its well-tested web browser (April 2026)
 - Google's security researchers: attackers mostly use AI to speed up familiar kinds of attack (November 2026)
 - UK AI Security Institute: AI broke into a well-secured practice network that nobody was watching (December 2026)
