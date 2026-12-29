@@ -12,7 +12,7 @@ Banks, hospitals and power grids run on software, and nearly all software has fl
 - Given one of the **ways AI helps attackers** or the **ways AI helps defenders**, say in a sentence or two what it changes.
 - When asked, give one reason to expect attackers to gain more from AI, and one reason to expect defenders to.
 - Given a kind of computer system, say whether AI is likely to make it safer or less safe, and why.
-- Given one of the findings in **the evidence by December 2026**, or a similar test result, say what it suggests and what it leaves open.
+- Given one of the {--{"author":"Steven's AI","timestamp":1798502826529}@@findings in **the evidence by--}{++{"author":"Steven's AI","timestamp":1798502826529}@@**findings about AI models up to++} December 2026**, or a similar test result, say what it suggests and what it leaves open.
 - Given a description of an attack, say whether people directed it or an AI system started it on its own.
 - Given one of the **kinds of work**, say in a sentence or two how it could reduce the risk.
 
