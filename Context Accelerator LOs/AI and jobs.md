@@ -84,7 +84,7 @@ What if AI could one day do nearly every task? The economist Pascual Restrepo ha
 
 - [[../Lenses/Strathmann - Restrepo on AI that can do nearly every task|Pascual Restrepo on AI, automation, and the future of work (Yale University)]]
 
-What could governments do? Deric Cheng and Jacob Schaal work with the Windfall Trust, a nonprofit that wants AI's benefits widely shared. Some of their ideas are meant to help people find or keep work, and others would give people an income without it. {--{"author":"Steven's AI","timestamp":1798503997706}@@The --}{++{"author":"Steven's AI","timestamp":1798503997706}@@For every idea in the ++}list of policy ideas {--{"author":"Steven's AI","timestamp":1798503997706}@@above--}{++{"author":"Steven's AI","timestamp":1798503997706}@@above, the list++} gives {--{"author":"Steven's AI","timestamp":1798503997706}@@a--}{++{"author":"Steven's AI","timestamp":1798503997706}@@one++} common{--{"author":"Steven's AI","timestamp":1798503997706}@@ doubt about each kind.--}{++{"author":"Steven's AI","timestamp":1798503997706}@@ doubt.++} A "token tax" is a tax on the AI output used or sold.
+What could governments do? Deric Cheng and Jacob Schaal work with the Windfall Trust, a nonprofit that wants AI's benefits widely shared. Some of their ideas are meant to help people find or keep work, and others would give people an income without it. For every idea in the list of policy ideas above, the list gives one common doubt. A "token tax" is a tax on the AI output used or sold.
 
 - [[../Lenses/Cheng and Schaal - Policy ideas for AI and jobs|A Roadmap for the Upcoming Labor Transition (AI Frontiers)]]
 
