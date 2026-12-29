@@ -17,7 +17,7 @@ AI's effect on work also matters for AI safety. Jobs are one of the issues that 
 - When asked, name two ways in which AI's effect on jobs could matter for risks from advanced AI.
 - Given one of the **kinds of work**, say in a sentence or two how it could help.
 
-**The evidence by December 2026:**
+{--{"author":"Steven's AI","timestamp":1798502941798}@@**The evidence by--}{++{"author":"Steven's AI","timestamp":1798502941798}@@**Findings up to++} December 2026:**
 - total employment: no clear fall caused by AI in countries studied (2026)
 - US and French studies: fewer young people hired where AI can do much of the work (2026)
 - Norwegian study: no clear effect on young workers' jobs (2026)
