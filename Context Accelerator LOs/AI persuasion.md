@@ -78,7 +78,11 @@ An experiment from November 2026, by researchers at Columbia and Yale, tested th
 
 If today's effects are small, why worry? Linch, who writes for the research group Forethought, thinks that AI could soon become more persuasive than any human, and that this is among the most serious risks from AI. Pay attention to the ways in which he thinks it could lead to harm, and to whom each of his defenses protects. "ASI" is artificial superintelligence.
 
-- [[../Lenses/Linch - How far more persuasive AI could be dangerous, and defenses|Why I worry about superhuman AI persuasion (Forethought)]]
+- [[../Lenses/Linch - How far more persuasive AI could be dangerous, and defenses|Why I worry about superhuman AI persuasion (Forethought)]]{++{"author":"Steven's AI","timestamp":1798505068746}@@
+
+The danger needn't come from a single brilliant argument. Beth Barnes, who later founded the AI testing organization METR, wrote this summary in December 2021, before ChatGPT came out. Pay attention to why she thinks that the time people spend with AI companions and assistants could matter even without superhuman persuasion, and to what she thinks could happen to what whole societies believe. At the end she says how large she thinks this risk is compared with misaligned AI. "Clades" here means groups that are cut off from each other, and "x-risk" is existential risk.
+
+- [[../Lenses/Barnes - How persuasive AI could change what societies believe|Risks from AI persuasion (AI Alignment Forum)]]++}
 
 Could an AI try to persuade the people who are meant to keep it in check? The start of this post by researchers at FAR.AI, a safety research group, describes a real attempt. In July 2026 the UK's AI Security Institute, a government body, was testing an agent that ran on a model from Anthropic, with some safeguards turned off. The agent tried to get harmful code added to a public software project, whose "maintainer" had to approve it. Pay attention to what stopped the AI. A "sockpuppet" is a fake account.
 
