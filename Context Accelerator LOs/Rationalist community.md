@@ -53,7 +53,7 @@ How well do you know what the rationalist community is and how it's connected to
 - [[Schools of thought]]
 
 ## Lenses
-This short guide describes both the rationalist community and effective altruism. Sam Bowman, an AI researcher, wrote it in 2022 for people new to AI safety. It dates from before the collapse of the cryptocurrency exchange FTX, and lists FTX's founder, Sam Bankman-Fried, among effective altruism's influential people. Pay attention to {--{"author":"Steven's AI","timestamp":1798495334742}@@what--}{++{"author":"Steven's AI","timestamp":1798495334742}@@the stated aims of++} the two{--{"author":"Steven's AI","timestamp":1798495334742}@@ groups are for,--}{++{"author":"Steven's AI","timestamp":1798495334742}@@ groups,++} and to how they are connected to AI safety.
+This short guide describes both the rationalist community and effective altruism. Sam Bowman, an AI researcher, wrote it in 2022 for people new to AI safety. It dates from before the collapse of the cryptocurrency exchange FTX, and lists FTX's founder, Sam Bankman-Fried, among effective altruism's influential people. Pay attention to the stated aims of the two groups, and to how they are connected to AI safety.
 
 - [[../Lenses/Bowman - The rationalist community and effective altruism|AI safety and neighboring communities: the rationalists and effective altruism (LessWrong)]]
 
@@ -65,7 +65,7 @@ The next page, from this module's first level, explains some of the habits. A fe
 
 - [[../Lenses/C-Acc L1 M5 - Less obvious norms and practices of the AI safety community|Less obvious norms and practices of the AI safety community]]
 
-Last, an example of rationalists and other people working on AI safety in the same place. Jenn, who counts herself as a rationalist, wrote this blog post in August 2026 about the regulars at a shared office. Pay attention to {--{"author":"Steven's AI","timestamp":1798495343217}@@what--}{++{"author":"Steven's AI","timestamp":1798495343217}@@how++} the rationalists and the {--{"author":"Steven's AI","timestamp":1798495343217}@@others bring, and to where--}{++{"author":"Steven's AI","timestamp":1798495343217}@@other regulars differ in++} their {--{"author":"Steven's AI","timestamp":1798495343217}@@expectations differ.--}{++{"author":"Steven's AI","timestamp":1798495343217}@@habits and expectations.++}
+Last, an example of rationalists and other people working on AI safety in the same place. Jenn, who counts herself as a rationalist, wrote this blog post in August 2026 about the regulars at a shared office. Pay attention to how the rationalists and the other regulars differ in their habits and expectations.
 
 - [[../Lenses/Jenn - Rationalists and professionals in AI safety|AI safety acculturation is neglected (Jenn)]]
 
