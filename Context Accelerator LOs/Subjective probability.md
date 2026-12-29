@@ -36,8 +36,7 @@ When someone gives a number like "a 10% chance of AI catastrophe", how well do y
 ## Requires
 
 ## Helpful first
-{--{"author":"Steven's AI","timestamp":1798036836473}@@- [[../_deprecated/Context Accelerator LOs/Bayesian updating]]
---}
+
 ## Lenses
 People put numbers on events that have never happened, such as AI destroying humanity. Such a number is a degree of belief: how strongly someone expects the event, given what they know. Start with the next lens: a short primer from AISafety.info on reading an AI-risk number this way, not as a past frequency or the output of a formal model.
 
