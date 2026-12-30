@@ -89,6 +89,7 @@ Take the achievement described in your case as a given. You don't need to discus
 
 You will work in teams of 3–5 people. Each team will analyse one case.
 
+
 **Team roles:**
 - **Research & Innovation Advisor.** Your focus is on what has changed for the better. Identify which risks have been reduced and explore the new opportunities this creates.
 - **Safety Advisor.** Your focus is on the risks that remain. Identify what we should still be concerned about, even after the intervention has succeeded.
