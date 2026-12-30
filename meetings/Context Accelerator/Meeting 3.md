@@ -218,6 +218,7 @@ How could you use what you learned today when thinking about other proposed AI S
 
 
 ### [1:57-2:00] Feedback form
+*[Individual writing]*
 
 Please complete the session feedback form before leaving: [https://lensacademy.org/courses/context-accelerator/survey/3](https://lensacademy.org/courses/context-accelerator/survey/3)
 
