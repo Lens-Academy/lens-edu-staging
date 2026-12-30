@@ -150,7 +150,9 @@ AI Safety and AI Security, while distinct, are deeply intertwined and interdepen
 
 Achieving comprehensively trustworthy AI necessitates an integrated approach, considering both safety and security holistically throughout the AI system lifecycle (National Institute of Standards and Technology 2023).
 
-Distinctions and Interplay of AI Safety and AI Security. Misuse often lies at the intersection, influenced by both unintentional system flaws (safety) and intentional exploitation (security).
+![[attachments/lin-ai-safety-vs-ai-security-figure-3.png|Two overlapping circles. AI Safety: unintentional harm, alignment, robustness, ethical bias, fail-safes. AI Security: intentional threats, adversarial attacks, data poisoning, model theft, access control. In the overlap, trustworthy AI: harm prevention, system reliability, misuse resistance. One arrow says a vulnerability can become a security risk, the other that a breach can become a safety failure.]]
+
+Figure 3: Distinctions and Interplay of AI Safety and AI Security. Misuse often lies at the intersection, influenced by both unintentional system flaws (safety) and intentional exploitation (security).
 
 ## Key Research Focuses and Protective Mechanisms ^key-research-focuses-and
 
