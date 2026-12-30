@@ -51,9 +51,11 @@ How well could you explain what agent foundations research studies, and why rese
 - [[Inner and outer alignment]]
 
 ## Lenses
-Agent foundations research tries to work out the mathematics of agency. Start with John Wentworth, one of its researchers, who explains why some think alignment needs it. Pay attention to which concepts he wants exact definitions of, and why.
+Agent foundations research tries to work out the mathematics of agency. Start with {--{"author":"Steven's AI","timestamp":1798673091259}@@John Wentworth, one--}{++{"author":"Steven's AI","timestamp":1798673091259}@@Nate Soares++} of {--{"author":"Steven's AI","timestamp":1798673091259}@@its researchers,--}{++{"author":"Steven's AI","timestamp":1798673091259}@@MIRI,++} who explains why {--{"author":"Steven's AI","timestamp":1798673091259}@@some think--}{++{"author":"Steven's AI","timestamp":1798673091259}@@his institute thought++} alignment needs it. {++{"author":"Steven's AI","timestamp":1798673091259}@@Read sections 1 and 2, from "Creating a powerful AI system without understanding why it works is dangerous" to the end of "We could not yet create a beneficial AI system even via brute force", and skip the footnotes. ++}Pay attention to {++{"author":"Steven's AI","timestamp":1798673091259}@@what he thinks testing can miss, and to why even a goal as simple as making diamond is hard to state. He wrote in 2015, before today's language models, ++}which {--{"author":"Steven's AI","timestamp":1798673091259}@@concepts he wants exact definitions of, and why.
 
-- [[../Lenses/johnswentworth-why-agent-foundations-an-overly-abstract-explanation|Why Agent Foundations? An Overly Abstract Explanation (LessWrong)]]
+- [[../Lenses/johnswentworth-why-agent-foundations-an-overly-abstract-explanation|Why Agent Foundations? An Overly Abstract Explanation (LessWrong)]]--}{++{"author":"Steven's AI","timestamp":1798673091259}@@learn much of what people want from examples that people have rated. His point about testing bears on that kind of training too.
+
+- [MIRI's Approach (Nate Soares, MIRI)](https://intelligence.org/2015/07/27/miris-approach/)++}
 
 If the research questions in the list above are new to you, read the opening section of Scott Garrabrant and Abram Demski's "Embedded Agency"; skip the formula in "1.1. Dualistic agents". The essay's four subproblems aren't the four questions above: in the essay, decision theory is part of embedded agency.
 
