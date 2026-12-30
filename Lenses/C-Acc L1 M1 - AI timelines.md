@@ -24,6 +24,10 @@ to:: "followed by [an international agreement](https://ai-2040.com/)."
 
 #### Article
 from:: "#### Paul Christiano Sees Takeover Risk Within a Year"
+to:: "(now called CAISSI)"
+
+#### Article
+from:: "This, as Janus notices, is a strange use of the word"
 to:: "Whoops. Face plant. Also death."
 
 #### Article
