@@ -58,20 +58,11 @@ Today's session is a role-playing exercise. Before the break, you will work in t
 | {fill=#f3f3f3} **Name** | {fill=#f3f3f3} **The goals** |
 |---|---|
 | | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
+
+
+| {fill=#f3f3f3} **Discussion norms** |
+|---|
+| {fill=#f3f3f3} 1. **Understand before disagreeing.** Before challenging someone's view, make sure you can restate it in a way they would recognise. This keeps the discussion focused on actual disagreements.<br>2. **Be willing to change your mind.** Revising your position in response to a good argument is a sign of good reasoning. Feel free to acknowledge when your views change.<br>3. **Respect confidentiality.** Ideas can be shared outside the group, but do not attribute them to specific participants without their permission. This allows everyone to speak openly.<br>4. **Share airtime.** If you have spoken several times, give others a chance to contribute. If you tend to stay quiet, challenge yourself to participate more actively. |
 
 \pagebreak
 ### [0:17-1:00] Case. Part 1: Analysis and preparation
