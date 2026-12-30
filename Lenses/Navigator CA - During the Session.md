@@ -21,6 +21,7 @@ That account makes you the host, and only that account lets Lens record your bre
 **Keep your own Zoom account too.** In the Zoom desktop app, click your profile picture, then **Add Account**, and sign in with the shared login. After that, use **Switch Account** in the same menu to change between the two. Switch before you join: Zoom doesn't let you switch during a meeting.
 
 On Lens, you don't need a second account. The Facilitator Hub works with your own.
+
 \## The session doc
 
 - It's shared and live: participants write their answers in it during the session.
