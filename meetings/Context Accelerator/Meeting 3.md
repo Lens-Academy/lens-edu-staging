@@ -71,6 +71,7 @@ Today's session is a role-playing exercise. Before the break, you will work in t
 |---|
 
 **Case task (3 min)**
+*Individual reading*
 Imagine that one of the major problems in AI Safety has just been solved. What should we do differently now?
 
 You are a team of advisors to the government. Your job is to work out how this development changes the risks and opportunities associated with AI and what the government should do in response.
