@@ -134,6 +134,8 @@ Your facilitator will use this information to form the teams.
 | {fill=#f3f3f3} **Name** | {fill=#f3f3f3} **Preferred role** | {fill=#f3f3f3} **First choice of case** | {fill=#f3f3f3} **Second choice of case** |
 |---|---|---|---|
 | | | | |
+
+
 **Teams:**
 
 | {fill=#efefef} **Team index** | {fill=#efefef} **Members** | {fill=#efefef} **Case index** |
