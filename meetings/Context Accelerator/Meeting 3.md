@@ -100,7 +100,7 @@ Once you are in your team, open your team tab and follow the instructions there.
 3. Agree on your policy recommendations.
 4. Write a short executive summary and prepare your presentation.
 
-You will have at least 25 minutes to work on your case.
+You will have about 25 minutes to work on your case.
 
 After the break, each team will have 3 minutes to present its recommendations, followed by 6 minutes for questions and discussion and 1 minute for voting.
 
