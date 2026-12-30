@@ -377,7 +377,75 @@ Decide how your team will present its findings.
 
 ## Team 2 answer
 
-%% Placeholder: Team 2's worksheet goes here. The Session Doc says it holds the step-by-step instructions, the recommendations with a "Government votes" column, and the executive summary. %%
+| {fill=#efefef} **Your case** |
+|---|
+| *Copy and paste the title and description of your case here.* |
+
+
+### Step 1. Think individually (5 min)
+
+- Find your role in the table below, write your name, and answer the corresponding questions.
+- Start by thinking independently. Everyone should write down their own thoughts before the team starts discussing them.
+
+
+| {fill=#ffe599} **Things to consider** | < | < |
+|----------------------|---------------|-------------|
+| {fill=#fff2cc} Draw on what you learned this week. Think about which of the problems covered in the module are affected by the intervention, which remain relevant, and why. | < | < |
+| {fill=#fff2cc} **AI Asymmetries (3.1)**<br>- Differences in processing speed, computational capacity, and memory.<br>- The ability of AI systems to share information and coordinate.<br>- Asymmetries between attack and defence.<br>- Differences in how quickly AI systems can act and how quickly humans and institutions can respond. | {fill=#fff2cc} **Fundamental Difficulties (3.2)**<br>- Orthogonality thesis.<br>- Instrumental convergence and power-seeking.<br>- Goodhart's curse.<br>- Capabilities generalisation.<br>- The Sharp Left Turn. | {fill=#fff2cc} **Challenges We Face (3.3)**<br>- Goal misgeneralisation.<br>- Alignment faking.<br>- Emergent misalignment. |
+| {fill=#fff2cc} You don't need to address every concept on this list. Focus on those relevant to your case. Feel free to draw on additional materials from Levels 2 and 3.<br>You can also use the guiding questions provided in the [Cases](<#tab:Cases>) tab. | < | < |
+
+
+| {fill=#efefef} **Role and guiding questions** | {fill=#efefef} **Name** | {fill=#efefef} **Notes** |
+|--------------|---------|--------------------------|
+| {fill=#cfe2f3} What risks have been reduced? What new opportunities do you see? | < | < |
+| {fill=#efefef} **Research & Innovation Advisor** 1 | | |
+| {fill=#efefef} Research & Innovation Advisor 2 | | |
+| {fill=#cfe2f3} Which risks remain? What should we still be concerned about? | < | < |
+| {fill=#efefef} **Safety Advisor** 1 | | |
+| {fill=#efefef} Safety Advisor 2 | | |
+| {fill=#cfe2f3} What questions do we need to answer before we can make informed policy recommendations? | < | < |
+| {fill=#efefef} **Policy Analyst** | | |
+
+
+### Step 2. Discuss your findings (10 min)
+
+- Take turns explaining what you have written. **Everyone should speak.**
+- Use the questions written by the Policy Analyst to guide your discussion.
+- Ask each other questions and examine the reasoning behind each other's conclusions. Identify where you agree and where you still disagree.
+- Add new insights to the table above. Update your initial answers if the discussion changes your understanding of the situation.
+- **The Policy Analyst should guide the discussion, make sure everyone's perspective is heard, and help the team work through disagreements.**
+
+
+### Step 3. Develop your policy recommendations (5 min)
+
+Based on your discussion, agree on what you would recommend to the government.
+
+Be specific about what should change compared to the situation before the intervention succeeded. Explain how your recommendations follow from your analysis.
+
+
+| {fill=#efefef} **Policy area** | {fill=#efefef} **Recommendation and reasoning** | {fill=#d9ead3} **Government votes**<br>**(leave empty until voting)** |
+|----------------|---------------------|-----------|
+| {fill=#efefef} **AI Safety funding**<br>Which areas of AI Safety should receive more or less funding? Why? | | |
+| {fill=#efefef} **AI adoption**<br>In which areas should the government encourage, maintain, or slow down AI adoption? Why? | | |
+
+
+### Step 4. Prepare your executive summary (5 min)
+
+Write a short summary of your analysis and recommendations.
+
+Someone who has not followed your team's discussion should be able to understand:
+- What has changed as a result of the intervention.
+- What risks remain and what new opportunities have become available.
+- What you recommend the government should do differently, and why.
+
+Use this summary as the basis for your three-minute presentation.
+
+Decide how your team will present its findings.
+
+
+| {fill=#efefef} **Executive summary** |
+|---|
+| *Write your summary here.* |
 
 # Tab: Team 3
 
