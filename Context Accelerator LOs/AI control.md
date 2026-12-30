@@ -79,6 +79,7 @@ Last, {--{"author":"Steven's AI","timestamp":1798673102006}@@a critic. John Went
 The second criticism is that control could raise the risk even when it works. Jan Kulveit makes this argument briefly, and calls it mostly a guess. It turns on which incidents the world gets to see.
 
 - [[../Lenses/AI ++}Control {--{"author":"Steven's AI","timestamp":1798673102006}@@Research|The Case Against AI--}{++{"author":"Steven's AI","timestamp":1798673102006}@@May Increase Existential Risk|AI++} Control {--{"author":"Steven's AI","timestamp":1798673102006}@@Research (LessWrong)]]--}{++{"author":"Steven's AI","timestamp":1798673102006}@@May Increase Existential Risk (Alignment Forum)]]++}
+
 The cards below add what AI companies say about monitoring their own agents, {++{"author":"Steven's AI","timestamp":1798673102006}@@and ++}a kind of harm that is harder to{--{"author":"Steven's AI","timestamp":1798673102006}@@ catch, and a second criticism.--}{++{"author":"Steven's AI","timestamp":1798673102006}@@ catch.++}
 
 - Going further: [[../Lenses/Ward - Frontier AI company monitoring practices, mid 2026|An overview of frontier AI company monitoring practices in mid 2026 (LessWrong)]]: Francis Rhys Ward's October 2026 reference list of what OpenAI, Anthropic and Google DeepMind have published about monitoring their internal agents. Read the seven numbered claims in bold, and the quotes under them where you want the evidence.
