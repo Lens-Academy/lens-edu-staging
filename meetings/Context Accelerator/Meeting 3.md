@@ -206,6 +206,7 @@ Fill in the table: revisit the goal you set for today's session and reflect on w
 |---|---|---|---|---|
 | | | | | |
 
+
 **Discussion (10 min)**
 *Group discussion*
 Share something you learned during today's session that you think could be useful to others.
@@ -213,6 +214,7 @@ Share something you learned during today's session that you think could be usefu
 It could be an insight from your own case, something you learned from another team's arguments, or a more general lesson about assessing AI Safety interventions.
 
 How could you use what you learned today when thinking about other proposed AI Safety interventions?
+
 
 ### Feedback form (3 min)
 *Individual writing*
