@@ -97,7 +97,9 @@ Elaborating on this, AI Safety seeks to answer the critical question: _“Does t
 
 Such severe risks are theorized to arise, for instance, from future advanced AI systems malfunctioning catastrophically or pursuing misaligned objectives with super-human capabilities, potentially leading to irreversible, widespread harm if not adequately managed from early stages. The profound gravity of these potential high-consequence, low-probability events has arguably contributed significantly to the prominence and broad scope attributed to “AI Safety” in international discourse and influential reports, such as the “International AI Safety Report” (Bengio et al. 2025), which often frame “safety” as an all-encompassing effort to manage the full spectrum of risks from advanced AI. This domain is fundamentally **survival-centric**: its primary objective is to prevent physical, psychological, or systemic harm, from immediate failures to potential existential dangers, to individuals, society, or crucial ecosystems, especially where AI systems possess high autonomy.
 
-Conceptual Essence of AI Safety: Focuses on preventing unintended harm from internal system properties, design flaws, and non-malicious interactions.
+![[attachments/lin-ai-safety-vs-ai-security-figure-1.png|A diagram with the AI system in the middle. Four green boxes show what it aims for: value alignment, reliability and predictability, robustness against non-adversarial problems, and ethical behavior. Four red boxes show the problems: inherent biases and ethical lapses, system malfunctions, out-of-distribution errors, and goal misalignment that can lead to misuse.]]
+
+Figure 1: Conceptual Essence of AI Safety: Focuses on preventing unintended harm from internal system properties, design flaws, and non-malicious interactions.
 
 ### AI Security ^ai-security
 
