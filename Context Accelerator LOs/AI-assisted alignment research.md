@@ -76,9 +76,9 @@ This abstract of a 2026 paper by researchers at the UK AI Security Institute put
 
 - [[../Lenses/bowkis-automated-alignment-is-harder-than-you-think|Automated alignment is harder than you think (UK AI Security Institute)]]
 
-If you'd like the checking problem made concrete, John Wentworth does that with a short comedy sketch.
+{++{"author":"Steven's AI","timestamp":1798673116770}@@To make the checking problem concrete, imagine hiring an expert in a field you know nothing about. You may not be able to tell good work from bad, or even know what to ask for. Eliezer Yudkowsky and Nate Soares argue that people would be in much the same position with alignment research done by AI. ++}If you'd like {++{"author":"Steven's AI","timestamp":1798673116770}@@their version of ++}the {--{"author":"Steven's AI","timestamp":1798673116770}@@checking problem made concrete, John Wentworth does that with a short comedy sketch.--}{++{"author":"Steven's AI","timestamp":1798673116770}@@sceptical case, read only the section "More on Making AIs Solve the Problem".++}
 
-- Optional: [[../Lenses/johnswentworth-why-not-just-outsource-alignment-research-to-an-ai|Why not just outsource alignment research to an AI? (John Wentworth)]]
+- Optional: {--{"author":"Steven's AI","timestamp":1798673116770}@@[[../Lenses/johnswentworth-why-not-just-outsource-alignment-research-to-an-ai|Why not just outsource alignment research to an AI? (John Wentworth)]]--}{++{"author":"Steven's AI","timestamp":1798673116770}@@[More on Some of the Plans We Critiqued in the Book (If Anyone Builds It, Everyone Dies)](https://ifanyonebuildsit.com/11/more-on-some-of-the-plans-we-critiqued-in-the-book)++}
 
 The cards below show the plan being tried, and Leike's answer to one more objection.
 
