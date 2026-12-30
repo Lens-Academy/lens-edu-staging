@@ -32,4 +32,4 @@ You don't need to open /facilitate each week: the links come to you in Slack and
 - On [/facilitate](https://lensacademy.org/facilitate), find the session on the Cover card and click **Request cover**.
 - Lens asks other facilitators, and the first to say yes takes it. Your card then says "Cover arranged for this session".
 - The button works until 2 hours before the session. After that, post in #facil-team.
-- If nobody has said yes in time, you run the session yourself.
+- If nobody has said yes in time, run the session yourself if you can. If you can't (for example, you're ill or in an emergency), post in #facil-team as early as possible, at least 2 hours before the session, and the team will find a cover or cancel the session.
