@@ -164,6 +164,7 @@ Explain to the government how the successful intervention changes the situation,
 
 Be prepared to explain the reasoning behind your recommendations and answer questions.
 
+
 **When another team is presenting**
 You are a member of the government receiving advice.
 
