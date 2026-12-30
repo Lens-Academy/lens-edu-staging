@@ -47,7 +47,7 @@ Today's session is a role-playing exercise. Before the break, you will work in t
 
 | {fill=#f3f3f3} The goal of this session is <span style="background-color: #c9daf8">to develop a better understanding of what individual AI Safety interventions can achieve and what other work may still be needed</span>. |
 |---|
-| {fill=#f3f3f3} **Intended results**<br>By the end of this session, participants should be able to:<br>- Explain how a successful intervention changes the overall situation, and which risks remain.<br>- Identify what becomes possible once a particular problem has been solved.<br>- Turn this analysis into well-reasoned recommendations, and judge whether other people's recommendations follow from their arguments. |
+
 
 **What to do:**
 - Read the shared session goal above. Based on it, write down your personal goal for today's session.
