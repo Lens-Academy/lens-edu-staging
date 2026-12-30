@@ -1,0 +1,267 @@
+---
+title: Context Accelerator Week 3 Meeting Doc
+---
+
+# Tab: Session Doc
+
+## Context Accelerator Week 3 Meeting - [Group]
+
+### Facilitator:
+
+### Meeting link:
+
+## Week 3: Understanding the problem
+
+\pagebreak
+### [0:00-0:10] Learnings
+
+| {fill=#f3f3f3} **What are your biggest takeaways coming into this discussion?** |
+|---|
+
+**What to do:**
+Think back to this week's materials. Choose one AI Safety problem that you found particularly interesting or important, and write a few brief notes in the table below.
+
+⌛10:00
+
+| {fill=#f3f3f3} **Name** | {fill=#f3f3f3} **What is the problem?**<br>Describe it in one or two sentences, in your own words. | {fill=#f3f3f3} **Why is it a problem?**<br>What could go wrong because of it, and for whom? | {fill=#f3f3f3} **What reasons do we have to believe it is a real concern?**<br>Briefly list the arguments and evidence you remember. Keep it short and don't overthink the phrasing. | {fill=#f3f3f3} **Your open questions**<br>What confused you or remains unclear? |
+|---|---|---|---|---|
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+
+### [0:10-0:14] Session introduction
+
+This week, we looked at AI Safety problems from different perspectives: AI asymmetries, theoretical arguments about potential risks, and problems we have already observed in AI systems.
+
+Today, we will use this knowledge to examine AI Safety interventions. If a particular intervention succeeds, how much does it change the overall situation? Which problems would we still need to solve?
+
+Today's session is a role-playing exercise. Before the break, you will work in teams of government advisors and develop policy recommendations. After the break, you will present your recommendations and, acting as government members, vote on those of other teams. We will then step out of our roles and discuss what we learned.
+
+### [0:14-0:17] Goals
+
+| {fill=#f3f3f3} The goal of this session is <span style="background-color: #c9daf8">to develop a better understanding of what individual AI Safety interventions can achieve and what other work may still be needed</span>. |
+|---|
+
+**What to do:**
+- Read the shared session goal above. Based on it, write down your personal goal for today's session.
+- Your goal can be the same as the shared goal, make it more specific, or extend it to include something else you would like to learn or practise.
+- At the end of the session, you will return to your goal and reflect on your progress towards it.
+
+⌛3:00
+
+| {fill=#f3f3f3} **Name** | {fill=#f3f3f3} **The goals** |
+|---|---|
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+
+\pagebreak
+### [0:17-1:00] Case. Part 1: Analysis and preparation
+
+| {fill=#fff2cc} **Important:** the case texts are in the [Cases](<#tab:Cases>) tab, and each team's answer table is in its own tab: [Team 1](<#tab:Team 1>), [Team 2](<#tab:Team 2>), [Team 3](<#tab:Team 3>). |
+|---|
+
+**Case task (3 min)**
+Imagine that one of the major problems in AI Safety has just been solved. What should we do differently now?
+
+You are a team of advisors to the government. Your job is to work out how this development changes the risks and opportunities associated with AI and what the government should do in response.
+
+Use what you have learned this week to answer the following questions:
+- Which risks are still a concern, and why?
+- What can we now do with AI that would previously have been too risky?
+- How should the government redistribute its AI Safety funding?
+- Where should the government encourage or slow down AI adoption?
+
+Take the achievement described in your case as a given. You don't need to discuss whether it is realistic or how it could be achieved. Focus on what changes and what doesn't.
+
+You will work in teams of 3–5 people. Each team will analyse one case.
+
+**Team roles:**
+- **Research & Innovation Advisor.** Your focus is on what has changed for the better. Identify which risks have been reduced and explore the new opportunities this creates.
+- **Safety Advisor.** Your focus is on the risks that remain. Identify what we should still be concerned about, even after the intervention has succeeded.
+- **Policy Analyst.** Your focus is on bringing the different perspectives together. Identify questions the team needs to answer, guide the discussion, and help the team develop policy recommendations based on its analysis.
+
+Every team should have someone in each role. More than one person can take the same role.
+
+**How you will work:**
+Once you are in your team, open your team tab and follow the instructions there.
+1. Think about the case individually and write down your initial thoughts.
+2. Discuss what everyone has written and update your notes.
+3. Agree on your policy recommendations.
+4. Write a short executive summary and prepare your presentation.
+
+You will have at least 25 minutes to work on your case.
+
+After the break, each team will have 3 minutes to present its recommendations, followed by 6 minutes for questions and discussion and 1 minute for voting.
+
+**Clarifying questions (5 min)**
+Ask your facilitator any questions you have about the task, the roles, or how the exercise will work.
+
+**Read the cases (5 min)**
+Open the [Cases](<#tab:Cases>) tab and read the four scenarios.
+
+Think about which case you would find most interesting to work on and which role you would like to take.
+
+**Choose your role and case (5 min)**
+Write down your preferred role first, followed by your preferred cases.
+
+Your facilitator will use this information to form the teams.
+
+⌛5:00
+
+| {fill=#f3f3f3} **Name** | {fill=#f3f3f3} **Preferred role** | {fill=#f3f3f3} **First choice of case** | {fill=#f3f3f3} **Second choice of case** |
+|---|---|---|---|
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+
+**Work on your case (25 min)**
+Join your team's breakout room and open the corresponding team tab.
+
+Follow the instructions in your team worksheet. Manage your time as a team and make sure you leave enough time to agree on your recommendations and prepare your executive summary.
+
+### [1:00-1:10] BREAK
+
+The session is long and intense. Do take a break.
+
+\pagebreak
+### [1:10-1:40] Case. Part 2: Government advisory meeting
+
+Each team has a 10-minute slot.
+
+| {fill=#efefef} **Team index** | {fill=#efefef} **Presentation (3 min)** | {fill=#efefef} **Questions and discussion (6 min)** | {fill=#efefef} **Voting (1 min)** |
+|---|---|---|---|
+| T1 | 1:10-1:13 | 1:13-1:19 | 1:19-1:20 |
+| T2 | 1:20-1:23 | 1:23-1:29 | 1:29-1:30 |
+| T3 | 1:30-1:33 | 1:33-1:39 | 1:39-1:40 |
+
+**When your team is presenting**
+Explain to the government how the successful intervention changes the situation, what risks remain, and what you recommend the government should do differently.
+
+Be prepared to explain the reasoning behind your recommendations and answer questions.
+
+**When another team is presenting**
+You are a member of the government receiving advice.
+
+Listen to the team's analysis and consider whether its recommendations follow from the arguments presented.
+
+During the discussion, you can ask questions, challenge assumptions, or point out something the team may have overlooked.
+
+**Voting**
+Open the presenting team's tab. Add one symbol to the **Government votes** column for each recommendation:
+- **+**: Accept
+- **−**: Reject
+- **0**: Abstain
+
+Do not write your name. Do not remove anyone else's vote. Do not vote on your own team's recommendations.
+
+A recommendation is accepted if it receives more positive than negative votes.
+
+\pagebreak
+### [1:40-2:00] Reflection + Closing
+
+| {fill=#f3f3f3} *"We do not learn from experience. We learn from reflecting on experience."*<br><span style="color: #1155cc">*not-John Dewey*</span> |
+|---|
+
+**Session recap (3 min)**
+We are now stepping out of our roles. The rest of the session is about your own experience and what you learned.
+
+Your facilitator will highlight some examples of what the group achieved during today's exercise.
+
+**Written reflection (4 min)**
+Fill in the table: revisit the goal you set for today's session and reflect on what happened during the session that helped you make progress towards it.
+
+⌛4:00
+
+| {fill=#f3f3f3} **Name** | {fill=#f3f3f3} **How much progress have you made towards your learning goal for today's session?** | {fill=#f3f3f3} **How have your views changed as a result of the session?** | {fill=#f3f3f3} **What was most valuable to you from today's session? What's one important thing you learnt?** | {fill=#f3f3f3} **What surprised you?** |
+|---|---|---|---|---|
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+
+**Discussion (10 min)**
+Share something you learned during today's session that you think could be useful to others.
+
+It could be an insight from your own case, something you learned from another team's arguments, or a more general lesson about assessing AI Safety interventions.
+
+How could you use what you learned today when thinking about other proposed AI Safety interventions?
+
+### Feedback form (3 min)
+
+Please complete the session feedback form before leaving: [https://lensacademy.org/courses/context-accelerator/survey/3](https://lensacademy.org/courses/context-accelerator/survey/3)
+
+Think about what worked well for you during today's session and what could be improved.
+
+Completing the feedback form is required.
+
+# Tab: Cases
+
+## Cases
+
+%% Placeholder: the four case texts go here. The tab exists so that the links in the Session Doc work. %%
+
+# Tab: Team 1
+
+## Team 1 answer
+
+%% Placeholder: Team 1's worksheet goes here. The Session Doc says it holds the step-by-step instructions, the recommendations with a "Government votes" column, and the executive summary. %%
+
+# Tab: Team 2
+
+## Team 2 answer
+
+%% Placeholder: Team 2's worksheet goes here. The Session Doc says it holds the step-by-step instructions, the recommendations with a "Government votes" column, and the executive summary. %%
+
+# Tab: Team 3
+
+## Team 3 answer
+
+%% Placeholder: Team 3's worksheet goes here. The Session Doc says it holds the step-by-step instructions, the recommendations with a "Government votes" column, and the executive summary. %%
