@@ -14,13 +14,7 @@ source:: [[../articles/dai-legible-vs-illegible-ai-safety-problems]]
 content::
 \## From the comments
 
-John Wentworth agreed with the post but named a different worry:
-
-#### Article
-source:: [[../articles/johnswentworth-comment-on-legible-vs-illegible-ai-safety-problems]]
-
-#### Text
-content:: Lucius Bushnaq doubted the post's premise that a legible problem stops deployment:
+Lucius Bushnaq doubted the post's premise that a legible problem stops deployment:
 
 #### Article
 source:: [[../articles/bushnaq-comment-on-legible-vs-illegible-ai-safety-problems]]
