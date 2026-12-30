@@ -72,8 +72,9 @@ Today's session is a role-playing exercise. Before the break, you will work in t
 | {fill=#fff2cc} **Important:** the case texts are in the [Cases](<#tab:Cases>) tab, and each team's answer table is in its own tab: [Team 1](<#tab:Team 1>), [Team 2](<#tab:Team 2>), [Team 3](<#tab:Team 3>). |
 |---|
 
+
 **Case task (3 min)**
-*Individual reading*
+*[Individual reading]*
 Imagine that one of the major problems in AI Safety has just been solved. What should we do differently now?
 
 You are a team of advisors to the government. Your job is to work out how this development changes the risks and opportunities associated with AI and what the government should do in response.
