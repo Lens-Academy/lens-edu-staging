@@ -125,8 +125,6 @@ Write down your preferred role first, followed by your preferred cases.
 Your facilitator will use this information to form the teams.
 
 
-⌛5:00
-
 | {fill=#f3f3f3} **Name** | {fill=#f3f3f3} **Preferred role** | {fill=#f3f3f3} **First choice of case** | {fill=#f3f3f3} **Second choice of case** |
 |---|---|---|---|
 | | | | |
