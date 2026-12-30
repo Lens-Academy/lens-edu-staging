@@ -105,6 +105,7 @@ You will have about 25 minutes to work on your case.
 After the break, each team will have 3 minutes to present its recommendations, followed by 6 minutes for questions and discussion and 1 minute for voting.
 
 **Clarifying questions (5 min)**
+*Group discussion*
 Ask your facilitator any questions you have about the task, the roles, or how the exercise will work.
 
 **Read the cases (5 min)**
