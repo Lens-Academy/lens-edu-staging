@@ -158,6 +158,7 @@ Each team has a 10-minute slot.
 | T2 | 1:20-1:23 | 1:23-1:29 | 1:29-1:30 |
 | T3 | 1:30-1:33 | 1:33-1:39 | 1:39-1:40 |
 
+
 **When your team is presenting**
 Explain to the government how the successful intervention changes the situation, what risks remain, and what you recommend the government should do differently.
 
