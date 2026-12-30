@@ -55,8 +55,6 @@ To understand what the first researcher is working on, the second might need to 
 
 This makes a research agenda in AI Safety a particular way of thinking about how and why the research should be done. And if sufficiently many researchers adopt that way of thinking, they might begin to develop a shared research paradigm. E.g. a shared understanding of what the problem is.
 
-#### Text
-content::
 We think a useful research agenda has two parts: a set of open questions, and a methodology for making them precise and answering them. It also gives enough background for someone outside the project to study it and understand why the questions matter.
 
 This takes work on both sides. The authors have to write the background down, and a reader may need weeks of study before they can contribute. So an agenda usually needs a few people who commit to working on it seriously.
