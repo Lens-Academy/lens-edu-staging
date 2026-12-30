@@ -97,6 +97,7 @@ You will work in teams of 3–5 people. Each team will analyse one case.
 
 Every team should have someone in each role. More than one person can take the same role.
 
+
 **How you will work:**
 Once you are in your team, open your team tab and follow the instructions there.
 1. Think about the case individually and write down your initial thoughts.
