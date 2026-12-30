@@ -226,6 +226,11 @@ Think about what worked well for you during today's session and what could be im
 
 Completing the feedback form is required.
 
+
+### Memes of the week
+
+%% Empty for now: add the winning memes here. %%
+
 # Tab: Cases
 
 ## Cases
