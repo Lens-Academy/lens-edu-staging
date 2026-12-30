@@ -1,6 +1,6 @@
 ---
 id: 15fff52f-df54-4232-a666-27a301ee9f1c
-summary_for_tutor: "Coaching as distinct from facilitating: the seven Coaching Habit questions, GROW, 'stay curious longer', and three project-scoping questions, with the Pixel / NYU / Young / Wentworth readings. Text only. No chat."
+summary_for_tutor: "Coaching as distinct from facilitating: the seven Coaching Habit questions, GROW, 'stay curious longer', and three project-scoping questions, with the Pixel / NYU / Young readings. Text only. No chat."
 title: "6.4 Coaching: when participants come to you 1-on-1"
 tldr: "Coaching is about the person, not the problem. The biggest skill: stay curious longer. 4 questions + 1 advice beats 1 question + 4 advice."
 authors:
