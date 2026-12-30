@@ -172,6 +172,7 @@ Listen to the team's analysis and consider whether its recommendations follow fr
 
 During the discussion, you can ask questions, challenge assumptions, or point out something the team may have overlooked.
 
+
 **Voting**
 Open the presenting team's tab. Add one symbol to the **Government votes** column for each recommendation:
 - **+**: Accept
