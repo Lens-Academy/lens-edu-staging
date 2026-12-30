@@ -54,6 +54,7 @@ Today's session is a role-playing exercise. Before the break, you will work in t
 - Your goal can be the same as the shared goal, make it more specific, or extend it to include something else you would like to learn or practise.
 - At the end of the session, you will return to your goal and reflect on your progress towards it.
 
+
 ⌛3:00
 
 | {fill=#f3f3f3} **Name** | {fill=#f3f3f3} **The goals** |
