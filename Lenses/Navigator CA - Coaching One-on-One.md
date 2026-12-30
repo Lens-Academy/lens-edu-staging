@@ -52,5 +52,3 @@ A specific common ask in many courses: a participant is trying to scope their fi
 3. **"What would you do this week if you could only spend 2 hours on it?"** (Forces a real first step.)
 
 **Read: Do the Real Thing — Scott Young (5 min):** https://www.scotthyoung.com/blog/2020/05/04/do-the-real-thing/ — On why the bias toward concrete action is so important in learning projects.
-
-**Read: Being the (Pareto) Best in the World — John Wentworth (5 min):** https://www.lesswrong.com/posts/XvN2QQpKTuEzgkZHY/being-the-pareto-best-in-the-world — Useful framing for participants choosing where to focus, especially in interdisciplinary work.
