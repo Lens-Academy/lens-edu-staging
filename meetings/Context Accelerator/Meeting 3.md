@@ -109,7 +109,8 @@ After the break, each team will have 3 minutes to present its recommendations, f
 Ask your facilitator any questions you have about the task, the roles, or how the exercise will work.
 
 **Read the cases (5 min)**
-Open the [Cases](<#tab:Cases>) tab and read the four scenarios.
+*Individual reading*
+Open the [Cases](<#tab:Cases>) tab and read the four cases.
 
 Think about which case you would find most interesting to work on and which role you would like to take.
 
