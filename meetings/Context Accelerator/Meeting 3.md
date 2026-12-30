@@ -201,6 +201,7 @@ It could be an insight from your own case, something you learned from another te
 How could you use what you learned today when thinking about other proposed AI Safety interventions?
 
 ### Feedback form (3 min)
+*Individual writing*
 
 Please complete the session feedback form before leaving: [https://lensacademy.org/courses/context-accelerator/survey/3](https://lensacademy.org/courses/context-accelerator/survey/3)
 
