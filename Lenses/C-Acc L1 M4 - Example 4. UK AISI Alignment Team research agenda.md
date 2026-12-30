@@ -55,10 +55,6 @@ The authors propose developing theories of how cognitive properties emerge durin
 [**Research agenda update**](https://www.lesswrong.com/posts/DkfGaZTgwsE7XZq9k/research-agenda-update), Steven Byrnes (2021).
 
 An example of an individual researcher articulating their research priorities and the relationships between their research questions. The update added five months later illustrates how a researcher's actual work can diverge from their previously articulated agenda.
-
-[**Open Problems Create Paradigms**](https://www.lesswrong.com/posts/whXFkYEDiDk8tSBqH/open-problems-create-paradigms), John Wentworth (2020).
-
-If you are interested in the relationship between research agendas and the scientific maturation of AI safety, read this post together with the comments by Ruby and Alex Altair. The discussion explores how sharing research context can facilitate collaboration, and whether articulating a common set of research problems is sufficient for establishing a scientific paradigm.
 </callout>
 
 <callout title="Key takeaways" collapse="closed">
