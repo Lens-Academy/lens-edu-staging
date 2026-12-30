@@ -50,7 +50,7 @@ Today's session is a role-playing exercise. Before the break, you will work in t
 | {fill=#f3f3f3} **Intended results**<br>By the end of this session, participants should be able to:<br>- Explain how a successful intervention changes the overall situation, and which risks remain.<br>- Identify what becomes possible once a particular problem has been solved.<br>- Turn this analysis into well-reasoned recommendations, and judge whether other people's recommendations follow from their arguments. |
 
 **What to do:**
-- Read the shared session goal and the intended results above. Based on them, write down your personal goal for today's session.
+- Read the shared session goal above. Based on it, write down your personal goal for today's session.
 - Your goal can be the same as the shared goal, make it more specific, or extend it to include something else you would like to learn or practise.
 - At the end of the session, you will return to your goal and reflect on your progress towards it.
 
