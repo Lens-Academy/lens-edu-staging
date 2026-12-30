@@ -23,8 +23,6 @@ title: Context Accelerator Week 3 Meeting Doc
 - Fill in the table below. Keep it brief: short notes, keywords, and incomplete sentences are fine. Don't worry too much about grammar or wording. Just write what you remember the way you remember it.
 
 
-⌛10:00
-
 | {fill=#f3f3f3} **Name** | {fill=#f3f3f3} **What is the problem?** | {fill=#f3f3f3} **Why is it a problem?** | {fill=#f3f3f3} **What reasons do we have to believe it is a real concern?** | {fill=#f3f3f3} **Your open questions** |
 |---|---|---|---|---|
 | {fill=#f3f3f3} | {fill=#f3f3f3} *Describe it in one or two sentences, in your own words.* | {fill=#f3f3f3} *What could go wrong because of it, and for whom?* | {fill=#f3f3f3} *Briefly list the arguments and evidence you remember.* | {fill=#f3f3f3} *What confused you or remains unclear?* |
