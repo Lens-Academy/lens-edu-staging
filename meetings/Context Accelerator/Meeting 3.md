@@ -142,6 +142,7 @@ Join your team's breakout room and open the corresponding team tab.
 
 Follow the instructions in your team worksheet. Manage your time as a team and make sure you leave enough time to agree on your recommendations and prepare your executive summary.
 
+
 ### [1:00-1:10] BREAK
 
 The session is long and intense. Do take a break.
