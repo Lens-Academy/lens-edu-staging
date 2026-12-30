@@ -121,8 +121,9 @@ Open the [Cases](<#tab:Cases>) tab and read the four cases.
 
 Think about which case you would find most interesting to work on and which role you would like to take.
 
+
 **Choose your role and case (5 min)**
-*Individual writing*
+*[Individual writing]*
 Write down your preferred role first, followed by your preferred cases.
 
 Your facilitator will use this information to form the teams.
