@@ -202,7 +202,8 @@ Look back at your personal goal and reflect on today's session.
 | | | | | |
 
 
-**Discussion (10 min)**
+**Lessons learned [1:47-1:57]**
+*[Group discussion]*
 Share something you learned during today's session that you think could be useful to others.
 
 It could be an insight from your own case, something you learned from another team's arguments, or a more general lesson about assessing AI Safety interventions.
