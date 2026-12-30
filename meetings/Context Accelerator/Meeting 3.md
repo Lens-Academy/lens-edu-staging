@@ -56,7 +56,6 @@ Today's session is a role-playing exercise. Before the break, you will work in t
 | {fill=#f3f3f3} **Name** | {fill=#f3f3f3} **The goals** |
 |---|---|
 | | |
-
 \pagebreak
 ### [0:17-1:00] Case. Part 1: Analysis and preparation
 
