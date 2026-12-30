@@ -59,7 +59,7 @@ This makes a research agenda in AI Safety a particular way of thinking about how
 content::
 We think a useful research agenda has two parts: a set of open questions, and a methodology for making them precise and answering them. It also gives enough background for someone outside the project to study it and understand why the questions matter.
 
-This takes work on both sides. The authors have to write the background down, and a reader may need weeks of study before they can contribute. An agenda is therefore usually developed by a few people who commit to it for a long time.
+This takes work on both sides. The authors have to write the background down, and a reader may need weeks of study before they can contribute. So an agenda usually needs a few people who commit to working on it seriously.
 
 If the questions are compelling enough, other researchers start working on them with the same methods and similar expectations about what an answer looks like. They no longer have to explain the basics to each other every time. This is one way a research agenda can grow into a paradigm. But well-written questions are not enough for this. Thomas Kuhn, the philosopher of science who popularised the term *paradigm*, argued that a paradigm grows out of a scientific achievement: one impressive enough to draw researchers away from competing approaches, and open-ended enough to leave them problems to solve.
 
