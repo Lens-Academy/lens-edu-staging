@@ -191,20 +191,6 @@ Fill in the table: revisit the goal you set for today's session and reflect on w
 | {fill=#f3f3f3} **Name** | {fill=#f3f3f3} **How much progress have you made towards your learning goal for today's session?** | {fill=#f3f3f3} **How have your views changed as a result of the session?** | {fill=#f3f3f3} **What was most valuable to you from today's session? What's one important thing you learnt?** | {fill=#f3f3f3} **What surprised you?** |
 |---|---|---|---|---|
 | | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
 
 **Discussion (10 min)**
 *Group discussion*
