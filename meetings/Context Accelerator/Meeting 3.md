@@ -315,7 +315,7 @@ Operators can restrict the resources an AI system has access to, prevent it from
 
 
 | {fill=#ffe599} **Things to consider** | < | < |
-|---|---|---|
+|----------------------|---------------|-------------|
 | {fill=#fff2cc} Draw on what you learned this week. Think about which of the problems covered in the module are affected by the intervention, which remain relevant, and why. | < | < |
 | {fill=#fff2cc} **AI Asymmetries (3.1)**<br>- Differences in processing speed, computational capacity, and memory.<br>- The ability of AI systems to share information and coordinate.<br>- Asymmetries between attack and defence.<br>- Differences in how quickly AI systems can act and how quickly humans and institutions can respond. | {fill=#fff2cc} **Fundamental Difficulties (3.2)**<br>- Orthogonality thesis.<br>- Instrumental convergence and power-seeking.<br>- Goodhart's curse.<br>- Capabilities generalisation.<br>- The Sharp Left Turn. | {fill=#fff2cc} **Challenges We Face (3.3)**<br>- Goal misgeneralisation.<br>- Alignment faking.<br>- Emergent misalignment. |
 | {fill=#fff2cc} You don't need to address every concept on this list. Focus on those relevant to your case. Feel free to draw on additional materials from Levels 2 and 3.<br>You can also use the guiding questions provided in the [Cases](<#tab:Cases>) tab. | < | < |
