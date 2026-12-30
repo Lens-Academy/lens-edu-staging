@@ -262,7 +262,7 @@ While I'm putting the teams together, take turns sharing which problem you chose
 
 **Once the teams are ready**
 **DO**
-Announce the teams, their cases, and everyone's assigned role. Ask participants to open their team tabs and move them into breakout rooms.
+Fill in the Teams table in the Group Document. Announce the teams, their cases, and everyone's assigned role. Ask participants to open their team tabs and move them into breakout rooms.
 
 
 **SAY**
