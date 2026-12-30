@@ -516,7 +516,6 @@ Use this section when preparing for the session and when participants need help 
 
 These are possible lines of reasoning, not expected answers. Participants may identify other relevant risks, opportunities, and connections.
 
----
 
 ### Case 1. International AI Governance
 
