@@ -62,9 +62,11 @@ In the next lens, Linch replies to that post. He argues that some legible harms,
 
 - [[../Lenses/linch-legible-ai-safety-problems-that-dont-gate-deployment|Legible AI Safety Problems That Don't Gate Deployment (The Inchpin)]]
 
-Research may also drift toward problems where progress is easy to show. In the next lens, John Wentworth gives his account of why: funders and visible outputs select for easy problems, and researchers flinch away from hard ones. It is one strong view, and many contest it. Read it if you'd like a fuller account, and read only the opening and "Why The Streetlighting?".
+Research may also drift toward problems where progress is easy to show. In the next lens, {--{"author":"Steven's AI","timestamp":1798673125051}@@John Wentworth--}{++{"author":"Steven's AI","timestamp":1798673125051}@@the LessWrong writer plex++} gives {--{"author":"Steven's AI","timestamp":1798673125051}@@his--}{++{"author":"Steven's AI","timestamp":1798673125051}@@an++} account of {--{"author":"Steven's AI","timestamp":1798673125051}@@why: funders and visible outputs select for easy problems, and researchers flinch away from hard ones.--}{++{"author":"Steven's AI","timestamp":1798673125051}@@why, comparing work on making today's AI products behave as intended with work on aligning superintelligence.++} It is one strong view, and many contest it. Read it if you'd like a fuller account, and read only the opening and "Why {--{"author":"Steven's AI","timestamp":1798673125051}@@The Streetlighting?".
 
-- Optional: [[../Lenses/johnswentworth-the-field-of-ai-alignment-a-postmortem-and-what-to-do-about-it|The Field of AI Alignment: A Postmortem, and What To Do About It (LessWrong)]]
+- Optional: [[../Lenses/johnswentworth-the-field-of-ai-alignment-a-postmortem-and-what-to-do-about-it|The Field of AI Alignment: A Postmortem, and What To Do About It--}{++{"author":"Steven's AI","timestamp":1798673125051}@@is Superintelligence Alignment less prominent?".
+
+- Optional: [[../Lenses/plex-product-alignment-is-not-superintelligence-alignment-and-we-need-the-latter-to-survive|Product Alignment is not Superintelligence Alignment++} (LessWrong)]]
 
 So whether a problem is legible can decide both what gets fixed before deployment and what research gets done.
 
