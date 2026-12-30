@@ -42,6 +42,7 @@ Today, we will use this knowledge to examine AI Safety interventions. If a parti
 
 Today's session is a role-playing exercise. Before the break, you will work in teams of government advisors and develop policy recommendations. After the break, you will present your recommendations and, acting as government members, vote on those of other teams. We will then step out of our roles and discuss what we learned.
 
+
 ### [0:14-0:17] Goals
 *Individual writing*
 
