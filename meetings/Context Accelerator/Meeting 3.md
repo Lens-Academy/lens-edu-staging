@@ -138,6 +138,7 @@ The session is long and intense. Do take a break.
 
 \pagebreak
 ### [1:10-1:40] Case. Part 2: Government advisory meeting
+*Role-playing exercise*
 
 Each team has a 10-minute slot.
 
