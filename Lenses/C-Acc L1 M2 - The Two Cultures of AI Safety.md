@@ -8,3 +8,5 @@ tutor_minutes: 0
 
 #### Video
 source:: [[../video_transcripts/far-ai-the-two-cultures-of-ai-safety-catastrophists-vs-uniformitarians-jesse-hoogland-timaeus]]
+show:: start-41:17.8, 41:51.8-end
+%% The gap 41:17.8-41:51.8 leaves out the speaker's summary of one essay and his recommendation to read it. Both cuts are in silent gaps, checked against the video's audio and YouTube's word captions. The word times in the .timestamps.json file run about 20 to 30 seconds late here, so the shown transcript may be cut in a different place. %%
