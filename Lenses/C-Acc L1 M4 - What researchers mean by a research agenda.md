@@ -2,7 +2,7 @@
 id: '6e01c68c-11b8-41f8-b5b1-5a5b27135321'
 title: "What researchers mean by a research agenda"
 tldr: "A research agenda can be a plan for future research or a description of work already under way. In AI safety, writing one also means sharing the context that makes its questions make sense, which researchers in a mature field can take for granted."
-reading_minutes: 10
+reading_minutes: 6
 tutor_minutes: 0
 tags:
   - wip
