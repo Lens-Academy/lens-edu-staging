@@ -35,7 +35,6 @@ title: Context Accelerator Week 3 Meeting Doc
 
 
 ### [0:10-0:14] Session introduction
-*Facilitator-led*
 
 This week, we looked at AI Safety problems from different perspectives: AI asymmetries, theoretical arguments about potential risks, and problems we have already observed in AI systems.
 
