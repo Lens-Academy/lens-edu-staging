@@ -213,7 +213,77 @@ Completing the feedback form is required.
 
 ## Cases
 
-%% Placeholder: the four case texts go here. The tab exists so that the links in the Session Doc work. %%
+All four cases describe hypothetical situations in which an AI Safety intervention has just succeeded.
+
+Each case includes some guiding questions. Use them if you need help getting started or want to check whether you have overlooked something. You do not need to answer them separately.
+
+The cases are inspired by real AI Safety work. We've included some keywords for further exploration. Don't look them up during the session: you won't have time!
+
+
+### Case 1. International AI Governance
+
+All countries have agreed to restrict the development and use of AI systems with certain dangerous capabilities.
+
+We now have reliable ways to check whether countries and AI developers are following the agreement, and everyone is complying with it.
+
+AI systems below the agreed capability thresholds can still be developed and used.
+
+
+**Questions to consider**
+- Can AI systems below the agreed capability thresholds still pose serious risks?
+- What happens if the number of AI systems being deployed increases significantly while their individual capabilities remain limited?
+- Which AI Safety problems become less urgent now that international coordination is no longer a barrier to enforcing capability restrictions?
+
+*Related AI Safety work:* Compute governance, international AI treaties, verifiable AI pause.
+
+\pagebreak
+### Case 2. AI Goal Detection
+
+We now have a reliable way to check whether an AI system pursues a particular goal.
+
+You can describe a goal in natural language and check whether a given AI system would pursue it, even in situations it has never encountered before. This works even if the system is actively trying to hide its goals.
+
+The method works on all existing AI systems and is cheap enough to use routinely.
+
+
+**Questions to consider**
+- How would we decide which goals to check an AI system for?
+- Can an AI system cause harm while pursuing a goal that we consider desirable?
+- How does knowing what goals an AI system pursues change the way we can use it?
+
+*Related AI Safety work:* High-level interpretability, goal identification, deceptive alignment detection.
+
+\pagebreak
+### Case 3. AI Monitoring and Misuse Detection
+
+We now have a global monitoring system that can reliably detect any instance of AI misuse.
+
+Whenever someone misuses AI, we can identify which AI systems were involved, who used them, and which individuals or organisations were responsible.
+
+No one can bypass the monitoring system or tamper with its records.
+
+
+**Questions to consider**
+- Under what circumstances is detecting misuse sufficient to reduce the associated risks?
+- Does the ability to identify those responsible for harm necessarily help us prevent it?
+- Which beneficial uses of AI have previously been limited by concerns about misuse but could now be encouraged?
+
+*Related AI Safety work:* AI monitoring, misuse detection, AI traceability, AI accountability.
+
+\pagebreak
+### Case 4. AI Control
+
+We now have reliable protocols for controlling the actions of AI systems, even highly capable systems that deliberately try to resist human control.
+
+Operators can restrict the resources an AI system has access to, prevent it from taking specific actions, and shut it down when needed.
+
+
+**Questions to consider**
+- How would we decide which actions an AI system should be allowed to take?
+- Can an AI system cause harm without violating any of the restrictions imposed by its operators?
+- How does reliable control change the importance of solving the alignment problem?
+
+*Related AI Safety work:* AI control protocols, untrusted monitoring, AI containment.
 
 # Tab: Team 1
 
