@@ -55,10 +55,29 @@ To understand what the first researcher is working on, the second might need to 
 
 This makes a research agenda in AI Safety a particular way of thinking about how and why the research should be done. And if sufficiently many researchers adopt that way of thinking, they might begin to develop a shared research paradigm. E.g. a shared understanding of what the problem is.
 
+#### Text
+content::
+We think a useful research agenda has two parts: a set of open questions, and a methodology for making them precise and answering them. It also gives enough background for someone outside the project to study it and understand why the questions matter.
+
+This takes work on both sides. The authors have to write the background down, and a reader may need weeks of study before they can contribute. An agenda is therefore usually developed by a few people who commit to it for a long time.
+
+If the questions are compelling enough, other researchers start working on them with the same methods and similar expectations about what an answer looks like. They no longer have to explain the basics to each other every time. This is one way a research agenda can grow into a paradigm. But well-written questions are not enough for this. Thomas Kuhn, the philosopher of science who popularised the term *paradigm*, argued that a paradigm grows out of a scientific achievement: one impressive enough to draw researchers away from competing approaches, and open-ended enough to leave them problems to solve.
+
+Adam Shimi describes what a field gains once it has a paradigm:
+
 #### Article
-source:: [[../articles/ruby-comment-on-open-problems-create-paradigms]]
-from:: ## Version 2: Research Agendas
-to:: Kindle Edition. \[Emphasis added\]
+source:: [[../articles/shimi-epistemological-framing-for-ai-alignment-research]]
+from:: In the words of Thomas S. Kuhn, Complexity Theory is paradigmatic
+to:: as well as how it all fits together.
+
+#### Text
+content::
+In a field without a shared paradigm, researchers have to state these assumptions explicitly.
+
+#### Article
+source:: [[../articles/ojorgensen-disagreements-about-alignment-why-and-how-we-should-try-to-solve-them]]
+from:: I think the field could do much better if there were superior norms
+to:: as clearly as possible, from current frameworks.
 
 #### Text
 content::
