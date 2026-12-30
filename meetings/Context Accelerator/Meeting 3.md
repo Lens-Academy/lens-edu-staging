@@ -115,6 +115,7 @@ Open the [Cases](<#tab:Cases>) tab and read the four cases.
 Think about which case you would find most interesting to work on and which role you would like to take.
 
 **Choose your role and case (5 min)**
+*Individual writing*
 Write down your preferred role first, followed by your preferred cases.
 
 Your facilitator will use this information to form the teams.
@@ -140,6 +141,7 @@ Your facilitator will use this information to form the teams.
 | | | | |
 
 **Work on your case (25 min)**
+*Teamwork*
 Join your team's breakout room and open the corresponding team tab.
 
 Follow the instructions in your team worksheet. Manage your time as a team and make sure you leave enough time to agree on your recommendations and prepare your executive summary.
