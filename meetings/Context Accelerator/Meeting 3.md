@@ -191,7 +191,6 @@ A recommendation is accepted if it receives more positive than negative votes.
 
 
 **Session recap (3 min)**
-*Facilitator-led*
 We are now stepping out of our roles. The rest of the session is about your own experience and what you learned.
 
 Your facilitator will highlight some examples of what the group achieved during today's exercise.
