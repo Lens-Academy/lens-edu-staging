@@ -135,8 +135,9 @@ Your facilitator will use this information to form the teams.
 |---|---|---|---|
 | | | | |
 
+
 **Work on your case (25 min)**
-*Teamwork*
+*[Teamwork]*
 Join your team's breakout room and open the corresponding team tab.
 
 Follow the instructions in your team worksheet. Manage your time as a team and make sure you leave enough time to agree on your recommendations and prepare your executive summary.
