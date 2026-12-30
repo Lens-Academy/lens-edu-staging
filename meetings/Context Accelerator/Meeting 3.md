@@ -183,6 +183,7 @@ We are now stepping out of our roles. The rest of the session is about your own 
 Your facilitator will highlight some examples of what the group achieved during today's exercise.
 
 **Written reflection (4 min)**
+*Individual writing*
 Fill in the table: revisit the goal you set for today's session and reflect on what happened during the session that helped you make progress towards it.
 
 ⌛4:00
