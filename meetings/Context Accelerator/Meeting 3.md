@@ -15,6 +15,7 @@ title: Context Accelerator Week 3 Meeting Doc
 
 
 ### [0:00-0:10] Learnings
+*[Individual writing]*
 
 | {fill=#f3f3f3} Think back to this week's materials. Choose one AI Safety problem that you found particularly interesting or important. |
 |---|
