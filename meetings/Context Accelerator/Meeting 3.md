@@ -18,8 +18,10 @@ title: Context Accelerator Week 3 Meeting Doc
 | {fill=#f3f3f3} Think back to this week's materials. Choose one AI Safety problem that you found particularly interesting or important. |
 |---|
 
+
 **What to do:**
-- Fill in the table below. Keep it brief: short notes, keywords, and incomplete sentences are fine. Don't worry too much about grammar or wording. Just write what you remember in a way you remember it.
+- Fill in the table below. Keep it brief: short notes, keywords, and incomplete sentences are fine. Don't worry too much about grammar or wording. Just write what you remember the way you remember it.
+
 
 ⌛10:00
 
