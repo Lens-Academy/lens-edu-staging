@@ -189,6 +189,7 @@ A recommendation is accepted if it receives more positive than negative votes.
 | {fill=#f3f3f3} *"We do not learn from experience. We learn from reflecting on experience."*<br><span style="color: #1155cc">*not-John Dewey*</span> |
 |---|
 
+
 **Session recap (3 min)**
 *Facilitator-led*
 We are now stepping out of our roles. The rest of the session is about your own experience and what you learned.
