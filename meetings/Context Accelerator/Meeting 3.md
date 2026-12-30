@@ -53,8 +53,6 @@ Today's session is a role-playing exercise. Before the break, you will work in t
 - At the end of the session, you will return to your goal and reflect on whether you achieved it.
 
 
-⌛3:00
-
 | {fill=#f3f3f3} **Name** | {fill=#f3f3f3} **The goals** |
 |---|---|
 | | |
