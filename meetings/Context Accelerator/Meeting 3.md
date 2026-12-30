@@ -44,7 +44,6 @@ Today's session is a role-playing exercise. Before the break, you will work in t
 
 
 ### [0:14-0:17] Goals
-*Individual writing*
 
 | {fill=#f3f3f3} The goal of this session is <span style="background-color: #c9daf8">to develop a better understanding of what individual AI Safety interventions can achieve and what other work may still be needed</span>. |
 |---|
