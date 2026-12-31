@@ -54,6 +54,7 @@ How well could you judge a claim that AI is starting to speed up AI research?
 ## Helpful first
 - [[AI time horizons]]
 - [[Current AI capabilities]]
+- [[AI agents]]
 - [[Agents and goals]]
 
 ## Lenses
