@@ -62,11 +62,9 @@ In the next lens, Linch replies to that post. He argues that some legible harms,
 
 - [[../Lenses/linch-legible-ai-safety-problems-that-dont-gate-deployment|Legible AI Safety Problems That Don't Gate Deployment (The Inchpin)]]
 
-Research may also drift toward problems where progress is easy to show. {--{"author":"Steven's AI","timestamp":1798680230122}@@In the next lens, John Wentworth gives his account of why: funders and visible outputs select for easy problems, and researchers flinch away from hard ones. --}{++{"author":"Steven's AI","timestamp":1798680230122}@@Edward James Young gives an account of how this happens in AI safety. By "Alignment Engineering" he means work that counts as a success when a measure of misalignment goes down, even if nobody can say why. ++}It is one strong view, and many contest it. {--{"author":"Steven's AI","timestamp":1798679927763}@@Read it if --}{++{"author":"Steven's AI","timestamp":1798679927763}@@If ++}you'd like a fuller account, {--{"author":"Steven's AI","timestamp":1798680230122}@@and read only --}{++{"author":"Steven's AI","timestamp":1798680230122}@@read only ++}the {--{"author":"Steven's AI","timestamp":1798680230122}@@opening--}{++{"author":"Steven's AI","timestamp":1798680230122}@@sections "AI Safety++} and {--{"author":"Steven's AI","timestamp":1798680230122}@@"Why The Streetlighting?".
+Research may also drift toward problems where progress is easy to show. Edward James Young gives an account of how this happens in AI safety. By "Alignment Engineering" he means work that counts as a success when a measure of misalignment goes down, even if nobody can say why. It is one strong view, and many contest it. If you'd like a fuller account, read only the sections "AI Safety and the ML tradition" and "Implicit work trials" ("ML" is machine learning).
 
-- Optional: [[../Lenses/johnswentworth-the-field-of-ai-alignment-a-postmortem-and-what-to-do-about-it|The Field of AI Alignment: A Postmortem, and What To Do About It (LessWrong)]]--}{++{"author":"Steven's AI","timestamp":1798680230122}@@the ML tradition" and "Implicit work trials" ("ML" is machine learning).
-
-- Optional: ["Alignment Engineering" vs. "Misalignment Science" (LessWrong)](https://www.lesswrong.com/posts/FogmcDHA6AdMGukum/alignment-engineering-vs-misalignment-science)++}
+- Optional: ["Alignment Engineering" vs. "Misalignment Science" (LessWrong)](https://www.lesswrong.com/posts/FogmcDHA6AdMGukum/alignment-engineering-vs-misalignment-science)
 
 So whether a problem is legible can decide both what gets fixed before deployment and what research gets done.
 
