@@ -83,8 +83,7 @@ The second criticism is that control could raise the risk even when it works. Ja
 The cards below add what AI companies say about monitoring their own agents, and a kind of harm that is harder to catch.
 
 - Going further: [[../Lenses/Ward - Frontier AI company monitoring practices, mid 2026|An overview of frontier AI company monitoring practices in mid 2026 (LessWrong)]]: Francis Rhys Ward's October 2026 reference list of what OpenAI, Anthropic and Google DeepMind have published about monitoring their internal agents. Read the seven numbered claims in bold, and the quotes under them where you want the evidence.
-- Going further: [[../Lenses/hebbar-how-can-we-solve-diffuse-threats-like-research-sabotage-with-ai-control|How can we solve diffuse threats like research sabotage with AI control? (Redwood Research)]]: Vivek Hebbar on sabotage spread over many actions that each look like honest mistakes, and why it needs different defences. Read up to "Sabotage strategies".{--{"author":"Steven's AI","timestamp":1798673107879}@@
-- Going further: [[../Lenses/AI Control May Increase Existential Risk|AI Control May Increase Existential Risk (Alignment Forum)]]: Jan Kulveit's short argument that control could raise risk by changing which incidents the world gets to see. Read it all.--}
+- Going further: [[../Lenses/hebbar-how-can-we-solve-diffuse-threats-like-research-sabotage-with-ai-control|How can we solve diffuse threats like research sabotage with AI control? (Redwood Research)]]: Vivek Hebbar on sabotage spread over many actions that each look like honest mistakes, and why it needs different defences. Read up to "Sabotage strategies".
 
 ## Tests
 #### Question: Open
