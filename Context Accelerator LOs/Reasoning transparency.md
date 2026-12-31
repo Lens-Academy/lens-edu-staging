@@ -72,7 +72,7 @@ Last, an example from AI. METR, a nonprofit that tests AI models, estimates each
 
 - [[../Lenses/Kwa - What METR's time horizons do and don't show|Clarifying limitations of time horizon (METR)]]
 
-You don't need a proof before you share an idea. Muehlhauser's list of kinds of support includes a guess, and a guess is fine to offer as long as readers can tell that it is one. If you'd like {--{"author":"Steven's AI","timestamp":1798679922479}@@a model for saying what a piece of writing rests on,--}{++{"author":"Steven's AI","timestamp":1798679922479}@@to see how other writers tell readers how sure they are and why,++} read this post by Lizka on the EA Forum. It's about "epistemic status" notes, which many writers in the field put at the top of a post. Read "A bunch of examples" and "Valuable information to list in an epistemic status".
+You don't need a proof before you share an idea. Muehlhauser's list of kinds of support includes a guess, and a guess is fine to offer as long as readers can tell that it is one. If you'd like to see how other writers tell readers how sure they are and why, read this post by Lizka on the EA Forum. It's about "epistemic status" notes, which many writers in the field put at the top of a post. Read "A bunch of examples" and "Valuable information to list in an epistemic status".
 
 - Optional: [Epistemic status: an explainer and some thoughts (EA Forum)](https://forum.effectivealtruism.org/posts/bbtvDJtb6YwwWtJm7/epistemic-status-an-explainer-and-some-thoughts)
 
