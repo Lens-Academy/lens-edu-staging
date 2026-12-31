@@ -72,7 +72,7 @@ Next, Ryan Greenblatt and Buck Shlegeris of Redwood Research write about what a 
 
 - [[../Lenses/shlegeris-catching-ais-red-handed|Catching AIs red-handed (Redwood Research)]]
 
-Last, two criticisms. The first is that control guards against the wrong danger: AI that is secretly working against us, rather than AI whose honest mistakes go unnoticed. Researchers at the UK AI Security Institute describe that second danger here, for AI that does alignment research. They don't discuss control itself. Read up to the figure, and pay attention to why the mistakes would be hard to notice.
+Last, two criticisms. The first is that control guards against the wrong danger: AI that is secretly working against us, rather than AI {++{"author":"Steven's AI","timestamp":1798682778144}@@that isn't scheming but ++}whose {--{"author":"Steven's AI","timestamp":1798682778144}@@honest mistakes go unnoticed.--}{++{"author":"Steven's AI","timestamp":1798682778144}@@work is wrong in ways nobody notices.++} Researchers at the UK AI Security Institute describe that second danger here, for AI that does alignment research. They don't discuss control itself. Read up to the figure, and pay attention to why the {--{"author":"Steven's AI","timestamp":1798682778144}@@mistakes--}{++{"author":"Steven's AI","timestamp":1798682778144}@@errors++} would be hard to notice.
 
 - [Automated Alignment is Harder Than You Think (UK AI Security Institute, LessWrong)](https://www.lesswrong.com/posts/gpuYFbMNH8PJXpmny/automated-alignment-is-harder-than-you-think-1)
 
