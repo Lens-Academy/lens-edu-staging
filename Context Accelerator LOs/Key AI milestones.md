@@ -1,6 +1,6 @@
 ---
 id: 61cc8568-d4e0-4a63-9ce7-923a9639d50f
-priority: {--{"author":"Steven's AI","timestamp":1798697589714}@@medium--}{++{"author":"Steven's AI","timestamp":1798697589714}@@low++}
+priority: low
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
