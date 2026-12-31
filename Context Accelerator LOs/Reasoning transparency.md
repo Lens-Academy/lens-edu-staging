@@ -72,11 +72,9 @@ Last, an example from AI. METR, a nonprofit that tests AI models, estimates each
 
 - [[../Lenses/Kwa - What METR's time horizons do and don't show|Clarifying limitations of time horizon (METR)]]
 
-{--{"author":"Steven's AI","timestamp":1798673143940}@@If--}{++{"author":"Steven's AI","timestamp":1798673143940}@@You don't need a proof before++} you {--{"author":"Steven's AI","timestamp":1798673143940}@@hold back from sharing ideas because you can't prove them, read this post by John Wentworth, who does research on AI alignment. It's about what to write instead of--}{++{"author":"Steven's AI","timestamp":1798673143940}@@share an idea. Muehlhauser's list of kinds of support includes a guess, and a guess is fine to offer as long as readers can tell that it is one. If you'd like a model for saying what++} a {--{"author":"Steven's AI","timestamp":1798673143940}@@proof. He wrote it for people who--}{++{"author":"Steven's AI","timestamp":1798673143940}@@piece of writing rests on, read this++} post {++{"author":"Steven's AI","timestamp":1798673143940}@@by Lizka ++}on the {--{"author":"Steven's AI","timestamp":1798673143940}@@forum LessWrong, but--}{++{"author":"Steven's AI","timestamp":1798673143940}@@EA Forum. It's about "epistemic status" notes, which many writers in the field put at++} the {--{"author":"Steven's AI","timestamp":1798673143940}@@advice fits other writing too.
+You don't need a proof before you share an idea. Muehlhauser's list of kinds of support includes a guess, and a guess is fine to offer as long as readers can tell that it is one. If you'd like a model for saying what a piece of writing rests on, read this post by Lizka on the EA Forum. It's about "epistemic status" notes, which many writers in the field put at the top of a post. Read "A bunch of examples" and "Valuable information to list in an epistemic status".
 
-- Optional: [[../Lenses/Wentworth - How--}{++{"author":"Steven's AI","timestamp":1798673143940}@@top of a post. Read "A bunch of examples" and "Valuable information++} to {--{"author":"Steven's AI","timestamp":1798673143940}@@write quickly while maintaining epistemic rigor|How To Write Quickly While Maintaining Epistemic Rigor (LessWrong)]]--}{++{"author":"Steven's AI","timestamp":1798673143940}@@list in an epistemic status".
-
-- Optional: [Epistemic status: an explainer and some thoughts (EA Forum)](https://forum.effectivealtruism.org/posts/bbtvDJtb6YwwWtJm7/epistemic-status-an-explainer-and-some-thoughts)++}
+- Optional: [Epistemic status: an explainer and some thoughts (EA Forum)](https://forum.effectivealtruism.org/posts/bbtvDJtb6YwwWtJm7/epistemic-status-an-explainer-and-some-thoughts)
 
 The card below adds evidence on how readers react when a writer admits to being unsure.
 
