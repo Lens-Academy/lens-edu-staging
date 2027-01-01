@@ -8,6 +8,15 @@ closing-note: |
   If you're having a hard time, you don't have to deal with it alone. Talk to someone you trust or to your doctor. If you're thinking about harming yourself, contact your local emergency number or find a helpline at [findahelpline.com](https://findahelpline.com).
 
   We don't reliably read individual answers, so please don't use this check-in to ask for help.
+definitions:
+  existential catastrophe: >-
+    By an **existential catastrophe** we mean human extinction, or similarly permanent and severe disempowerment of the human species.
+  TED-AI: >-
+    **Top-expert-dominating AI (TED-AI)** means AI that is better than the best human experts at nearly all work that can be done on a computer, and cheaper. For example, it could replace the best software engineers, run a company like Google or Apple better than its human CEO, and make discoveries worthy of a Nobel Prize.
+  coordinated slowdown: >-
+    A **coordinated slowdown** means that the leading AI companies and governments together considerably slow down or pause the development of the most advanced AI, keep to it (it is checked and enforced), and start before TED-AI exists. One company slowing down or pausing on its own does not count.
+  ASI: >-
+    **Superintelligence (ASI)** goes far beyond TED-AI: it is far smarter than the best humans in almost every domain. ASI is to humans as humans are to chimpanzees.
 ---
 
 #### Text
@@ -316,9 +325,7 @@ options::
 
 #### Text
 content::
-By an **existential catastrophe** we mean human extinction, or similarly permanent and severe disempowerment of the human species.
-
-</callout>
+The next question uses this term:
 
 #### Question: Choice
 key:: concern_catastrophe
@@ -332,20 +339,14 @@ options::
 
 #### Page
 
-<callout>
+The next question asks about timelines and uses the following two terms:
 
 #### Text
 content::
-**Top-expert-dominating AI (TED-AI)** means AI that is better than the best human experts at nearly all work that can be done on a computer, and cheaper. For example, it could replace the best software engineers, run a company like Google or Apple better than its human CEO, and make discoveries worthy of a Nobel Prize.
-
-</callout>
-
-#### Text
-content::
-**How likely do you think it is that TED-AI is built by each of these dates?**
+**Without a coordinated slowdown, how likely do you think it is that TED-AI is built by the end of 2027, 2030, and 2040?**
 
 #### Question: Choice
-key:: top_expert_by_end_2027
+key:: top_expert_no_slowdown_by_end_2027
 content:: By the end of 2027
 fold:: true
 options::
@@ -358,7 +359,7 @@ options::
 - Almost certain (over 99%)
 
 #### Question: Choice
-key:: top_expert_by_end_2030
+key:: top_expert_no_slowdown_by_end_2030
 content:: By the end of 2030
 fold:: true
 options::
@@ -371,7 +372,7 @@ options::
 - Almost certain (over 99%)
 
 #### Question: Choice
-key:: top_expert_by_end_2040
+key:: top_expert_no_slowdown_by_end_2040
 content:: By the end of 2040
 fold:: true
 options::
@@ -388,13 +389,14 @@ options::
 
 #### Text
 content::
-**Superintelligence (ASI)** goes far beyond TED-AI: it is far smarter than the best humans in almost every domain. ASI is to humans as humans are to chimpanzees.
-
-</callout>
+The next question uses one more term:
 
 #### Question: Choice
-key:: superintelligence_10y
-content:: If TED-AI is built, how likely do you think it is that ASI follows within 10 years?
+key:: superintelligence_10y_no_slowdown
+content:: If TED-AI is built, how likely do you think it is that ASI follows within 10 years (without a coordinated slowdown)?
+#### Question: Choice
+key:: slowdown
+content:: How likely do you think it is that a coordinated slowdown happens before we reach TED-AI?
 options::
 - Almost impossible (under 1%)
 - Very unlikely (1–10%)
@@ -408,27 +410,11 @@ options::
 
 #### Text
 content::
-Next, how likely you think an existential catastrophe is.
-
-<callout>
-
-#### Text
-content::
-By an **existential catastrophe** we mean human extinction, or similarly permanent and severe disempowerment of the human species.
-
-</callout>
-
-<callout>
-
-#### Text
-content::
-A **coordinated slowdown** means that the leading AI companies and governments together considerably slow down or pause the development of the most advanced AI, keep to it (it is checked and enforced), and start before TED-AI exists. One company slowing down or pausing on its own does not count.
-
-</callout>
+We will now ask you some questions about how likely you think an existential catastrophe is.
 
 #### Question: Choice
-key:: catastrophe_no_slowdown
-content:: If there is no coordinated slowdown, how likely do you think it is that AI causes an existential catastrophe before 2040?
+key:: catastrophe_no_slowdown_by_end_2040
+content:: If there is no coordinated slowdown, how likely do you think it is that AI causes an existential catastrophe by the end of 2040?
 fold:: Catastrophe without a slowdown
 options::
 - Almost impossible (under 1%)
@@ -440,21 +426,8 @@ options::
 - Almost certain (over 99%)
 
 #### Question: Choice
-key:: slowdown
-content:: How likely do you think it is that a coordinated slowdown happens before we reach TED-AI?
-fold:: A coordinated slowdown
-options::
-- Almost impossible (under 1%)
-- Very unlikely (1–10%)
-- Unlikely (10–33%)
-- About as likely as not (33–66%)
-- Likely (66–90%)
-- Very likely (90–99%)
-- Almost certain (over 99%)
-
-#### Question: Choice
-key:: catastrophe_with_slowdown
-content:: If a coordinated slowdown happens, how likely do you think it is that AI causes an existential catastrophe before 2040?
+key:: catastrophe_with_slowdown_by_end_2040
+content:: If a coordinated slowdown happens before we reach TED-AI, how likely do you think it is that AI causes an existential catastrophe by the end of 2040?
 fold:: Catastrophe with the slowdown
 options::
 - Almost impossible (under 1%)
@@ -465,19 +438,9 @@ options::
 - Very likely (90–99%)
 - Almost certain (over 99%)
 
-#### Page
-
-<callout>
-
-#### Text
-content::
-By an **existential catastrophe** we mean human extinction, or similarly permanent and severe disempowerment of the human species.
-
-</callout>
-
 #### Question: Choice
-key:: cause_takeover
-content:: All things considered, how likely do you think it is that AI takeover causes an existential catastrophe before 2040, if nothing else causes one first?
+key:: cause_takeover_by_end_2040
+content:: All things considered, how likely do you think it is that **AI takeover** causes an existential catastrophe by the end of 2040, if nothing else causes one first?
 fold:: AI takeover
 options::
 - Almost impossible (under 1%)
@@ -489,8 +452,8 @@ options::
 - Almost certain (over 99%)
 
 #### Question: Choice
-key:: cause_bioterrorism
-content:: All things considered, how likely do you think it is that AI-enabled bioterrorism causes an existential catastrophe before 2040, if nothing else causes one first?
+key:: cause_bioterrorism_by_end_2040
+content:: All things considered, how likely do you think it is that **AI-enabled bioterrorism** causes an existential catastrophe by the end of 2040, if nothing else causes one first?
 fold:: AI-enabled bioterrorism
 options::
 - Almost impossible (under 1%)
@@ -502,8 +465,8 @@ options::
 - Almost certain (over 99%)
 
 #### Question: Choice
-key:: cause_power
-content:: All things considered, how likely do you think it is that power concentration / authoritarianism causes an existential catastrophe before 2040, if nothing else causes one first?
+key:: cause_power_by_end_2040
+content:: All things considered, how likely do you think it is that **power concentration / authoritarianism** causes an existential catastrophe by the end of 2040, if nothing else causes one first?
 fold:: Power concentration / authoritarianism
 options::
 - Almost impossible (under 1%)
