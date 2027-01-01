@@ -9,7 +9,7 @@ tldr: "Transistors can fire about 10 million times faster than brain cells. Andr
 
 #### Text
 content::
-In the following reading, we ask you to watch a video in order to get an intuitive sense for what it means for computer processing to be much, much faster than animal processing. Machines {--{"author":"Luc's AI","timestamp":1798465185253}@@would most likely--}{++{"author":"Luc's AI","timestamp":1798465185253}@@could++} have a vastly different sense of time than we do. The video is there to build an intuition. It is not evidence that AI systems will run this fast.
+In the following reading, we ask you to watch a video in order to get an intuitive sense for what it means for computer processing to be much, much faster than animal processing. Machines could have a vastly different sense of time than we do. The video is there to build an intuition.
 
 #### Article
 source:: [[../articles/slow-motion-videos-as-ai-risk-intuition-pumps]]
