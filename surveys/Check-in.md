@@ -358,8 +358,8 @@ options::
 - Almost certain (over 99%)
 
 #### Question: Choice
-key:: top_expert_before_2030
-content:: Before 2030
+key:: top_expert_by_end_2030
+content:: By the end of 2030
 fold:: true
 options::
 - Almost impossible (under 1%)
@@ -371,8 +371,8 @@ options::
 - Almost certain (over 99%)
 
 #### Question: Choice
-key:: top_expert_before_2040
-content:: Before 2040
+key:: top_expert_by_end_2040
+content:: By the end of 2040
 fold:: true
 options::
 - Almost impossible (under 1%)
