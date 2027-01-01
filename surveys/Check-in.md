@@ -14,14 +14,14 @@ definitions:
   TED-AI: >-
     **Top-expert-dominating AI (TED-AI)** means AI that is better than the best human experts at nearly all work that can be done on a computer, and cheaper. For example, it could replace the best software engineers, run a company like Google or Apple better than its human CEO, and make discoveries worthy of a Nobel Prize.
   coordinated slowdown: >-
-    A **coordinated slowdown** means that the leading AI companies and governments together considerably slow down or pause the development of the most advanced AI, keep to it (it is checked and enforced), and start before TED-AI exists. One company slowing down or pausing on its own does not count.
+    A **coordinated slowdown** means that the leading AI companies and governments together slow down or pause the development of the most advanced AI, stick to it, and start in time to cause a meaningful reduction in risks, such as before the creation of a superhuman AI researcher (SAR) or TED-AI. One company slowing down or pausing on its own does not count.
   ASI: >-
     **Superintelligence (ASI)** goes far beyond TED-AI: it is far smarter than the best humans in almost every domain. ASI is to humans as humans are to chimpanzees.
 ---
 
 #### Text
 content::
-This check-in asks how you have been, how you spend your time, and what you think will happen. There are no right answers. It takes about 7 minutes.
+This check-in asks how you have been, how you spend your time, and what you think will happen. There are no right or wrong answers. We want to understand what you think and feel, not what you hear others say. It takes about 7 minutes.
 
 - Your answers never affect your progress or score.
 - Lens admins can read them, to improve the course. They see your name if you are signed in, or if you sign in later in this browser.
@@ -30,7 +30,7 @@ This check-in asks how you have been, how you spend your time, and what you thin
 
 #### Text
 content::
-First, about how you have been in general.
+We will first ask you how you have been in general.
 
 #### Text
 content::
@@ -275,7 +275,7 @@ options::
 
 #### Text
 content::
-Next, about your time.
+We will now ask you about your time.
 
 #### Question: FillBlank
 key:: hours_ai_safety
@@ -300,7 +300,7 @@ content:: Anything else you'd like to share about how you have been or how you s
 
 #### Text
 content::
-Next, what you think about AI. There are no right answers.
+We will now ask you what you think about AI. There are no right or wrong answers. We want to understand what you think and feel, not what you hear others say.
 
 #### Question: Choice
 key:: top_risks
@@ -416,7 +416,7 @@ options::
 
 #### Text
 content::
-We will now ask you some questions about how likely you think an existential catastrophe is.
+The next questions are about the chance of an existential catastrophe.
 
 #### Question: Choice
 key:: catastrophe_no_slowdown_by_end_2040
@@ -432,8 +432,11 @@ options::
 - Almost certain (over 99%)
 
 #### Question: Choice
-key:: catastrophe_with_slowdown_by_end_2040
-content:: If a coordinated slowdown happens before we reach TED-AI, how likely do you think it is that AI causes an existential catastrophe by the end of 2040?
+key:: slowdown_in_time
+content:: How likely do you think it is that a coordinated slowdown happens in time and in a way that meaningfully reduces risks?
+fold:: A coordinated slowdown
+key:: catastrophe_with_slowdown_in_time_by_end_2040
+content:: If such a slowdown happens, how likely do you think it is that AI causes an existential catastrophe by the end of 2040?
 fold:: Catastrophe with the slowdown
 options::
 - Almost impossible (under 1%)
@@ -443,6 +446,10 @@ options::
 - Likely (66–90%)
 - Very likely (90–99%)
 - Almost certain (over 99%)
+
+#### Text
+content::
+In the next questions, we will ask you for your all-things-considered view. With this, we mean your overall estimate, taking into account all the ways you think things could go, with or without a coordinated slowdown.
 
 #### Question: Choice
 key:: cause_takeover_by_end_2040
