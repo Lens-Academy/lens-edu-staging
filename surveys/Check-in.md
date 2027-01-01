@@ -321,8 +321,6 @@ options::
 - freeform:: Something else
 - aside:: None of these
 
-<callout>
-
 #### Text
 content::
 The next question uses this term:
@@ -339,6 +337,8 @@ options::
 
 #### Page
 
+#### Text
+content::
 The next question asks about timelines and uses the following two terms:
 
 #### Text
@@ -384,9 +384,6 @@ options::
 - Very likely (90–99%)
 - Almost certain (over 99%)
 
-
-<callout>
-
 #### Text
 content::
 The next question uses one more term:
@@ -394,6 +391,15 @@ The next question uses one more term:
 #### Question: Choice
 key:: superintelligence_10y_no_slowdown
 content:: If TED-AI is built, how likely do you think it is that ASI follows within 10 years (without a coordinated slowdown)?
+options::
+- Almost impossible (under 1%)
+- Very unlikely (1–10%)
+- Unlikely (10–33%)
+- About as likely as not (33–66%)
+- Likely (66–90%)
+- Very likely (90–99%)
+- Almost certain (over 99%)
+
 #### Question: Choice
 key:: slowdown
 content:: How likely do you think it is that a coordinated slowdown happens before we reach TED-AI?
