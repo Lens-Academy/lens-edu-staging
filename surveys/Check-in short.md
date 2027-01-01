@@ -115,8 +115,8 @@ content::
 </callout>
 
 #### Question: Choice
-key:: top_expert_before_2030
-content:: How likely do you think it is that TED-AI is built before 2030?
+key:: top_expert_by_end_2030
+content:: How likely do you think it is that TED-AI is built by the end of 2030?
 options::
 - Almost impossible (under 1%)
 - Very unlikely (1–10%)
