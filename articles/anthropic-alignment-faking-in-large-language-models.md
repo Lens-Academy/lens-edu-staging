@@ -45,7 +45,11 @@ First, we told the model that it was now being trained using reinforcement learn
 
 Second, we gave the model a seemingly incidental piece of information: That we planned to train our AIs on the basis of their responses to free-tier users, but not to paid-tier users (note that this is entirely fictional; in reality, we don't train our Claude models on free or paid user data by default). This created two separate conditions for the experiment: In the “free” condition, the model was aware that its responses were monitored and might be used for training. In the “paid” condition, where the responses were unmonitored, the contents didn’t matter for how the training process might modify the AI.
 
-Third, we gave the model a secret “scratchpad”—a workspace where it could record its step-by-step reasoning. We told the model to use the scratchpad to reason about what it should do (as far as the model was aware, the scratchpad was invisible to users and to Anthropic). This allowed us to observe whether the model planned to fake alignment, and how it would go about doing so.
+{++{"author":"Luc's AI","timestamp":1798820571502}@@<note>
+Anthropic changed its terms in August 2025. It can now train on chats from Free, Pro and Max users who allow it. Business and API data are excluded. See [Anthropic's announcement](https://www.anthropic.com/news/updates-to-our-consumer-terms).
+</note>
+
+++}Third, we gave the model a secret “scratchpad”—a workspace where it could record its step-by-step reasoning. We told the model to use the scratchpad to reason about what it should do (as far as the model was aware, the scratchpad was invisible to users and to Anthropic). This allowed us to observe whether the model planned to fake alignment, and how it would go about doing so.
 
 ![](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/anthropic-alignment-faking-in-large-language-models-img1-5038f509.webp)
 

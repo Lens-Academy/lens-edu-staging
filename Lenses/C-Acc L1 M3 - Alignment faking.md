@@ -8,7 +8,7 @@ tutor_minutes: 0
 %% Whole Anthropic research post. reading_minutes is a rough estimate. %%
 
 #### Article
-source:: [[../articles/anthropic-alignment-faking-in-large-language-models]]{++{"author":"Luc's AI","timestamp":1798465195378}@@
+source:: [[../articles/anthropic-alignment-faking-in-large-language-models]]{++{"author":"Luc's AI","timestamp":1798820583106}@@
 to:: "Read the [full paper at this link](https://arxiv.org/abs/2412.14093)."
 
 #### Text
