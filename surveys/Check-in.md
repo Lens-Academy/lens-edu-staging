@@ -400,18 +400,6 @@ options::
 - Very likely (90–99%)
 - Almost certain (over 99%)
 
-#### Question: Choice
-key:: slowdown
-content:: How likely do you think it is that a coordinated slowdown happens before we reach TED-AI?
-options::
-- Almost impossible (under 1%)
-- Very unlikely (1–10%)
-- Unlikely (10–33%)
-- About as likely as not (33–66%)
-- Likely (66–90%)
-- Very likely (90–99%)
-- Almost certain (over 99%)
-
 #### Page
 
 #### Text
@@ -435,6 +423,16 @@ options::
 key:: slowdown_in_time
 content:: How likely do you think it is that a coordinated slowdown happens in time and in a way that meaningfully reduces risks?
 fold:: A coordinated slowdown
+options::
+- Almost impossible (under 1%)
+- Very unlikely (1–10%)
+- Unlikely (10–33%)
+- About as likely as not (33–66%)
+- Likely (66–90%)
+- Very likely (90–99%)
+- Almost certain (over 99%)
+
+#### Question: Choice
 key:: catastrophe_with_slowdown_in_time_by_end_2040
 content:: If such a slowdown happens, how likely do you think it is that AI causes an existential catastrophe by the end of 2040?
 fold:: Catastrophe with the slowdown
