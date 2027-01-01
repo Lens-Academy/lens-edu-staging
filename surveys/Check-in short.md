@@ -14,12 +14,12 @@ definitions:
   TED-AI: >-
     **Top-expert-dominating AI (TED-AI)** means AI that is better than the best human experts at nearly all work that can be done on a computer, and cheaper. For example, it could replace the best software engineers, run a company like Google or Apple better than its human CEO, and make discoveries worthy of a Nobel Prize.
   coordinated slowdown: >-
-    A **coordinated slowdown** means that the leading AI companies and governments together considerably slow down or pause the development of the most advanced AI, keep to it (it is checked and enforced), and start before TED-AI exists. One company slowing down or pausing on its own does not count.
+    A **coordinated slowdown** means that the leading AI companies and governments together slow down or pause the development of the most advanced AI, stick to it, and start in time to cause a meaningful reduction in risks, such as before the creation of a superhuman AI researcher (SAR) or TED-AI. One company slowing down or pausing on its own does not count.
 ---
 
 #### Text
 content::
-This check-in asks how you have been, how you spend your time, and what you think will happen. There are no right answers. It takes about 2 minutes.
+This check-in asks how you have been, how you spend your time, and what you think will happen. There are no right or wrong answers. We want to understand what you think and feel, not what you hear others say. It takes about 2 minutes.
 
 - Your answers never affect your progress or score.
 - Lens admins can read them, to improve the course. They see your name if you are signed in, or if you sign in later in this browser.
@@ -92,7 +92,7 @@ content:: Anything else you'd like to share about how you have been or how you s
 
 #### Text
 content::
-Next, what you think about AI. There are no right answers.
+We will now ask you what you think about AI. There are no right or wrong answers. We want to understand what you think and feel, not what you hear others say.
 
 #### Text
 content::
@@ -126,7 +126,7 @@ options::
 
 #### Text
 content::
-We will now ask you how likely you think an existential catastrophe is.
+The next question is about the chance of an existential catastrophe.
 
 #### Question: Choice
 key:: catastrophe_no_slowdown_by_end_2040
