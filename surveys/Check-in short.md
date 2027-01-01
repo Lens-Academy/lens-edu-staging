@@ -50,7 +50,6 @@ options::
 - More than half the days
 - Nearly every day
 
-
 #### Text
 content::
 **Over the last 2 weeks, how often has each of these been true for you?**
@@ -95,8 +94,6 @@ content:: Anything else you'd like to share about how you have been or how you s
 content::
 Next, what you think about AI. There are no right answers.
 
-<callout>
-
 #### Text
 content::
 The next question uses this term:
@@ -110,8 +107,6 @@ options::
 - Moderately
 - Very
 - Extremely
-
-<callout>
 
 #### Text
 content::
