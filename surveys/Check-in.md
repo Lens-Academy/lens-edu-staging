@@ -342,11 +342,11 @@ content::
 
 #### Text
 content::
-**How likely do you think it is that TED-AI is built before each of these years?**
+**How likely do you think it is that TED-AI is built by each of these dates?**
 
 #### Question: Choice
-key:: top_expert_before_2028
-content:: Before 2028
+key:: top_expert_by_end_2027
+content:: By the end of 2027
 fold:: true
 options::
 - Almost impossible (under 1%)
