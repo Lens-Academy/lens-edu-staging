@@ -8,6 +8,13 @@ closing-note: |
   If you're having a hard time, you don't have to deal with it alone. Talk to someone you trust or to your doctor. If you're thinking about harming yourself, contact your local emergency number or find a helpline at [findahelpline.com](https://findahelpline.com).
 
   We don't reliably read individual answers, so please don't use this check-in to ask for help.
+definitions:
+  existential catastrophe: >-
+    By an **existential catastrophe** we mean human extinction, or similarly permanent and severe disempowerment of the human species.
+  TED-AI: >-
+    **Top-expert-dominating AI (TED-AI)** means AI that is better than the best human experts at nearly all work that can be done on a computer, and cheaper. For example, it could replace the best software engineers, run a company like Google or Apple better than its human CEO, and make discoveries worthy of a Nobel Prize.
+  coordinated slowdown: >-
+    A **coordinated slowdown** means that the leading AI companies and governments together considerably slow down or pause the development of the most advanced AI, keep to it (it is checked and enforced), and start before TED-AI exists. One company slowing down or pausing on its own does not count.
 ---
 
 #### Text
@@ -92,9 +99,7 @@ Next, what you think about AI. There are no right answers.
 
 #### Text
 content::
-By an **existential catastrophe** we mean human extinction, or similarly permanent and severe disempowerment of the human species.
-
-</callout>
+The next question uses this term:
 
 #### Question: Choice
 key:: concern_catastrophe
@@ -110,13 +115,11 @@ options::
 
 #### Text
 content::
-**Top-expert-dominating AI (TED-AI)** means AI that is better than the best human experts at nearly all work that can be done on a computer, and cheaper. For example, it could replace the best software engineers, run a company like Google or Apple better than its human CEO, and make discoveries worthy of a Nobel Prize.
-
-</callout>
+The next question asks about timelines and uses the following two terms:
 
 #### Question: Choice
-key:: top_expert_by_end_2030
-content:: How likely do you think it is that TED-AI is built by the end of 2030?
+key:: top_expert_no_slowdown_by_end_2030
+content:: Without a coordinated slowdown, how likely do you think it is that TED-AI is built by the end of 2030?
 options::
 - Almost impossible (under 1%)
 - Very unlikely (1–10%)
@@ -128,19 +131,11 @@ options::
 
 #### Text
 content::
-Next, how likely you think an existential catastrophe is.
-
-<callout>
-
-#### Text
-content::
-A **coordinated slowdown** means that the leading AI companies and governments together considerably slow down or pause the development of the most advanced AI, keep to it (it is checked and enforced), and start before TED-AI exists. One company slowing down or pausing on its own does not count.
-
-</callout>
+We will now ask you how likely you think an existential catastrophe is.
 
 #### Question: Choice
-key:: catastrophe_no_slowdown
-content:: If there is no coordinated slowdown, how likely do you think it is that AI causes an existential catastrophe before 2040?
+key:: catastrophe_no_slowdown_by_end_2040
+content:: If there is no coordinated slowdown, how likely do you think it is that AI causes an existential catastrophe by the end of 2040?
 options::
 - Almost impossible (under 1%)
 - Very unlikely (1–10%)
