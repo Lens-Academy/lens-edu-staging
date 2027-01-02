@@ -40,6 +40,12 @@ Session duration: 2 hours, including a 10-minute break.
 - What to look for during the session and highlight in the final recap.
 
 
+### 5 minutes before
+
+- Have the feedback form link ready: [https://lensacademy.org/courses/context-accelerator/survey/3](https://lensacademy.org/courses/context-accelerator/survey/3).
+- Sign in to Zoom with the shared facilitator account (**Show login** on your session card), then click **Join session**. Join 5 minutes early and check the breakout rooms.
+
+
 ### Session priorities
 
 **Reflection and discussion of lessons learned are the most important parts of this session.**
