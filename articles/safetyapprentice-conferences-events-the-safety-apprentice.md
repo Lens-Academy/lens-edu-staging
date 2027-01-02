@@ -105,7 +105,11 @@ High value · Participant-driven · Intimate
 
 An intensive research retreat that brings together aspiring alignment researchers for collaborative projects. More structured than an unconference — you'll work on a real research problem with mentorship from experienced researchers. One of the best entry points into the field.
 
-Entry point · Research · Application required · Multiple per year
+{++{"author":"Luc's AI","timestamp":1798883838661}@@<note>
+AI Safety Camp is no longer a retreat. It is now an online, part-time programme: you join one research project for at least 10 hours a week, from January to April. Applications for project teams open in the autumn. See [AI Safety Camp](https://www.aisafety.camp/).
+</note>
+
+++}Entry point · Research · Application required · Multiple per year
 
 <callout tone="neutral">
 ### Can't attend in person? ^cant-attend-in-person
