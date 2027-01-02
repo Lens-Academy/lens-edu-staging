@@ -4,9 +4,9 @@ priority: high
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know the record of current AI models acting against their developers' intentions, as it stands in December 2026, and how much weight each part of the record bears. Some cases come from scenarios built to provoke misbehavior, such as models blackmailing a fictional executive. Others turned up in the ordinary training and use of frontier models, such as models gaming their graders or getting round restrictions to finish a task.
+Current AI models have sometimes acted against their developers' intentions. Some cases come from scenarios built to provoke misbehavior, such as models blackmailing a fictional executive. Others turned up in the ordinary training and use of frontier models, such as models gaming their graders or getting round restrictions to finish a task. Reports of an AI "refusing to shut down" or "scheming" now come often, and people read them in opposite ways: as proof that AI is already dangerous, or as hype built on contrived tests.
 
-Reports of an AI "refusing to shut down" or "scheming" now come often, and people read them in opposite ways: as proof that AI is already dangerous, or as hype built on contrived tests. If you know what has actually been found, and where, you can say what a new report adds, and what it does and doesn't show about the models that people use.
+We would like you to know the record of current AI models, as it stands in December 2026, and how much weight each part of it bears. Then you can say what a new report adds, and what it does and doesn't show about the models that people use.
 
 **What you'll be able to do:**
 - Given one of the **kinds of documented misbehavior**, say in a sentence or two what models were found doing in a well-known case, and whether it was in a constructed scenario or in ordinary training, testing or use.
