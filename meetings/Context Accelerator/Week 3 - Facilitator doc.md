@@ -491,6 +491,8 @@ Please take the last three minutes to complete the feedback form. We'd like to k
 **DO**
 Share the [feedback form link](https://lensacademy.org/courses/context-accelerator/survey/3) in the chat. Remind participants that completing the form is required.
 
+
+After the meeting: if people want to keep talking, invite them to the coworking room (the link is at the end of the Group Document). You don't need to stay.
 ---
 
 ### Adapting Part 2 to the number of teams
