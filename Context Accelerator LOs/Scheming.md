@@ -4,9 +4,9 @@ priority: high
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Understand scheming: an AI pursuing goals of its own while appearing aligned, so that it can keep those goals and act on them later. Know the forms it could take, and why some researchers expect capable AI to scheme while others doubt it. Know what experiments on current models have shown, and what they don't show.
+Scheming is when an AI pursues goals of its own while appearing aligned, so that it can keep those goals and act on them later. Much of the evidence that an AI model is safe comes from how it behaves in training and testing, and scheming is the failure that would make that evidence misleading. If you understand it, you can judge how much a clean test result should reassure you, and see why some safety approaches are designed to work even if the model can't be trusted.
 
-Much of the evidence that an AI model is safe comes from how it behaves in training and testing. Scheming is the failure that would make that evidence misleading. If you understand it, you can judge how much a clean test result should reassure you, and see why some safety approaches are designed to work even if the model can't be trusted.
+We would like you to know the forms scheming could take, and why some researchers expect capable AI to scheme while others doubt it. You should also know what experiments on current models have shown, and what they don't show.
 
 **What you'll be able to do:**
 - When asked, say in a sentence or two what scheming is, and how a scheming model differs from one that simply ended up with goals its developers didn't intend.
