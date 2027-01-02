@@ -507,6 +507,7 @@ After the meeting: if people want to keep talking, invite them to the coworking 
 If you have fewer than three teams, use the additional time for discussing lessons learned. Keep the individual reflection and feedback slots.
 
 
+**If you have only one team:** the team presents its recommendations as usual. For the voting, everyone takes the opposing side in the government and votes against, explaining why. Keep it short. The main thing is the discussion that follows, so use the remaining time for lessons learned.
 | **Activity** | **2 teams** | **3 teams** |
 |---|---|---|
 | Government advisory meeting | 20 min | 30 min |
