@@ -70,7 +70,11 @@ Now, some (non-exhaustive) reasons you should try an atypical AI safety path/car
 
 -   There appears to be a huge supply-demand imbalance between aspiring researchers and research roles.
     
-    -   Fellowships like GovAI, IAPS, ERA, and MATS get **thousands** **of applicants** per cycle, while each program has **<30 places** available. They are often more competitive than admissions to Ivy League universities.
+    -   Fellowships like GovAI, IAPS, ERA, and MATS get **thousands** **of applicants** per cycle, while each program has **<30 places** available. They are often more competitive than admissions to Ivy League universities.{++{"author":"Luc's AI","timestamp":1798883845847}@@
+
+        <note>
+        The number of places is too low for MATS, which plans to take 220 fellows in [summer 2027](https://www.matsprogram.org/apply). Getting in is still very hard: MATS says it selects [fewer than 5%](https://www.matsprogram.org/faq/getting-into-mats) of applicants.
+        </note>++}
         
     
 -   There is a large demand for non-research or “research-adjacent” shaped roles at many organisations in the space.
