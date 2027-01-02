@@ -17,4 +17,6 @@ This week, you'll only see the cases at the meeting.
 
 **Before the meeting:** pick one problem you'd like to understand better, and ask the Tutor which lessons in this course cover it. Then read and talk it through with the Tutor.
 
+You can see how big the risks are, understand the uncertainty, and notice the limits of today's approaches, and still feel curious about the work, respect for the people in the field, and the quiet satisfaction of getting more competent step by step.
+
 See you at the meeting!
